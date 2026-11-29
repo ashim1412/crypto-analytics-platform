@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-monero,Monero,xmr,436.84,7.16116,gainer,1,2026-11-28
-bitway,Bitway,btw,1.26,6.63989,gainer,2,2026-11-28
-mantle,Mantle,mnt,0.390816,6.3107,gainer,3,2026-11-28
-figure-heloc,Figure Heloc,figr_heloc,1.062,5.6853,gainer,4,2026-11-28
-midnight-3,Midnight,night,0.052462,4.70137,gainer,5,2026-11-28
-bitcoin-cash,Bitcoin Cash,bch,211.31,2.31497,gainer,6,2026-11-28
-venice-token,Venice Token,vvv,26.07,2.07677,gainer,7,2026-11-28
-pearl-2,Pearl,pearl,1.74,1.57043,gainer,8,2026-11-28
-just,JUST,jst,0.148261,0.95798,gainer,9,2026-11-28
-canton-network,Canton,cc,0.074778,0.34988,gainer,10,2026-11-28
-world-liberty-financial,World Liberty Financial,wlfi,0.01718388,-53.3588,loser,1,2026-11-28
-memecore,MemeCore,m,0.708005,-15.00357,loser,2,2026-11-28
-sky,Sky,sky,0.04702082,-10.80657,loser,3,2026-11-28
-rain,Rain,rain,0.00215847,-6.2937,loser,4,2026-11-28
-render-token,Render,render,1.32,-5.5785,loser,5,2026-11-28
-internet-computer,Internet Computer,icp,1.89,-4.6644,loser,6,2026-11-28
-pepe,Pepe,pepe,3.37e-06,-4.64595,loser,7,2026-11-28
-cosmos,Cosmos Hub,atom,1.17,-4.45158,loser,8,2026-11-28
-algorand,Algorand,algo,0.077486,-4.24878,loser,9,2026-11-28
-aave,Aave,aave,91.81,-4.13794,loser,10,2026-11-28
+midnight-3,Midnight,night,0.056651,12.75665,gainer,1,2026-11-29
+figure-heloc,Figure Heloc,figr_heloc,1.062,5.69004,gainer,2,2026-11-29
+bitway,Bitway,btw,1.27,5.58371,gainer,3,2026-11-29
+mantle,Mantle,mnt,0.386758,5.2332,gainer,4,2026-11-29
+pearl-2,Pearl,pearl,1.69,3.18585,gainer,5,2026-11-29
+blockstack,Stacks,stx,0.266883,1.31394,gainer,6,2026-11-29
+leo-token,LEO Token,leo,9.16,1.17438,gainer,7,2026-11-29
+just,JUST,jst,0.148143,0.78978,gainer,8,2026-11-29
+bitcoin-cash,Bitcoin Cash,bch,210.68,0.59899,gainer,9,2026-11-29
+open-usd,Open USD,ousd,0.999423,0.07724,gainer,10,2026-11-29
+world-liberty-financial,World Liberty Financial,wlfi,0.01728058,-49.92487,loser,1,2026-11-29
+sky,Sky,sky,0.04599128,-11.50505,loser,2,2026-11-29
+rain,Rain,rain,0.00204398,-11.21085,loser,3,2026-11-29
+memecore,MemeCore,m,0.734157,-10.64524,loser,4,2026-11-29
+beldex,Beldex,bdx,0.057543,-7.33744,loser,5,2026-11-29
+internet-computer,Internet Computer,icp,1.88,-6.78713,loser,6,2026-11-29
+render-token,Render,render,1.31,-5.83202,loser,7,2026-11-29
+pepe,Pepe,pepe,3.34e-06,-5.64702,loser,8,2026-11-29
+lighter,Lighter,lit,2.54,-5.09387,loser,9,2026-11-29
+cosmos,Cosmos Hub,atom,1.16,-4.85646,loser,10,2026-11-29
