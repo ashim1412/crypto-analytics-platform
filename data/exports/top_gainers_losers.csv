@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-bitway,Bitway,btw,2.21,31.68017,gainer,1,2026-12-01
-zcash,Zcash,zec,844.71,11.26744,gainer,2,2026-12-01
-sky,Sky,sky,0.052326,11.18477,gainer,3,2026-12-01
-pump-fun,Pump.fun,pump,0.00293319,10.5935,gainer,4,2026-12-01
-near,NEAR Protocol,near,3.27,9.31746,gainer,5,2026-12-01
-arbitrum,Arbitrum,arb,0.117136,7.34342,gainer,6,2026-12-01
-ethena,Ethena,ena,0.106982,6.17362,gainer,7,2026-12-01
-quant-network,Quant,qnt,144.62,6.14489,gainer,8,2026-12-01
-uniswap,Uniswap,uni,4.94,5.84916,gainer,9,2026-12-01
-polkadot,Polkadot,dot,0.671449,5.5501,gainer,10,2026-12-01
-pieverse,Pieverse,pieverse,3.3,-22.44571,loser,1,2026-12-01
-rain,Rain,rain,0.0023329,-16.60275,loser,2,2026-12-01
-monero,Monero,xmr,389.88,-4.88029,loser,3,2026-12-01
-beldex,Beldex,bdx,0.059598,-4.26102,loser,4,2026-12-01
-memecore,MemeCore,m,0.724863,-3.348,loser,5,2026-12-01
-tron,TRON,trx,0.289819,-2.86229,loser,6,2026-12-01
-jupiter-exchange-solana,Jupiter,jup,0.241981,-2.33084,loser,7,2026-12-01
-midnight-3,Midnight,night,0.051651,-1.89779,loser,8,2026-12-01
-aster-2,Aster,aster,0.481233,-1.84697,loser,9,2026-12-01
-crypto-com-chain,Cronos,cro,0.03880253,-1.71711,loser,10,2026-12-01
+ritual,Ritual,ritual,0.361435,1497.12253,gainer,1,2026-12-02
+bitway,Bitway,btw,2.24,26.09631,gainer,2,2026-12-02
+ether-fi,Ether.fi,ethfi,0.46851,3.65789,gainer,3,2026-12-02
+quant-network,Quant,qnt,149.89,2.28344,gainer,4,2026-12-02
+pearl-2,Pearl,pearl,1.66,0.91963,gainer,5,2026-12-02
+nexo,NEXO,nexo,0.617383,0.7896,gainer,6,2026-12-02
+tron,TRON,trx,0.292676,0.77365,gainer,7,2026-12-02
+memecore,MemeCore,m,0.720182,0.67655,gainer,8,2026-12-02
+xdce-crowd-sale,XDC Network,xdc,0.02583256,0.49762,gainer,9,2026-12-02
+leo-token,LEO Token,leo,9.34,0.21321,gainer,10,2026-12-02
+rain,Rain,rain,0.00214132,-9.50238,loser,1,2026-12-02
+near,NEAR Protocol,near,3.09,-6.62506,loser,2,2026-12-02
+pepe,Pepe,pepe,3.45e-06,-6.35687,loser,3,2026-12-02
+zcash,Zcash,zec,799.3,-6.0498,loser,4,2026-12-02
+midnight-3,Midnight,night,0.04930173,-5.68287,loser,5,2026-12-02
+venice-token,Venice Token,vvv,24.8,-5.10976,loser,6,2026-12-02
+hyperliquid,Hyperliquid,hype,66.65,-4.77945,loser,7,2026-12-02
+chainlink,Chainlink,link,8.94,-4.72009,loser,8,2026-12-02
+kucoin-shares,KuCoin,kcs,5.81,-4.64783,loser,9,2026-12-02
+injective-protocol,Injective,inj,6.0,-3.97118,loser,10,2026-12-02
