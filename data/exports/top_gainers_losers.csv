@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-ritual,Ritual,ritual,0.361435,1497.12253,gainer,1,2026-12-02
-bitway,Bitway,btw,2.24,26.09631,gainer,2,2026-12-02
-ether-fi,Ether.fi,ethfi,0.46851,3.65789,gainer,3,2026-12-02
-quant-network,Quant,qnt,149.89,2.28344,gainer,4,2026-12-02
-pearl-2,Pearl,pearl,1.66,0.91963,gainer,5,2026-12-02
-nexo,NEXO,nexo,0.617383,0.7896,gainer,6,2026-12-02
-tron,TRON,trx,0.292676,0.77365,gainer,7,2026-12-02
-memecore,MemeCore,m,0.720182,0.67655,gainer,8,2026-12-02
-xdce-crowd-sale,XDC Network,xdc,0.02583256,0.49762,gainer,9,2026-12-02
-leo-token,LEO Token,leo,9.34,0.21321,gainer,10,2026-12-02
-rain,Rain,rain,0.00214132,-9.50238,loser,1,2026-12-02
-near,NEAR Protocol,near,3.09,-6.62506,loser,2,2026-12-02
-pepe,Pepe,pepe,3.45e-06,-6.35687,loser,3,2026-12-02
-zcash,Zcash,zec,799.3,-6.0498,loser,4,2026-12-02
-midnight-3,Midnight,night,0.04930173,-5.68287,loser,5,2026-12-02
-venice-token,Venice Token,vvv,24.8,-5.10976,loser,6,2026-12-02
-hyperliquid,Hyperliquid,hype,66.65,-4.77945,loser,7,2026-12-02
-chainlink,Chainlink,link,8.94,-4.72009,loser,8,2026-12-02
-kucoin-shares,KuCoin,kcs,5.81,-4.64783,loser,9,2026-12-02
-injective-protocol,Injective,inj,6.0,-3.97118,loser,10,2026-12-02
+algorand,Algorand,algo,0.099207,22.29275,gainer,1,2026-12-03
+bitway,Bitway,btw,2.51,8.00643,gainer,2,2026-12-03
+near,NEAR Protocol,near,3.28,5.40208,gainer,3,2026-12-03
+beldex,Beldex,bdx,0.066589,2.48722,gainer,4,2026-12-03
+pax-gold,PAX Gold,paxg,3737.56,2.28578,gainer,5,2026-12-03
+tether-gold,Tether Gold,xaut,3735.32,2.23959,gainer,6,2026-12-03
+injective-protocol,Injective,inj,6.13,0.65441,gainer,7,2026-12-03
+usdgo,USDGO,usdgo,1.0,0.05105,gainer,8,2026-12-03
+dai,Dai,dai,1.0,0.03626,gainer,9,2026-12-03
+paypal-usd,PayPal USD,pyusd,1.0,0.02975,gainer,10,2026-12-03
+aster-2,Aster,aster,0.400675,-16.45804,loser,1,2026-12-03
+lighter,Lighter,lit,2.42,-15.34196,loser,2,2026-12-03
+venice-token,Venice Token,vvv,21.63,-13.49955,loser,3,2026-12-03
+pearl-2,Pearl,pearl,1.44,-12.98268,loser,4,2026-12-03
+monero,Monero,xmr,337.07,-12.94264,loser,5,2026-12-03
+bitcoin,Bitcoin,btc,52452.0,-12.28462,loser,6,2026-12-03
+blockstack,Stacks,stx,0.234764,-11.51727,loser,7,2026-12-03
+whitebit,WhiteBIT Coin,wbt,53.66,-11.32013,loser,8,2026-12-03
+polkadot,Polkadot,dot,0.601683,-10.50391,loser,9,2026-12-03
+jupiter-exchange-solana,Jupiter,jup,0.216526,-10.38175,loser,10,2026-12-03
