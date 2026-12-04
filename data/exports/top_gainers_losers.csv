@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-algorand,Algorand,algo,0.099207,22.29275,gainer,1,2026-12-03
-bitway,Bitway,btw,2.51,8.00643,gainer,2,2026-12-03
-near,NEAR Protocol,near,3.28,5.40208,gainer,3,2026-12-03
-beldex,Beldex,bdx,0.066589,2.48722,gainer,4,2026-12-03
-pax-gold,PAX Gold,paxg,3737.56,2.28578,gainer,5,2026-12-03
-tether-gold,Tether Gold,xaut,3735.32,2.23959,gainer,6,2026-12-03
-injective-protocol,Injective,inj,6.13,0.65441,gainer,7,2026-12-03
-usdgo,USDGO,usdgo,1.0,0.05105,gainer,8,2026-12-03
-dai,Dai,dai,1.0,0.03626,gainer,9,2026-12-03
-paypal-usd,PayPal USD,pyusd,1.0,0.02975,gainer,10,2026-12-03
-aster-2,Aster,aster,0.400675,-16.45804,loser,1,2026-12-03
-lighter,Lighter,lit,2.42,-15.34196,loser,2,2026-12-03
-venice-token,Venice Token,vvv,21.63,-13.49955,loser,3,2026-12-03
-pearl-2,Pearl,pearl,1.44,-12.98268,loser,4,2026-12-03
-monero,Monero,xmr,337.07,-12.94264,loser,5,2026-12-03
-bitcoin,Bitcoin,btc,52452.0,-12.28462,loser,6,2026-12-03
-blockstack,Stacks,stx,0.234764,-11.51727,loser,7,2026-12-03
-whitebit,WhiteBIT Coin,wbt,53.66,-11.32013,loser,8,2026-12-03
-polkadot,Polkadot,dot,0.601683,-10.50391,loser,9,2026-12-03
-jupiter-exchange-solana,Jupiter,jup,0.216526,-10.38175,loser,10,2026-12-03
+zcash,Zcash,zec,899.04,25.86498,gainer,1,2026-12-04
+algorand,Algorand,algo,0.100682,11.6613,gainer,2,2026-12-04
+beldex,Beldex,bdx,0.072323,9.16391,gainer,3,2026-12-04
+midnight-3,Midnight,night,0.04923587,8.95625,gainer,4,2026-12-04
+xdce-crowd-sale,XDC Network,xdc,0.02690827,7.86407,gainer,5,2026-12-04
+morpho,Morpho,morpho,1.57,7.54062,gainer,6,2026-12-04
+near,NEAR Protocol,near,3.31,6.02009,gainer,7,2026-12-04
+injective-protocol,Injective,inj,6.17,5.08784,gainer,8,2026-12-04
+pearl-2,Pearl,pearl,1.51,5.00811,gainer,9,2026-12-04
+jupiter-exchange-solana,Jupiter,jup,0.229298,4.64013,gainer,10,2026-12-04
+memecore,MemeCore,m,0.628053,-12.74726,loser,1,2026-12-04
+the-open-network,Gram (prev. Toncoin),gram,0.823779,-9.38304,loser,2,2026-12-04
+rain,Rain,rain,0.00174787,-9.32689,loser,3,2026-12-04
+pieverse,Pieverse,pieverse,2.57,-8.89871,loser,4,2026-12-04
+bitcoin,Bitcoin,btc,50950.0,-8.38187,loser,5,2026-12-04
+nexo,NEXO,nexo,0.527946,-8.2342,loser,6,2026-12-04
+ripple,XRP,xrp,0.822237,-8.01979,loser,7,2026-12-04
+whitebit,WhiteBIT Coin,wbt,52.25,-7.95325,loser,8,2026-12-04
+polygon-ecosystem-token,POL (ex-MATIC),pol,0.067097,-6.71875,loser,9,2026-12-04
+ether-fi,Ether.fi,ethfi,0.418635,-6.63878,loser,10,2026-12-04
