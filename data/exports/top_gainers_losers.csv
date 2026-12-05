@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-starknet,Starknet,strk,0.04636883,31.98287,gainer,1,2026-12-05
-bitway,Bitway,btw,3.01,20.32168,gainer,2,2026-12-05
-algorand,Algorand,algo,0.113192,11.27359,gainer,3,2026-12-05
-bianrensheng,币安人生 (BinanceLife),币安人生,0.477388,9.95136,gainer,4,2026-12-05
-venice-token,Venice Token,vvv,23.08,3.88435,gainer,5,2026-12-05
-pieverse,Pieverse,pieverse,2.77,1.85503,gainer,6,2026-12-05
-pax-gold,PAX Gold,paxg,3748.9,1.24546,gainer,7,2026-12-05
-tether-gold,Tether Gold,xaut,3746.56,1.13326,gainer,8,2026-12-05
-figure-heloc,Figure Heloc,figr_heloc,1.042,0.5514,gainer,9,2026-12-05
-usdd,USDD,usdd,0.998351,0.15493,gainer,10,2026-12-05
-mantle,Mantle,mnt,0.264989,-25.64195,loser,1,2026-12-05
-monero,Monero,xmr,243.5,-25.52788,loser,2,2026-12-05
-injective-protocol,Injective,inj,4.66,-25.03035,loser,3,2026-12-05
-bitcoin-cash,Bitcoin Cash,bch,153.53,-22.28906,loser,4,2026-12-05
-dogecoin,Dogecoin,doge,0.04356931,-21.62174,loser,5,2026-12-05
-memecore,MemeCore,m,0.478501,-21.04464,loser,6,2026-12-05
-nexo,NEXO,nexo,0.439714,-20.76819,loser,7,2026-12-05
-jupiter-exchange-solana,Jupiter,jup,0.178856,-20.76309,loser,8,2026-12-05
-kucoin-shares,KuCoin,kcs,4.2,-19.43929,loser,9,2026-12-05
-ethereum-classic,Ethereum Classic,etc,4.12,-19.13628,loser,10,2026-12-05
+starknet,Starknet,strk,0.058941,90.19707,gainer,1,2026-12-05
+algorand,Algorand,algo,0.128501,32.7775,gainer,2,2026-12-05
+hedera-hashgraph,Hedera,hbar,0.052349,21.18791,gainer,3,2026-12-05
+stellar,Stellar,xlm,0.115719,12.72727,gainer,4,2026-12-05
+the-open-network,Gram (prev. Toncoin),gram,0.769922,12.16665,gainer,5,2026-12-05
+bianrensheng,币安人生 (BinanceLife),币安人生,0.46745,11.444,gainer,6,2026-12-05
+pieverse,Pieverse,pieverse,3.04,10.90602,gainer,7,2026-12-05
+aster-2,Aster,aster,0.381672,10.71399,gainer,8,2026-12-05
+sky,Sky,sky,0.04353981,10.26522,gainer,9,2026-12-05
+pepe,Pepe,pepe,2.98e-06,7.26845,gainer,10,2026-12-05
+memecore,MemeCore,m,0.458177,-15.47012,loser,1,2026-12-05
+monero,Monero,xmr,243.04,-13.63963,loser,2,2026-12-05
+morpho,Morpho,morpho,1.27,-13.15341,loser,3,2026-12-05
+zcash,Zcash,zec,824.08,-10.23215,loser,4,2026-12-05
+bitway,Bitway,btw,2.64,-9.97779,loser,5,2026-12-05
+bitcoin-cash,Bitcoin Cash,bch,156.02,-9.3222,loser,6,2026-12-05
+kucoin-shares,KuCoin,kcs,4.24,-7.69515,loser,7,2026-12-05
+ethereum,Ethereum,eth,1316.54,-7.23294,loser,8,2026-12-05
+okb,OKB,okb,68.53,-6.77772,loser,9,2026-12-05
+dogecoin,Dogecoin,doge,0.04393751,-6.52227,loser,10,2026-12-05
