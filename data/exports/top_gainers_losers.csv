@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-bitway,Bitway,btw,2.93,26.10028,gainer,1,2026-12-04
-xdce-crowd-sale,XDC Network,xdc,0.0257303,7.13181,gainer,2,2026-12-04
-pieverse,Pieverse,pieverse,2.78,7.12605,gainer,3,2026-12-04
-venice-token,Venice Token,vvv,23.24,6.26734,gainer,4,2026-12-04
-arbitrum,Arbitrum,arb,0.121981,5.76932,gainer,5,2026-12-04
-zcash,Zcash,zec,948.2,4.72607,gainer,6,2026-12-04
-bianrensheng,币安人生 (BinanceLife),币安人生,0.443018,4.00764,gainer,7,2026-12-04
-stable-2,​​Stable,stable,0.02237187,3.20537,gainer,8,2026-12-04
-morpho,Morpho,morpho,1.62,2.86692,gainer,9,2026-12-04
-canton-network,Canton,cc,0.071231,0.67594,gainer,10,2026-12-04
-rain,Rain,rain,0.00157756,-16.40212,loser,1,2026-12-04
-sky,Sky,sky,0.04242809,-10.08259,loser,2,2026-12-04
-polkadot,Polkadot,dot,0.5747,-8.79215,loser,3,2026-12-04
-ripple,XRP,xrp,0.775391,-8.51704,loser,4,2026-12-04
-the-open-network,Gram (prev. Toncoin),gram,0.792366,-8.43775,loser,5,2026-12-04
-monero,Monero,xmr,320.34,-8.33853,loser,6,2026-12-04
-algorand,Algorand,algo,0.093129,-7.37915,loser,7,2026-12-04
-memecore,MemeCore,m,0.582053,-7.16082,loser,8,2026-12-04
-quant-network,Quant,qnt,125.78,-7.09378,loser,9,2026-12-04
-internet-computer,Internet Computer,icp,1.71,-6.89329,loser,10,2026-12-04
+bitway,Bitway,btw,3.15,39.82324,gainer,1,2026-12-05
+pieverse,Pieverse,pieverse,2.88,14.57873,gainer,2,2026-12-05
+algorand,Algorand,algo,0.104081,9.37032,gainer,3,2026-12-05
+bianrensheng,币安人生 (BinanceLife),币安人生,0.466619,6.53772,gainer,4,2026-12-05
+beldex,Beldex,bdx,0.071429,2.84055,gainer,5,2026-12-05
+pax-gold,PAX Gold,paxg,3752.94,2.52331,gainer,6,2026-12-05
+tether-gold,Tether Gold,xaut,3749.82,2.48934,gainer,7,2026-12-05
+figure-heloc,Figure Heloc,figr_heloc,1.042,0.4963,gainer,8,2026-12-05
+spiko-amundi-overnight-swap-fund-eur,Spiko Amundi Overnight Swap Fund (EUR),eursafo,1.1,0.19358,gainer,9,2026-12-05
+eutbl,Spiko EU T-Bills Money Market Fund,eutbl,1.15,0.19099,gainer,10,2026-12-05
+memecore,MemeCore,m,0.472948,-26.22998,loser,1,2026-12-05
+rain,Rain,rain,0.00137224,-24.62645,loser,2,2026-12-05
+mantle,Mantle,mnt,0.26977,-24.28524,loser,3,2026-12-05
+monero,Monero,xmr,279.51,-20.86194,loser,4,2026-12-05
+injective-protocol,Injective,inj,4.96,-20.17416,loser,5,2026-12-05
+internet-computer,Internet Computer,icp,1.5,-19.02384,loser,6,2026-12-05
+worldcoin-wld,Worldcoin,wld,0.188099,-18.47437,loser,7,2026-12-05
+dogecoin,Dogecoin,doge,0.04580447,-17.6711,loser,8,2026-12-05
+jupiter-exchange-solana,Jupiter,jup,0.190472,-17.63109,loser,9,2026-12-05
+polkadot,Polkadot,dot,0.509866,-17.28214,loser,10,2026-12-05
