@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-bitway,Bitway,btw,3.15,39.82324,gainer,1,2026-12-05
-pieverse,Pieverse,pieverse,2.88,14.57873,gainer,2,2026-12-05
-algorand,Algorand,algo,0.104081,9.37032,gainer,3,2026-12-05
-bianrensheng,币安人生 (BinanceLife),币安人生,0.466619,6.53772,gainer,4,2026-12-05
-beldex,Beldex,bdx,0.071429,2.84055,gainer,5,2026-12-05
-pax-gold,PAX Gold,paxg,3752.94,2.52331,gainer,6,2026-12-05
-tether-gold,Tether Gold,xaut,3749.82,2.48934,gainer,7,2026-12-05
-figure-heloc,Figure Heloc,figr_heloc,1.042,0.4963,gainer,8,2026-12-05
-spiko-amundi-overnight-swap-fund-eur,Spiko Amundi Overnight Swap Fund (EUR),eursafo,1.1,0.19358,gainer,9,2026-12-05
-eutbl,Spiko EU T-Bills Money Market Fund,eutbl,1.15,0.19099,gainer,10,2026-12-05
-memecore,MemeCore,m,0.472948,-26.22998,loser,1,2026-12-05
-rain,Rain,rain,0.00137224,-24.62645,loser,2,2026-12-05
-mantle,Mantle,mnt,0.26977,-24.28524,loser,3,2026-12-05
-monero,Monero,xmr,279.51,-20.86194,loser,4,2026-12-05
-injective-protocol,Injective,inj,4.96,-20.17416,loser,5,2026-12-05
-internet-computer,Internet Computer,icp,1.5,-19.02384,loser,6,2026-12-05
-worldcoin-wld,Worldcoin,wld,0.188099,-18.47437,loser,7,2026-12-05
-dogecoin,Dogecoin,doge,0.04580447,-17.6711,loser,8,2026-12-05
-jupiter-exchange-solana,Jupiter,jup,0.190472,-17.63109,loser,9,2026-12-05
-polkadot,Polkadot,dot,0.509866,-17.28214,loser,10,2026-12-05
+starknet,Starknet,strk,0.04636883,31.98287,gainer,1,2026-12-05
+bitway,Bitway,btw,3.01,20.32168,gainer,2,2026-12-05
+algorand,Algorand,algo,0.113192,11.27359,gainer,3,2026-12-05
+bianrensheng,币安人生 (BinanceLife),币安人生,0.477388,9.95136,gainer,4,2026-12-05
+venice-token,Venice Token,vvv,23.08,3.88435,gainer,5,2026-12-05
+pieverse,Pieverse,pieverse,2.77,1.85503,gainer,6,2026-12-05
+pax-gold,PAX Gold,paxg,3748.9,1.24546,gainer,7,2026-12-05
+tether-gold,Tether Gold,xaut,3746.56,1.13326,gainer,8,2026-12-05
+figure-heloc,Figure Heloc,figr_heloc,1.042,0.5514,gainer,9,2026-12-05
+usdd,USDD,usdd,0.998351,0.15493,gainer,10,2026-12-05
+mantle,Mantle,mnt,0.264989,-25.64195,loser,1,2026-12-05
+monero,Monero,xmr,243.5,-25.52788,loser,2,2026-12-05
+injective-protocol,Injective,inj,4.66,-25.03035,loser,3,2026-12-05
+bitcoin-cash,Bitcoin Cash,bch,153.53,-22.28906,loser,4,2026-12-05
+dogecoin,Dogecoin,doge,0.04356931,-21.62174,loser,5,2026-12-05
+memecore,MemeCore,m,0.478501,-21.04464,loser,6,2026-12-05
+nexo,NEXO,nexo,0.439714,-20.76819,loser,7,2026-12-05
+jupiter-exchange-solana,Jupiter,jup,0.178856,-20.76309,loser,8,2026-12-05
+kucoin-shares,KuCoin,kcs,4.2,-19.43929,loser,9,2026-12-05
+ethereum-classic,Ethereum Classic,etc,4.12,-19.13628,loser,10,2026-12-05
