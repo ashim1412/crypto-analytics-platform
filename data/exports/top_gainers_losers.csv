@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-starknet,Starknet,strk,0.057853,51.48924,gainer,1,2026-12-06
-algorand,Algorand,algo,0.120633,16.87605,gainer,2,2026-12-06
-aster-2,Aster,aster,0.385469,10.37081,gainer,3,2026-12-06
-hedera-hashgraph,Hedera,hbar,0.04953265,10.27032,gainer,4,2026-12-06
-pepe,Pepe,pepe,3.07e-06,10.12375,gainer,5,2026-12-06
-the-open-network,Gram (prev. Toncoin),gram,0.77134,9.32809,gainer,6,2026-12-06
-memecore,MemeCore,m,0.510201,8.11351,gainer,7,2026-12-06
-stellar,Stellar,xlm,0.112846,7.46403,gainer,8,2026-12-06
-venice-token,Venice Token,vvv,23.63,6.12586,gainer,9,2026-12-06
-rain,Rain,rain,0.00144937,5.83478,gainer,10,2026-12-06
-bitway,Bitway,btw,2.58,-18.28146,loser,1,2026-12-06
-morpho,Morpho,morpho,1.24,-10.90363,loser,2,2026-12-06
-monero,Monero,xmr,257.66,-8.29319,loser,3,2026-12-06
-midnight-3,Midnight,night,0.04262855,-5.83257,loser,4,2026-12-06
-injective-protocol,Injective,inj,4.79,-5.30125,loser,5,2026-12-06
-bitcoin-cash,Bitcoin Cash,bch,162.71,-5.21589,loser,6,2026-12-06
-render-token,Render,render,1.005,-4.8653,loser,7,2026-12-06
-quant-network,Quant,qnt,111.44,-4.09275,loser,8,2026-12-06
-litecoin,Litecoin,ltc,32.88,-4.03543,loser,9,2026-12-06
-pump-fun,Pump.fun,pump,0.00220426,-3.66344,loser,10,2026-12-06
+rain,Rain,rain,0.00289867,107.34835,gainer,1,2026-12-06
+starknet,Starknet,strk,0.067701,46.17889,gainer,2,2026-12-06
+pepe,Pepe,pepe,3.54e-06,24.70535,gainer,3,2026-12-06
+monero,Monero,xmr,295.07,21.18877,gainer,4,2026-12-06
+kaspa,Kaspa,kas,0.02463433,20.66661,gainer,5,2026-12-06
+arbitrum,Arbitrum,arb,0.116358,20.27911,gainer,6,2026-12-06
+jupiter-exchange-solana,Jupiter,jup,0.211071,17.98749,gainer,7,2026-12-06
+nexo,NEXO,nexo,0.515119,17.13396,gainer,8,2026-12-06
+injective-protocol,Injective,inj,5.42,16.28163,gainer,9,2026-12-06
+bitcoin-cash,Bitcoin Cash,bch,175.47,14.34558,gainer,10,2026-12-06
+bianrensheng,币安人生 (BinanceLife),币安人生,0.459639,-3.76422,loser,1,2026-12-06
+morpho,Morpho,morpho,1.27,-3.06319,loser,2,2026-12-06
+bitway,Bitway,btw,2.93,-2.89681,loser,3,2026-12-06
+euro-coin,EURC,eurc,1.078,-0.15349,loser,4,2026-12-06
+open-usd,Open USD,ousd,0.999036,-0.04315,loser,5,2026-12-06
+usds,USDS,usds,0.999874,-0.03008,loser,6,2026-12-06
+dai,Dai,dai,0.999819,-0.02804,loser,7,2026-12-06
+united-stables,United Stables,u,0.998898,-0.02023,loser,8,2026-12-06
+usdgo,USDGO,usdgo,1.0,-0.01722,loser,9,2026-12-06
+paypal-usd,PayPal USD,pyusd,0.999924,-0.01632,loser,10,2026-12-06
