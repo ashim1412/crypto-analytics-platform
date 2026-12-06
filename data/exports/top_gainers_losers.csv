@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-rain,Rain,rain,0.00289867,107.34835,gainer,1,2026-12-06
-starknet,Starknet,strk,0.067701,46.17889,gainer,2,2026-12-06
-pepe,Pepe,pepe,3.54e-06,24.70535,gainer,3,2026-12-06
-monero,Monero,xmr,295.07,21.18877,gainer,4,2026-12-06
-kaspa,Kaspa,kas,0.02463433,20.66661,gainer,5,2026-12-06
-arbitrum,Arbitrum,arb,0.116358,20.27911,gainer,6,2026-12-06
-jupiter-exchange-solana,Jupiter,jup,0.211071,17.98749,gainer,7,2026-12-06
-nexo,NEXO,nexo,0.515119,17.13396,gainer,8,2026-12-06
-injective-protocol,Injective,inj,5.42,16.28163,gainer,9,2026-12-06
-bitcoin-cash,Bitcoin Cash,bch,175.47,14.34558,gainer,10,2026-12-06
-bianrensheng,币安人生 (BinanceLife),币安人生,0.459639,-3.76422,loser,1,2026-12-06
-morpho,Morpho,morpho,1.27,-3.06319,loser,2,2026-12-06
-bitway,Bitway,btw,2.93,-2.89681,loser,3,2026-12-06
-euro-coin,EURC,eurc,1.078,-0.15349,loser,4,2026-12-06
-open-usd,Open USD,ousd,0.999036,-0.04315,loser,5,2026-12-06
-usds,USDS,usds,0.999874,-0.03008,loser,6,2026-12-06
-dai,Dai,dai,0.999819,-0.02804,loser,7,2026-12-06
-united-stables,United Stables,u,0.998898,-0.02023,loser,8,2026-12-06
-usdgo,USDGO,usdgo,1.0,-0.01722,loser,9,2026-12-06
-paypal-usd,PayPal USD,pyusd,0.999924,-0.01632,loser,10,2026-12-06
+rain,Rain,rain,0.0024588,70.93408,gainer,1,2026-12-06
+monero,Monero,xmr,293.24,20.4431,gainer,2,2026-12-06
+pepe,Pepe,pepe,3.5e-06,17.30105,gainer,3,2026-12-06
+kaspa,Kaspa,kas,0.02574413,15.55027,gainer,4,2026-12-06
+bitcoin-cash,Bitcoin Cash,bch,179.93,15.2639,gainer,5,2026-12-06
+pieverse,Pieverse,pieverse,3.44,13.2268,gainer,6,2026-12-06
+nexo,NEXO,nexo,0.52586,13.14036,gainer,7,2026-12-06
+memecore,MemeCore,m,0.514499,12.16345,gainer,8,2026-12-06
+aave,Aave,aave,84.78,12.08877,gainer,9,2026-12-06
+jupiter-exchange-solana,Jupiter,jup,0.211758,11.66945,gainer,10,2026-12-06
+algorand,Algorand,algo,0.122652,-6.06473,loser,1,2026-12-06
+bianrensheng,币安人生 (BinanceLife),币安人生,0.444412,-5.08183,loser,2,2026-12-06
+hedera-hashgraph,Hedera,hbar,0.04987476,-4.91274,loser,3,2026-12-06
+figure-heloc,Figure Heloc,figr_heloc,1.022,-4.01084,loser,4,2026-12-06
+starknet,Starknet,strk,0.058388,-2.70402,loser,5,2026-12-06
+morpho,Morpho,morpho,1.24,-1.86794,loser,6,2026-12-06
+beldex,Beldex,bdx,0.068311,-1.22057,loser,7,2026-12-06
+bitway,Bitway,btw,2.58,-0.62061,loser,8,2026-12-06
+a7a5,A7A5,a7a5,0.0115189,-0.59027,loser,9,2026-12-06
+zcash,Zcash,zec,820.27,-0.48076,loser,10,2026-12-06
