@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-rain,Rain,rain,0.00204316,39.38915,gainer,1,2026-12-07
-pieverse,Pieverse,pieverse,3.61,19.16011,gainer,2,2026-12-07
-monero,Monero,xmr,302.12,16.50211,gainer,3,2026-12-07
-pepe,Pepe,pepe,3.57e-06,15.45486,gainer,4,2026-12-07
-kaspa,Kaspa,kas,0.02595911,13.58759,gainer,5,2026-12-07
-bitcoin-cash,Bitcoin Cash,bch,182.48,11.8075,gainer,6,2026-12-07
-aave,Aave,aave,86.86,11.39078,gainer,7,2026-12-07
-jupiter-exchange-solana,Jupiter,jup,0.214471,10.99156,gainer,8,2026-12-07
-injective-protocol,Injective,inj,5.29,10.20544,gainer,9,2026-12-07
-pump-fun,Pump.fun,pump,0.00240685,9.57462,gainer,10,2026-12-07
-bitway,Bitway,btw,2.34,-8.21235,loser,1,2026-12-07
-lighter,Lighter,lit,2.03,-4.14989,loser,2,2026-12-07
-figure-heloc,Figure Heloc,figr_heloc,1.022,-4.01873,loser,3,2026-12-07
-beldex,Beldex,bdx,0.070306,-3.30089,loser,4,2026-12-07
-zcash,Zcash,zec,800.6,-2.44902,loser,5,2026-12-07
-memecore,MemeCore,m,0.500698,-1.40424,loser,6,2026-12-07
-morpho,Morpho,morpho,1.22,-1.3813,loser,7,2026-12-07
-venice-token,Venice Token,vvv,23.56,-0.599,loser,8,2026-12-07
-pax-gold,PAX Gold,paxg,3736.75,-0.46198,loser,9,2026-12-07
-tether-gold,Tether Gold,xaut,3736.02,-0.37153,loser,10,2026-12-07
+memecore,MemeCore,m,0.65436,28.90143,gainer,1,2026-12-07
+pieverse,Pieverse,pieverse,3.81,9.4166,gainer,2,2026-12-07
+bianrensheng,币安人生 (BinanceLife),币安人生,0.479672,9.17263,gainer,3,2026-12-07
+pearl-2,Pearl,pearl,1.47,7.32154,gainer,4,2026-12-07
+monero,Monero,xmr,312.56,7.12,gainer,5,2026-12-07
+venice-token,Venice Token,vvv,24.43,6.94951,gainer,6,2026-12-07
+kaspa,Kaspa,kas,0.0268064,4.5672,gainer,7,2026-12-07
+morpho,Morpho,morpho,1.28,4.53708,gainer,8,2026-12-07
+bitcoin-cash,Bitcoin Cash,bch,184.36,4.41726,gainer,9,2026-12-07
+okb,OKB,okb,76.24,3.67383,gainer,10,2026-12-07
+bitway,Bitway,btw,2.15,-24.09787,loser,1,2026-12-07
+starknet,Starknet,strk,0.055312,-16.84945,loser,2,2026-12-07
+rain,Rain,rain,0.00196791,-15.68664,loser,3,2026-12-07
+algorand,Algorand,algo,0.113341,-15.45619,loser,4,2026-12-07
+lighter,Lighter,lit,1.91,-9.50396,loser,5,2026-12-07
+zcash,Zcash,zec,751.13,-9.20814,loser,6,2026-12-07
+arbitrum,Arbitrum,arb,0.10452,-6.22879,loser,7,2026-12-07
+near,NEAR Protocol,near,2.76,-5.80349,loser,8,2026-12-07
+jupiter-exchange-solana,Jupiter,jup,0.201672,-5.72053,loser,9,2026-12-07
+beldex,Beldex,bdx,0.068717,-5.37795,loser,10,2026-12-07
