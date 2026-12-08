@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-memecore,MemeCore,m,0.65436,28.90143,gainer,1,2026-12-07
-pieverse,Pieverse,pieverse,3.81,9.4166,gainer,2,2026-12-07
-bianrensheng,币安人生 (BinanceLife),币安人生,0.479672,9.17263,gainer,3,2026-12-07
-pearl-2,Pearl,pearl,1.47,7.32154,gainer,4,2026-12-07
-monero,Monero,xmr,312.56,7.12,gainer,5,2026-12-07
-venice-token,Venice Token,vvv,24.43,6.94951,gainer,6,2026-12-07
-kaspa,Kaspa,kas,0.0268064,4.5672,gainer,7,2026-12-07
-morpho,Morpho,morpho,1.28,4.53708,gainer,8,2026-12-07
-bitcoin-cash,Bitcoin Cash,bch,184.36,4.41726,gainer,9,2026-12-07
-okb,OKB,okb,76.24,3.67383,gainer,10,2026-12-07
-bitway,Bitway,btw,2.15,-24.09787,loser,1,2026-12-07
-starknet,Starknet,strk,0.055312,-16.84945,loser,2,2026-12-07
-rain,Rain,rain,0.00196791,-15.68664,loser,3,2026-12-07
-algorand,Algorand,algo,0.113341,-15.45619,loser,4,2026-12-07
-lighter,Lighter,lit,1.91,-9.50396,loser,5,2026-12-07
-zcash,Zcash,zec,751.13,-9.20814,loser,6,2026-12-07
-arbitrum,Arbitrum,arb,0.10452,-6.22879,loser,7,2026-12-07
-near,NEAR Protocol,near,2.76,-5.80349,loser,8,2026-12-07
-jupiter-exchange-solana,Jupiter,jup,0.201672,-5.72053,loser,9,2026-12-07
-beldex,Beldex,bdx,0.068717,-5.37795,loser,10,2026-12-07
+memecore,MemeCore,m,0.630591,25.76156,gainer,1,2026-12-08
+pieverse,Pieverse,pieverse,4.22,17.31165,gainer,2,2026-12-08
+monero,Monero,xmr,331.1,9.50966,gainer,3,2026-12-08
+morpho,Morpho,morpho,1.35,7.97822,gainer,4,2026-12-08
+bianrensheng,币安人生 (BinanceLife),币安人生,0.487937,5.30233,gainer,5,2026-12-08
+near,NEAR Protocol,near,2.97,5.08951,gainer,6,2026-12-08
+kaspa,Kaspa,kas,0.02734569,4.95992,gainer,7,2026-12-08
+starknet,Starknet,strk,0.061978,4.66748,gainer,8,2026-12-08
+stellar,Stellar,xlm,0.12248,2.45576,gainer,9,2026-12-08
+crypto-com-chain,Cronos,cro,0.03513565,2.13315,gainer,10,2026-12-08
+rain,Rain,rain,0.00186373,-9.11427,loser,1,2026-12-08
+algorand,Algorand,algo,0.11273,-9.07822,loser,2,2026-12-08
+mantle,Mantle,mnt,0.262069,-7.78018,loser,3,2026-12-08
+lighter,Lighter,lit,1.88,-7.26022,loser,4,2026-12-08
+layerzero,LayerZero,zro,0.652333,-6.12222,loser,5,2026-12-08
+canton-network,Canton,cc,0.069101,-5.85525,loser,6,2026-12-08
+bitway,Bitway,btw,2.24,-5.59415,loser,7,2026-12-08
+jupiter-exchange-solana,Jupiter,jup,0.201635,-5.24101,loser,8,2026-12-08
+hyperliquid,Hyperliquid,hype,59.44,-4.686,loser,9,2026-12-08
+midnight-3,Midnight,night,0.04460452,-3.84168,loser,10,2026-12-08
