@@ -1,101 +1,101 @@
 coin_id,coin_name,coin_symbol,market_cap_usd,dominance_pct,market_rank,snapshot_date
-bitcoin,Bitcoin,btc,955920197089.0,54.143,1,2026-12-08
-ethereum,Ethereum,eth,177307253735.0,10.0426,2,2026-12-08
-tether,Tether,usdt,171791256252.0,9.7302,3,2026-12-08
-usd-coin,USDC,usdc,69319529977.0,3.9262,4,2026-12-08
-binancecoin,BNB,bnb,59426981877.0,3.3659,5,2026-12-08
-ripple,XRP,xrp,50480646856.0,2.8592,6,2026-12-08
-solana,Solana,sol,35568267858.0,2.0146,7,2026-12-08
-figure-heloc,Figure Heloc,figr_heloc,28293413922.0,1.6025,8,2026-12-08
-tron,TRON,trx,25309586623.0,1.4335,9,2026-12-08
-hyperliquid,Hyperliquid,hype,14120591465.0,0.7998,10,2026-12-08
-zcash,Zcash,zec,13232356932.0,0.7495,11,2026-12-08
-leo-token,LEO Token,leo,8436735949.0,0.4779,12,2026-12-08
-dogecoin,Dogecoin,doge,7633359797.0,0.4324,13,2026-12-08
-usds,USDS,usds,7226413466.0,0.4093,14,2026-12-08
-monero,Monero,xmr,6238284223.0,0.3533,15,2026-12-08
-whitebit,WhiteBIT Coin,wbt,5858845350.0,0.3318,16,2026-12-08
-chainlink,Chainlink,link,5699897911.0,0.3228,17,2026-12-08
-cardano,Cardano,ada,4865212027.0,0.2756,18,2026-12-08
-ethena-usde,Ethena USDe,usde,4580247837.0,0.2594,19,2026-12-08
-stellar,Stellar,xlm,4352857731.0,0.2465,20,2026-12-08
-dai,Dai,dai,4200397671.0,0.2379,21,2026-12-08
-near,NEAR Protocol,near,3903568197.0,0.2211,22,2026-12-08
-bitcoin-cash,Bitcoin Cash,bch,3737188787.0,0.2117,23,2026-12-08
-tether-gold,Tether Gold,xaut,3039063447.0,0.1721,24,2026-12-08
-litecoin,Litecoin,ltc,2800906781.0,0.1586,25,2026-12-08
-ripple-usd,Ripple USD,rlusd,2788898059.0,0.158,26,2026-12-08
-canton-network,Canton,cc,2776598262.0,0.1573,27,2026-12-08
-avalanche-2,Avalanche,avax,2538403760.0,0.1438,28,2026-12-08
-global-dollar,Global Dollar,usdg,2497629924.0,0.1415,29,2026-12-08
-sui,Sui,sui,2471790566.0,0.14,30,2026-12-08
-uniswap,Uniswap,uni,2389052101.0,0.1353,31,2026-12-08
-ondo-us-dollar-yield,Ondo US Dollar Yield,usdy,2364654705.0,0.1339,32,2026-12-08
-paypal-usd,PayPal USD,pyusd,2348657246.0,0.133,33,2026-12-08
-the-open-network,Gram (prev. Toncoin),gram,2297498320.0,0.1301,34,2026-12-08
-hashnote-usyc,Circle USYC,usyc,2233589397.0,0.1265,35,2026-12-08
-spiko-amundi-overnight-swap-fund-eur,Spiko Amundi Overnight Swap Fund (EUR),eursafo,2208804960.0,0.1251,36,2026-12-08
-hedera-hashgraph,Hedera,hbar,2173695249.0,0.1231,37,2026-12-08
-usd1-wlfi,USD1,usd1,2125113421.0,0.1204,38,2026-12-08
-shiba-inu,Shiba Inu,shib,1947003152.0,0.1103,39,2026-12-08
-crypto-com-chain,Cronos,cro,1826477756.0,0.1035,40,2026-12-08
-blackrock-usd-institutional-digital-liquidity-fund,BlackRock USD Institutional Digital Liquidity Fund,buidl,1810802547.0,0.1026,41,2026-12-08
-bittensor,Bittensor,tao,1804696342.0,0.1022,42,2026-12-08
-quant-network,Quant,qnt,1760860275.0,0.0997,43,2026-12-08
-pax-gold,PAX Gold,paxg,1680099592.0,0.0952,44,2026-12-08
-united-stables,United Stables,u,1611430323.0,0.0913,45,2026-12-08
-okb,OKB,okb,1610149515.0,0.0912,46,2026-12-08
-bitway,Bitway,btw,1610105442.0,0.0912,47,2026-12-08
-pepe,Pepe,pepe,1507374351.0,0.0854,48,2026-12-08
-open-usd,Open USD,ousd,1490248801.0,0.0844,49,2026-12-08
-falcon-finance,Falcon USD,usdf,1463818750.0,0.0829,50,2026-12-08
-memecore,MemeCore,m,1454422509.0,0.0824,51,2026-12-08
-usdd,USDD,usdd,1370091607.0,0.0776,52,2026-12-08
-aave,Aave,aave,1338083198.0,0.0758,53,2026-12-08
-rain,Rain,rain,1331465169.0,0.0754,54,2026-12-08
-bfusd,BFUSD,bfusd,1318791750.0,0.0747,55,2026-12-08
-ethena,Ethena,ena,1219365186.0,0.0691,56,2026-12-08
-just,JUST,jst,1180120834.0,0.0668,57,2026-12-08
-venice-token,Venice Token,vvv,1162538092.0,0.0658,58,2026-12-08
-pieverse,Pieverse,pieverse,1160247690.0,0.0657,59,2026-12-08
-htx-dao,HTX DAO,htx,1141392109.0,0.0646,60,2026-12-08
-ondo-finance,Ondo,ondo,1097270381.0,0.0621,61,2026-12-08
-sky,Sky,sky,1055973726.0,0.0598,62,2026-12-08
-algorand,Algorand,algo,1024206931.0,0.058,63,2026-12-08
-aster-2,Aster,aster,1011724290.0,0.0573,64,2026-12-08
-usdgo,USDGO,usdgo,963916058.0,0.0546,65,2026-12-08
-morpho,Morpho,morpho,951815850.0,0.0539,66,2026-12-08
-polkadot,Polkadot,dot,912809969.0,0.0517,67,2026-12-08
-internet-computer,Internet Computer,icp,911944074.0,0.0517,69,2026-12-08
-bitget-token,Bitget Token,bgb,912322518.0,0.0517,68,2026-12-08
-mantle,Mantle,mnt,867974089.0,0.0492,70,2026-12-08
-pump-fun,Pump.fun,pump,819231812.0,0.0464,71,2026-12-08
-superstate-short-duration-us-government-securities-fund-ustb,Invesco Short Duration US Government Securities Fund,ustb,792443884.0,0.0449,72,2026-12-08
-worldcoin-wld,Worldcoin,wld,787659687.0,0.0446,73,2026-12-08
-gho,GHO,gho,763381507.0,0.0432,74,2026-12-08
-kaspa,Kaspa,kas,761547061.0,0.0431,75,2026-12-08
-ethereum-classic,Ethereum Classic,etc,759418799.0,0.043,76,2026-12-08
-arbitrum,Arbitrum,arb,746894984.0,0.0423,77,2026-12-08
-midnight-3,Midnight,night,740765112.0,0.042,78,2026-12-08
-gatechain-token,Gate,gt,738511131.0,0.0418,79,2026-12-08
-sofiusd,SoFiUSD,sofid,709505042.0,0.0402,80,2026-12-08
-jupiter-exchange-solana,Jupiter,jup,669301161.0,0.0379,81,2026-12-08
-kucoin-shares,KuCoin,kcs,658846285.0,0.0373,82,2026-12-08
-polygon-ecosystem-token,POL (ex-MATIC),pol,645356006.0,0.0366,83,2026-12-08
-janus-henderson-anemoy-aaa-clo-fund,Janus Henderson Anemoy AAA CLO Fund,jaaa,613416745.0,0.0347,84,2026-12-08
-render-token,Render,render,602748524.0,0.0341,85,2026-12-08
-cosmos,Cosmos Hub,atom,568514171.0,0.0322,86,2026-12-08
-pearl-2,Pearl,pearl,562451652.0,0.0319,87,2026-12-08
-pi-network,Pi Network,pi,554954544.0,0.0314,88,2026-12-08
-beldex,Beldex,bdx,545356202.0,0.0309,89,2026-12-08
-usual-usd,Usual USD,usd0,534988734.0,0.0303,90,2026-12-08
-nexo,NEXO,nexo,520399392.0,0.0295,92,2026-12-08
-injective-protocol,Injective,inj,520753759.0,0.0295,91,2026-12-08
-euro-coin,EURC,eurc,509788415.0,0.0289,93,2026-12-08
-xdce-crowd-sale,XDC Network,xdc,499732897.0,0.0283,94,2026-12-08
-true-usd,TrueUSD,tusd,493879346.0,0.028,95,2026-12-08
-starknet,Starknet,strk,489992156.0,0.0278,96,2026-12-08
-bianrensheng,币安人生 (BinanceLife),币安人生,487937436.0,0.0276,97,2026-12-08
-eutbl,Spiko EU T-Bills Money Market Fund,eutbl,484372620.0,0.0274,98,2026-12-08
-lighter,Lighter,lit,469399530.0,0.0266,99,2026-12-08
-layerzero,LayerZero,zro,427549514.0,0.0242,100,2026-12-08
+bitcoin,Bitcoin,btc,933269435736.0,53.8401,1,2026-12-08
+ethereum,Ethereum,eth,172387135831.0,9.945,2,2026-12-08
+tether,Tether,usdt,171798665011.0,9.911,3,2026-12-08
+usd-coin,USDC,usdc,69469954913.0,4.0077,4,2026-12-08
+binancecoin,BNB,bnb,57763370355.0,3.3324,5,2026-12-08
+ripple,XRP,xrp,49909143527.0,2.8792,6,2026-12-08
+solana,Solana,sol,35072218026.0,2.0233,7,2026-12-08
+figure-heloc,Figure Heloc,figr_heloc,29199364727.0,1.6845,8,2026-12-08
+tron,TRON,trx,25373440661.0,1.4638,9,2026-12-08
+hyperliquid,Hyperliquid,hype,13813636242.0,0.7969,10,2026-12-08
+zcash,Zcash,zec,12524505099.0,0.7225,11,2026-12-08
+leo-token,LEO Token,leo,8275322301.0,0.4774,12,2026-12-08
+dogecoin,Dogecoin,doge,7551978579.0,0.4357,13,2026-12-08
+usds,USDS,usds,7233505722.0,0.4173,14,2026-12-08
+monero,Monero,xmr,6306860583.0,0.3638,15,2026-12-08
+whitebit,WhiteBIT Coin,wbt,5704353243.0,0.3291,16,2026-12-08
+chainlink,Chainlink,link,5577684307.0,0.3218,17,2026-12-08
+cardano,Cardano,ada,4823753238.0,0.2783,18,2026-12-08
+ethena-usde,Ethena USDe,usde,4566316281.0,0.2634,19,2026-12-08
+stellar,Stellar,xlm,4324993425.0,0.2495,20,2026-12-08
+dai,Dai,dai,4209770789.0,0.2429,21,2026-12-08
+near,NEAR Protocol,near,3831243071.0,0.221,22,2026-12-08
+bitcoin-cash,Bitcoin Cash,bch,3711336975.0,0.2141,23,2026-12-08
+tether-gold,Tether Gold,xaut,3037149802.0,0.1752,24,2026-12-08
+ripple-usd,Ripple USD,rlusd,2846026958.0,0.1642,25,2026-12-08
+litecoin,Litecoin,ltc,2740745863.0,0.1581,26,2026-12-08
+canton-network,Canton,cc,2664913749.0,0.1537,27,2026-12-08
+avalanche-2,Avalanche,avax,2522230340.0,0.1455,28,2026-12-08
+global-dollar,Global Dollar,usdg,2497618853.0,0.1441,29,2026-12-08
+sui,Sui,sui,2430763360.0,0.1402,30,2026-12-08
+ondo-us-dollar-yield,Ondo US Dollar Yield,usdy,2362119811.0,0.1363,31,2026-12-08
+uniswap,Uniswap,uni,2335178505.0,0.1347,32,2026-12-08
+paypal-usd,PayPal USD,pyusd,2301854565.0,0.1328,33,2026-12-08
+hashnote-usyc,Circle USYC,usyc,2233526693.0,0.1289,34,2026-12-08
+spiko-amundi-overnight-swap-fund-eur,Spiko Amundi Overnight Swap Fund (EUR),eursafo,2208567325.0,0.1274,35,2026-12-08
+the-open-network,Gram (prev. Toncoin),gram,2199910181.0,0.1269,36,2026-12-08
+hedera-hashgraph,Hedera,hbar,2145103417.0,0.1238,37,2026-12-08
+usd1-wlfi,USD1,usd1,2121203992.0,0.1224,38,2026-12-08
+shiba-inu,Shiba Inu,shib,1922576846.0,0.1109,39,2026-12-08
+blackrock-usd-institutional-digital-liquidity-fund,BlackRock USD Institutional Digital Liquidity Fund,buidl,1810802547.0,0.1045,40,2026-12-08
+crypto-com-chain,Cronos,cro,1805976021.0,0.1042,41,2026-12-08
+bittensor,Bittensor,tao,1765430062.0,0.1018,42,2026-12-08
+quant-network,Quant,qnt,1724800708.0,0.0995,43,2026-12-08
+pax-gold,PAX Gold,paxg,1658049880.0,0.0957,44,2026-12-08
+okb,OKB,okb,1630169904.0,0.094,45,2026-12-08
+united-stables,United Stables,u,1614696137.0,0.0932,46,2026-12-08
+pepe,Pepe,pepe,1551109748.0,0.0895,47,2026-12-08
+open-usd,Open USD,ousd,1498349513.0,0.0864,48,2026-12-08
+memecore,MemeCore,m,1464199156.0,0.0845,50,2026-12-08
+falcon-finance,Falcon USD,usdf,1463937362.0,0.0845,49,2026-12-08
+bitway,Bitway,btw,1433362410.0,0.0827,51,2026-12-08
+aave,Aave,aave,1389342975.0,0.0802,52,2026-12-08
+usdd,USDD,usdd,1369418560.0,0.079,53,2026-12-08
+bfusd,BFUSD,bfusd,1318341695.0,0.0761,54,2026-12-08
+rain,Rain,rain,1265611663.0,0.073,55,2026-12-08
+ethena,Ethena,ena,1256652355.0,0.0725,56,2026-12-08
+just,JUST,jst,1162918333.0,0.0671,57,2026-12-08
+htx-dao,HTX DAO,htx,1143913986.0,0.066,58,2026-12-08
+pieverse,Pieverse,pieverse,1136386374.0,0.0656,59,2026-12-08
+venice-token,Venice Token,vvv,1114127102.0,0.0643,60,2026-12-08
+ondo-finance,Ondo,ondo,1079289020.0,0.0623,61,2026-12-08
+sky,Sky,sky,1011405442.0,0.0583,62,2026-12-08
+aster-2,Aster,aster,999496794.0,0.0577,63,2026-12-08
+usdgo,USDGO,usdgo,967847189.0,0.0558,64,2026-12-08
+algorand,Algorand,algo,929571387.0,0.0536,65,2026-12-08
+bitget-token,Bitget Token,bgb,902690579.0,0.0521,66,2026-12-08
+polkadot,Polkadot,dot,901089009.0,0.052,67,2026-12-08
+morpho,Morpho,morpho,896090847.0,0.0517,68,2026-12-08
+internet-computer,Internet Computer,icp,889367030.0,0.0513,69,2026-12-08
+mantle,Mantle,mnt,839973181.0,0.0485,70,2026-12-08
+pump-fun,Pump.fun,pump,820050543.0,0.0473,71,2026-12-08
+superstate-short-duration-us-government-securities-fund-ustb,Invesco Short Duration US Government Securities Fund,ustb,796397887.0,0.0459,72,2026-12-08
+worldcoin-wld,Worldcoin,wld,773772308.0,0.0446,73,2026-12-08
+gho,GHO,gho,763432631.0,0.044,74,2026-12-08
+kaspa,Kaspa,kas,755295142.0,0.0436,75,2026-12-08
+ethereum-classic,Ethereum Classic,etc,744723564.0,0.043,76,2026-12-08
+gatechain-token,Gate,gt,730762420.0,0.0422,77,2026-12-08
+midnight-3,Midnight,night,720779884.0,0.0416,78,2026-12-08
+arbitrum,Arbitrum,arb,719482108.0,0.0415,79,2026-12-08
+sofiusd,SoFiUSD,sofid,710898746.0,0.041,80,2026-12-08
+jupiter-exchange-solana,Jupiter,jup,650788110.0,0.0375,81,2026-12-08
+polygon-ecosystem-token,POL (ex-MATIC),pol,639577691.0,0.0369,82,2026-12-08
+kucoin-shares,KuCoin,kcs,635724228.0,0.0367,83,2026-12-08
+janus-henderson-anemoy-aaa-clo-fund,Janus Henderson Anemoy AAA CLO Fund,jaaa,613526721.0,0.0354,84,2026-12-08
+render-token,Render,render,598659163.0,0.0345,85,2026-12-08
+cosmos,Cosmos Hub,atom,552886217.0,0.0319,86,2026-12-08
+pi-network,Pi Network,pi,549912186.0,0.0317,87,2026-12-08
+beldex,Beldex,bdx,546440023.0,0.0315,88,2026-12-08
+usual-usd,Usual USD,usd0,534893614.0,0.0309,89,2026-12-08
+pearl-2,Pearl,pearl,529730916.0,0.0306,90,2026-12-08
+xdce-crowd-sale,XDC Network,xdc,507612844.0,0.0293,92,2026-12-08
+euro-coin,EURC,eurc,508457396.0,0.0293,91,2026-12-08
+nexo,NEXO,nexo,502359290.0,0.029,93,2026-12-08
+injective-protocol,Injective,inj,500666132.0,0.0289,94,2026-12-08
+true-usd,TrueUSD,tusd,494227610.0,0.0285,95,2026-12-08
+eutbl,Spiko EU T-Bills Money Market Fund,eutbl,487863666.0,0.0281,96,2026-12-08
+bianrensheng,币安人生 (BinanceLife),币安人生,470238545.0,0.0271,97,2026-12-08
+lighter,Lighter,lit,456322127.0,0.0263,98,2026-12-08
+layerzero,LayerZero,zro,421622483.0,0.0243,99,2026-12-08
+pancakeswap-token,PancakeSwap,cake,411069832.0,0.0237,100,2026-12-08
