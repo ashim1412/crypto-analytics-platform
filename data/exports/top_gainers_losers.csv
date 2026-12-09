@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-pieverse,Pieverse,pieverse,4.14,8.30955,gainer,1,2026-12-08
-monero,Monero,xmr,334.74,6.69061,gainer,2,2026-12-08
-aave,Aave,aave,89.95,6.60685,gainer,3,2026-12-08
-near,NEAR Protocol,near,2.92,5.55815,gainer,4,2026-12-08
-figure-heloc,Figure Heloc,figr_heloc,1.052,3.26888,gainer,5,2026-12-08
-ethena,Ethena,ena,0.092443,3.22888,gainer,6,2026-12-08
-xdce-crowd-sale,XDC Network,xdc,0.02544848,3.04289,gainer,7,2026-12-08
-quant-network,Quant,qnt,118.49,1.89568,gainer,8,2026-12-08
-polkadot,Polkadot,dot,0.525182,1.86387,gainer,9,2026-12-08
-pepe,Pepe,pepe,3.69e-06,1.69392,gainer,10,2026-12-08
-pearl-2,Pearl,pearl,1.32,-10.38299,loser,1,2026-12-08
-algorand,Algorand,algo,0.102314,-9.33147,loser,2,2026-12-08
-mantle,Mantle,mnt,0.253615,-8.43977,loser,3,2026-12-08
-venice-token,Venice Token,vvv,22.55,-6.77945,loser,4,2026-12-08
-canton-network,Canton,cc,0.066317,-6.04768,loser,5,2026-12-08
-rain,Rain,rain,0.00177155,-5.49093,loser,6,2026-12-08
-layerzero,LayerZero,zro,0.64329,-5.46245,loser,7,2026-12-08
-midnight-3,Midnight,night,0.04340113,-5.3448,loser,8,2026-12-08
-nexo,NEXO,nexo,0.502359,-5.25424,loser,9,2026-12-08
-bitway,Bitway,btw,2.0,-5.0707,loser,10,2026-12-08
+ethena,Ethena,ena,0.10731,20.78554,gainer,1,2026-12-09
+monero,Monero,xmr,345.67,6.99485,gainer,2,2026-12-09
+okb,OKB,okb,79.92,5.89085,gainer,3,2026-12-09
+figure-heloc,Figure Heloc,figr_heloc,1.059,3.87859,gainer,4,2026-12-09
+aave,Aave,aave,87.72,2.87864,gainer,5,2026-12-09
+pepe,Pepe,pepe,3.67e-06,1.81367,gainer,6,2026-12-09
+xdce-crowd-sale,XDC Network,xdc,0.02449232,1.23278,gainer,7,2026-12-09
+just,JUST,jst,0.146778,1.13567,gainer,8,2026-12-09
+tron,TRON,trx,0.268333,1.05569,gainer,9,2026-12-09
+hyperliquid,Hyperliquid,hype,58.53,0.9872,gainer,10,2026-12-09
+algorand,Algorand,algo,0.094397,-16.56624,loser,1,2026-12-09
+rain,Rain,rain,0.00167973,-8.61685,loser,2,2026-12-09
+bitway,Bitway,btw,2.04,-7.94337,loser,3,2026-12-09
+morpho,Morpho,morpho,1.2,-7.11006,loser,4,2026-12-09
+internet-computer,Internet Computer,icp,1.56,-4.40486,loser,5,2026-12-09
+injective-protocol,Injective,inj,5.04,-4.32514,loser,6,2026-12-09
+the-open-network,Gram (prev. Toncoin),gram,0.747677,-4.21805,loser,7,2026-12-09
+pearl-2,Pearl,pearl,1.34,-4.1561,loser,8,2026-12-09
+mantle,Mantle,mnt,0.250076,-3.97092,loser,9,2026-12-09
+venice-token,Venice Token,vvv,22.51,-3.96328,loser,10,2026-12-09
