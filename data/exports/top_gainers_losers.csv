@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-ethena,Ethena,ena,0.10731,20.78554,gainer,1,2026-12-09
-monero,Monero,xmr,345.67,6.99485,gainer,2,2026-12-09
-okb,OKB,okb,79.92,5.89085,gainer,3,2026-12-09
-figure-heloc,Figure Heloc,figr_heloc,1.059,3.87859,gainer,4,2026-12-09
-aave,Aave,aave,87.72,2.87864,gainer,5,2026-12-09
-pepe,Pepe,pepe,3.67e-06,1.81367,gainer,6,2026-12-09
-xdce-crowd-sale,XDC Network,xdc,0.02449232,1.23278,gainer,7,2026-12-09
-just,JUST,jst,0.146778,1.13567,gainer,8,2026-12-09
-tron,TRON,trx,0.268333,1.05569,gainer,9,2026-12-09
-hyperliquid,Hyperliquid,hype,58.53,0.9872,gainer,10,2026-12-09
-algorand,Algorand,algo,0.094397,-16.56624,loser,1,2026-12-09
-rain,Rain,rain,0.00167973,-8.61685,loser,2,2026-12-09
-bitway,Bitway,btw,2.04,-7.94337,loser,3,2026-12-09
-morpho,Morpho,morpho,1.2,-7.11006,loser,4,2026-12-09
-internet-computer,Internet Computer,icp,1.56,-4.40486,loser,5,2026-12-09
-injective-protocol,Injective,inj,5.04,-4.32514,loser,6,2026-12-09
-the-open-network,Gram (prev. Toncoin),gram,0.747677,-4.21805,loser,7,2026-12-09
-pearl-2,Pearl,pearl,1.34,-4.1561,loser,8,2026-12-09
-mantle,Mantle,mnt,0.250076,-3.97092,loser,9,2026-12-09
-venice-token,Venice Token,vvv,22.51,-3.96328,loser,10,2026-12-09
+bitway,Bitway,btw,2.07,9.0756,gainer,1,2026-12-09
+nexo,NEXO,nexo,0.55206,6.19895,gainer,2,2026-12-09
+pearl-2,Pearl,pearl,1.39,5.84189,gainer,3,2026-12-09
+bitcoin,Bitcoin,btc,49565.0,4.35534,gainer,4,2026-12-09
+hyperliquid,Hyperliquid,hype,61.81,3.89782,gainer,5,2026-12-09
+canton-network,Canton,cc,0.069427,3.49468,gainer,6,2026-12-09
+bianrensheng,币安人生 (BinanceLife),币安人生,0.486708,3.37019,gainer,7,2026-12-09
+whitebit,WhiteBIT Coin,wbt,50.87,3.28413,gainer,8,2026-12-09
+monero,Monero,xmr,348.98,3.10997,gainer,9,2026-12-09
+ethereum,Ethereum,eth,1475.25,2.65117,gainer,10,2026-12-09
+memecore,MemeCore,m,0.551109,-13.801,loser,1,2026-12-09
+algorand,Algorand,algo,0.09185,-8.40847,loser,2,2026-12-09
+near,NEAR Protocol,near,2.73,-7.76681,loser,3,2026-12-09
+xdce-crowd-sale,XDC Network,xdc,0.02371332,-7.76203,loser,4,2026-12-09
+ethena,Ethena,ena,0.098344,-7.43002,loser,5,2026-12-09
+rain,Rain,rain,0.00163318,-6.70712,loser,6,2026-12-09
+kaspa,Kaspa,kas,0.02578176,-5.72523,loser,7,2026-12-09
+beldex,Beldex,bdx,0.067936,-5.40257,loser,8,2026-12-09
+arbitrum,Arbitrum,arb,0.098648,-5.04149,loser,9,2026-12-09
+pepe,Pepe,pepe,3.59e-06,-3.85499,loser,10,2026-12-09
