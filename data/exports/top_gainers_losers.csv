@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-bitway,Bitway,btw,2.07,9.0756,gainer,1,2026-12-09
-nexo,NEXO,nexo,0.55206,6.19895,gainer,2,2026-12-09
-pearl-2,Pearl,pearl,1.39,5.84189,gainer,3,2026-12-09
-bitcoin,Bitcoin,btc,49565.0,4.35534,gainer,4,2026-12-09
-hyperliquid,Hyperliquid,hype,61.81,3.89782,gainer,5,2026-12-09
-canton-network,Canton,cc,0.069427,3.49468,gainer,6,2026-12-09
-bianrensheng,币安人生 (BinanceLife),币安人生,0.486708,3.37019,gainer,7,2026-12-09
-whitebit,WhiteBIT Coin,wbt,50.87,3.28413,gainer,8,2026-12-09
-monero,Monero,xmr,348.98,3.10997,gainer,9,2026-12-09
-ethereum,Ethereum,eth,1475.25,2.65117,gainer,10,2026-12-09
-memecore,MemeCore,m,0.551109,-13.801,loser,1,2026-12-09
-algorand,Algorand,algo,0.09185,-8.40847,loser,2,2026-12-09
-near,NEAR Protocol,near,2.73,-7.76681,loser,3,2026-12-09
-xdce-crowd-sale,XDC Network,xdc,0.02371332,-7.76203,loser,4,2026-12-09
-ethena,Ethena,ena,0.098344,-7.43002,loser,5,2026-12-09
-rain,Rain,rain,0.00163318,-6.70712,loser,6,2026-12-09
-kaspa,Kaspa,kas,0.02578176,-5.72523,loser,7,2026-12-09
-beldex,Beldex,bdx,0.067936,-5.40257,loser,8,2026-12-09
-arbitrum,Arbitrum,arb,0.098648,-5.04149,loser,9,2026-12-09
-pepe,Pepe,pepe,3.59e-06,-3.85499,loser,10,2026-12-09
+bitway,Bitway,btw,2.31,20.08526,gainer,1,2026-12-10
+lighter,Lighter,lit,1.99,12.94777,gainer,2,2026-12-10
+venice-token,Venice Token,vvv,25.69,11.86447,gainer,3,2026-12-10
+pearl-2,Pearl,pearl,1.48,7.17182,gainer,4,2026-12-10
+layerzero,LayerZero,zro,0.690522,6.41057,gainer,5,2026-12-10
+aave,Aave,aave,93.3,5.31281,gainer,6,2026-12-10
+polkadot,Polkadot,dot,0.543425,5.22395,gainer,7,2026-12-10
+morpho,Morpho,morpho,1.27,4.83823,gainer,8,2026-12-10
+pump-fun,Pump.fun,pump,0.00249021,4.56077,gainer,9,2026-12-10
+render-token,Render,render,1.11,3.43264,gainer,10,2026-12-10
+memecore,MemeCore,m,0.534665,-10.92272,loser,1,2026-12-10
+algorand,Algorand,algo,0.092051,-3.42807,loser,2,2026-12-10
+sky,Sky,sky,0.04289732,-3.37798,loser,3,2026-12-10
+midnight-3,Midnight,night,0.04317756,-3.19837,loser,4,2026-12-10
+beldex,Beldex,bdx,0.067657,-2.79651,loser,5,2026-12-10
+ethena,Ethena,ena,0.099469,-2.3856,loser,6,2026-12-10
+mantle,Mantle,mnt,0.250059,-2.22479,loser,7,2026-12-10
+bitcoin-cash,Bitcoin Cash,bch,184.41,-2.05714,loser,8,2026-12-10
+rain,Rain,rain,0.00162861,-2.02771,loser,9,2026-12-10
+monero,Monero,xmr,344.19,-1.89523,loser,10,2026-12-10
