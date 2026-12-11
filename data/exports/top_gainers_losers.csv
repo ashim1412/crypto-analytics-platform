@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-bitway,Bitway,btw,2.31,20.08526,gainer,1,2026-12-10
-lighter,Lighter,lit,1.99,12.94777,gainer,2,2026-12-10
-venice-token,Venice Token,vvv,25.69,11.86447,gainer,3,2026-12-10
-pearl-2,Pearl,pearl,1.48,7.17182,gainer,4,2026-12-10
-layerzero,LayerZero,zro,0.690522,6.41057,gainer,5,2026-12-10
-aave,Aave,aave,93.3,5.31281,gainer,6,2026-12-10
-polkadot,Polkadot,dot,0.543425,5.22395,gainer,7,2026-12-10
-morpho,Morpho,morpho,1.27,4.83823,gainer,8,2026-12-10
-pump-fun,Pump.fun,pump,0.00249021,4.56077,gainer,9,2026-12-10
-render-token,Render,render,1.11,3.43264,gainer,10,2026-12-10
-memecore,MemeCore,m,0.534665,-10.92272,loser,1,2026-12-10
-algorand,Algorand,algo,0.092051,-3.42807,loser,2,2026-12-10
-sky,Sky,sky,0.04289732,-3.37798,loser,3,2026-12-10
-midnight-3,Midnight,night,0.04317756,-3.19837,loser,4,2026-12-10
-beldex,Beldex,bdx,0.067657,-2.79651,loser,5,2026-12-10
-ethena,Ethena,ena,0.099469,-2.3856,loser,6,2026-12-10
-mantle,Mantle,mnt,0.250059,-2.22479,loser,7,2026-12-10
-bitcoin-cash,Bitcoin Cash,bch,184.41,-2.05714,loser,8,2026-12-10
-rain,Rain,rain,0.00162861,-2.02771,loser,9,2026-12-10
-monero,Monero,xmr,344.19,-1.89523,loser,10,2026-12-10
+bitway,Bitway,btw,3.45,49.73244,gainer,1,2026-12-11
+rain,Rain,rain,0.00192946,15.53732,gainer,2,2026-12-11
+algorand,Algorand,algo,0.100316,7.53119,gainer,3,2026-12-11
+pieverse,Pieverse,pieverse,4.48,5.99447,gainer,4,2026-12-11
+pepe,Pepe,pepe,3.69e-06,2.53087,gainer,5,2026-12-11
+bianrensheng,币安人生 (BinanceLife),币安人生,0.499679,2.20021,gainer,6,2026-12-11
+litecoin,Litecoin,ltc,36.49,1.86114,gainer,7,2026-12-11
+xdce-crowd-sale,XDC Network,xdc,0.02399493,1.76802,gainer,8,2026-12-11
+leo-token,LEO Token,leo,9.31,1.56127,gainer,9,2026-12-11
+pearl-2,Pearl,pearl,1.46,1.06843,gainer,10,2026-12-11
+venice-token,Venice Token,vvv,22.49,-11.55968,loser,1,2026-12-11
+sky,Sky,sky,0.04014492,-7.50011,loser,2,2026-12-11
+jupiter-exchange-solana,Jupiter,jup,0.191958,-7.14725,loser,3,2026-12-11
+ethena,Ethena,ena,0.093689,-6.71321,loser,4,2026-12-11
+zcash,Zcash,zec,744.87,-6.5718,loser,5,2026-12-11
+near,NEAR Protocol,near,2.61,-6.54788,loser,6,2026-12-11
+injective-protocol,Injective,inj,4.93,-6.40776,loser,7,2026-12-11
+hyperliquid,Hyperliquid,hype,59.29,-6.18292,loser,8,2026-12-11
+arbitrum,Arbitrum,arb,0.097464,-6.17197,loser,9,2026-12-11
+layerzero,LayerZero,zro,0.656505,-5.76349,loser,10,2026-12-11
