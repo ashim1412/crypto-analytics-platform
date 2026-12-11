@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-bitway,Bitway,btw,3.45,49.73244,gainer,1,2026-12-11
-rain,Rain,rain,0.00192946,15.53732,gainer,2,2026-12-11
-algorand,Algorand,algo,0.100316,7.53119,gainer,3,2026-12-11
-pieverse,Pieverse,pieverse,4.48,5.99447,gainer,4,2026-12-11
-pepe,Pepe,pepe,3.69e-06,2.53087,gainer,5,2026-12-11
-bianrensheng,币安人生 (BinanceLife),币安人生,0.499679,2.20021,gainer,6,2026-12-11
-litecoin,Litecoin,ltc,36.49,1.86114,gainer,7,2026-12-11
-xdce-crowd-sale,XDC Network,xdc,0.02399493,1.76802,gainer,8,2026-12-11
-leo-token,LEO Token,leo,9.31,1.56127,gainer,9,2026-12-11
-pearl-2,Pearl,pearl,1.46,1.06843,gainer,10,2026-12-11
-venice-token,Venice Token,vvv,22.49,-11.55968,loser,1,2026-12-11
-sky,Sky,sky,0.04014492,-7.50011,loser,2,2026-12-11
-jupiter-exchange-solana,Jupiter,jup,0.191958,-7.14725,loser,3,2026-12-11
-ethena,Ethena,ena,0.093689,-6.71321,loser,4,2026-12-11
-zcash,Zcash,zec,744.87,-6.5718,loser,5,2026-12-11
-near,NEAR Protocol,near,2.61,-6.54788,loser,6,2026-12-11
-injective-protocol,Injective,inj,4.93,-6.40776,loser,7,2026-12-11
-hyperliquid,Hyperliquid,hype,59.29,-6.18292,loser,8,2026-12-11
-arbitrum,Arbitrum,arb,0.097464,-6.17197,loser,9,2026-12-11
-layerzero,LayerZero,zro,0.656505,-5.76349,loser,10,2026-12-11
+bitway,Bitway,btw,4.53,70.98774,gainer,1,2026-12-11
+pearl-2,Pearl,pearl,1.62,11.45191,gainer,2,2026-12-11
+pi-network,Pi Network,pi,0.053085,9.39096,gainer,3,2026-12-11
+litecoin,Litecoin,ltc,38.78,6.39048,gainer,4,2026-12-11
+pieverse,Pieverse,pieverse,4.61,4.71792,gainer,5,2026-12-11
+okb,OKB,okb,84.52,4.22148,gainer,6,2026-12-11
+bitcoin-cash,Bitcoin Cash,bch,190.83,4.14899,gainer,7,2026-12-11
+stellar,Stellar,xlm,0.122552,4.11824,gainer,8,2026-12-11
+the-open-network,Gram (prev. Toncoin),gram,0.77982,3.82615,gainer,9,2026-12-11
+just,JUST,jst,0.148013,3.25239,gainer,10,2026-12-11
+venice-token,Venice Token,vvv,21.81,-8.88172,loser,1,2026-12-11
+rain,Rain,rain,0.00180246,-8.36405,loser,2,2026-12-11
+zcash,Zcash,zec,718.88,-5.22818,loser,3,2026-12-11
+lighter,Lighter,lit,1.87,-4.70804,loser,4,2026-12-11
+kucoin-shares,KuCoin,kcs,4.3,-4.68207,loser,5,2026-12-11
+monero,Monero,xmr,326.8,-4.36988,loser,6,2026-12-11
+midnight-3,Midnight,night,0.03984072,-3.7992,loser,7,2026-12-11
+pump-fun,Pump.fun,pump,0.00234347,-3.29858,loser,8,2026-12-11
+mantle,Mantle,mnt,0.235829,-3.20543,loser,9,2026-12-11
+crypto-com-chain,Cronos,cro,0.03394424,-3.13412,loser,10,2026-12-11
