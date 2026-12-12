@@ -1,101 +1,101 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,price_change_pct_7d,market_rank,abs_change_24h
-bitway,Bitway,btw,4.53,70.98774,40.3431,24,70.98774
-pearl-2,Pearl,pearl,1.62,11.45191,14.0398,82,11.45191
-pi-network,Pi Network,pi,0.053085,9.39096,6.9931,85,9.39096
-venice-token,Venice Token,vvv,21.81,-8.88172,-4.6727,61,8.88172
-rain,Rain,rain,0.00180246,-8.36405,23.7222,55,8.36405
-litecoin,Litecoin,ltc,38.78,6.39048,3.4118,25,6.39048
-zcash,Zcash,zec,718.88,-5.22818,-26.1861,11,5.22818
-pieverse,Pieverse,pieverse,4.61,4.71792,63.8715,56,4.71792
-lighter,Lighter,lit,1.87,-4.70804,-17.1566,99,4.70804
-kucoin-shares,KuCoin,kcs,4.3,-4.68207,-15.2213,86,4.68207
-monero,Monero,xmr,326.8,-4.36988,2.6905,15,4.36988
-okb,OKB,okb,84.52,4.22148,6.4109,42,4.22148
-bitcoin-cash,Bitcoin Cash,bch,190.83,4.14899,-3.0213,22,4.14899
-stellar,Stellar,xlm,0.122552,4.11824,9.4744,20,4.11824
-the-open-network,Gram (prev. Toncoin),gram,0.77982,3.82615,-2.6382,36,3.82615
-midnight-3,Midnight,night,0.03984072,-3.7992,-18.9162,81,3.7992
-pump-fun,Pump.fun,pump,0.00234347,-3.29858,-5.1879,70,3.29858
-just,JUST,jst,0.148013,3.25239,1.3657,58,3.25239
-mantle,Mantle,mnt,0.235829,-3.20543,-29.8655,71,3.20543
-memecore,MemeCore,m,0.544005,3.18455,-7.7741,57,3.18455
-crypto-com-chain,Cronos,cro,0.03394424,-3.13412,-0.5426,43,3.13412
-layerzero,LayerZero,zro,0.644853,-3.12312,-21.2793,100,3.12312
-solana,Solana,sol,57.11,-3.10278,-8.6841,7,3.10278
-kaspa,Kaspa,kas,0.02388017,-3.0648,3.1468,80,3.0648
-aave,Aave,aave,88.82,-2.67098,2.0348,52,2.67098
-near,NEAR Protocol,near,2.57,-2.66553,-21.2808,23,2.66553
-internet-computer,Internet Computer,icp,1.5,-2.55485,-11.5036,69,2.55485
-aster-2,Aster,aster,0.389072,-2.53366,-0.3161,63,2.53366
-ondo-finance,Ondo,ondo,0.217924,-2.39824,-12.2786,62,2.39824
-pepe,Pepe,pepe,3.56e-06,-2.39096,13.1959,49,2.39096
-bianrensheng,币安人生 (BinanceLife),币安人生,0.484986,-2.28654,10.6053,96,2.28654
-quant-network,Quant,qnt,114.38,-2.23775,-10.2213,46,2.23775
-beldex,Beldex,bdx,0.067976,2.21441,-2.3676,89,2.21441
-sky,Sky,sky,0.04047324,-1.95984,-5.0505,64,1.95984
-render-token,Render,render,1.053,-1.95277,-8.3516,87,1.95277
-algorand,Algorand,algo,0.10097,1.87237,5.1054,66,1.87237
-gatechain-token,Gate,gt,6.14,-1.86357,-2.8248,76,1.86357
-ripple,XRP,xrp,0.774499,-1.85476,-0.3138,6,1.85476
-hedera-hashgraph,Hedera,hbar,0.04637539,-1.76984,-1.6044,40,1.76984
-injective-protocol,Injective,inj,4.92,-1.71756,-19.4758,94,1.71756
-polygon-ecosystem-token,POL (ex-MATIC),pol,0.062462,1.6229,-5.5428,79,1.6229
-whitebit,WhiteBIT Coin,wbt,48.36,-1.29991,-4.3571,16,1.29991
-bitcoin,Bitcoin,btc,46797.0,-1.28435,-4.1041,1,1.28435
-chainlink,Chainlink,link,7.19,-1.24225,-12.2475,17,1.24225
-hyperliquid,Hyperliquid,hype,59.87,-1.21088,-6.2167,10,1.21088
-ethereum,Ethereum,eth,1445.19,-1.17165,-5.984,2,1.17165
-nexo,NEXO,nexo,0.523262,-1.11489,0.0778,91,1.11489
-ethena,Ethena,ena,0.096313,1.07971,-0.0253,54,1.07971
-jupiter-exchange-solana,Jupiter,jup,0.193382,-1.02561,-12.3165,83,1.02561
-dogecoin,Dogecoin,doge,0.04721655,-0.95405,-12.3569,13,0.95405
-tether-gold,Tether Gold,xaut,3706.29,0.93438,-1.3857,26,0.93438
-cosmos,Cosmos Hub,atom,1.005,0.92801,-5.3351,88,0.92801
-pax-gold,PAX Gold,paxg,3704.95,0.89727,-1.3781,47,0.89727
-arbitrum,Arbitrum,arb,0.09764,-0.77605,-21.0588,78,0.77605
-tron,TRON,trx,0.268074,-0.70513,-1.5134,9,0.70513
-uniswap,Uniswap,uni,3.75,-0.63038,-8.9098,35,0.63038
-figure-heloc,Figure Heloc,figr_heloc,1.003,-0.62855,-3.2038,8,0.62855
-bitget-token,Bitget Token,bgb,1.29,-0.56968,-6.8624,68,0.56968
-pancakeswap-token,PancakeSwap,cake,1.35,-0.53049,-1.0646,98,0.53049
-sui,Sui,sui,0.5761,-0.5221,-6.176,33,0.5221
-worldcoin-wld,Worldcoin,wld,0.202137,-0.50104,-7.0734,72,0.50104
-cardano,Cardano,ada,0.124998,-0.43552,-7.2957,18,0.43552
-canton-network,Canton,cc,0.069052,0.40048,-2.2324,28,0.40048
-polkadot,Polkadot,dot,0.53825,0.39401,-6.6205,65,0.39401
-xdce-crowd-sale,XDC Network,xdc,0.02412339,0.35161,-4.6632,97,0.35161
-shiba-inu,Shiba Inu,shib,3.23e-06,-0.34602,-2.2309,41,0.34602
-htx-dao,HTX DAO,htx,1.3e-06,-0.34333,-1.3057,59,0.34333
-leo-token,LEO Token,leo,9.32,0.29951,1.9596,12,0.29951
-morpho,Morpho,morpho,1.28,0.2777,-19.2584,67,0.2777
-avalanche-2,Avalanche,avax,5.65,0.23548,-4.574,29,0.23548
-ethereum-classic,Ethereum Classic,etc,4.58,0.21094,-7.8153,75,0.21094
-bittensor,Bittensor,tao,145.47,-0.21076,-10.1782,44,0.21076
-spiko-amundi-overnight-swap-fund-eur,Spiko Amundi Overnight Swap Fund (EUR),eursafo,1.1,0.21013,-0.3955,37,0.21013
-eutbl,Spiko EU T-Bills Money Market Fund,eutbl,1.15,0.20858,-0.401,95,0.20858
-euro-coin,EURC,eurc,1.078,0.17486,-0.3653,92,0.17486
-true-usd,TrueUSD,tusd,0.998867,-0.04865,0.1144,93,0.04865
-usual-usd,Usual USD,usd0,0.998847,0.04221,0.0015,90,0.04221
+pearl-2,Pearl,pearl,1.63,10.14508,18.9281,79,10.14508
+bitway,Bitway,btw,4.37,7.56503,35.7121,24,7.56503
+kucoin-shares,KuCoin,kcs,4.23,-5.65008,-5.1342,86,5.65008
+litecoin,Litecoin,ltc,38.94,5.62763,15.9453,25,5.62763
+kaspa,Kaspa,kas,0.02329403,-5.52863,12.4487,81,5.52863
+midnight-3,Midnight,night,0.03896407,-4.98765,-13.6564,82,4.98765
+mantle,Mantle,mnt,0.232195,-4.75203,-16.7055,71,4.75203
+pi-network,Pi Network,pi,0.053536,4.50612,13.4265,85,4.50612
+rain,Rain,rain,0.00180321,-4.48116,25.9857,55,4.48116
+okb,OKB,okb,85.82,4.42015,21.6832,42,4.42015
+pieverse,Pieverse,pieverse,4.47,-4.32835,57.8377,57,4.32835
+near,NEAR Protocol,near,2.54,-3.85143,-6.4721,23,3.85143
+bianrensheng,币安人生 (BinanceLife),币安人生,0.473244,-3.36744,-0.5333,99,3.36744
+stellar,Stellar,xlm,0.124127,3.2422,16.0971,20,3.2422
+avalanche-2,Avalanche,avax,5.8,3.00219,6.881,29,3.00219
+just,JUST,jst,0.150791,2.68256,10.1131,58,2.68256
+polkadot,Polkadot,dot,0.535389,-2.6556,7.0357,65,2.6556
+quant-network,Quant,qnt,113.04,-2.51493,-0.7029,46,2.51493
+the-open-network,Gram (prev. Toncoin),gram,0.775147,2.40441,7.1233,36,2.40441
+memecore,MemeCore,m,0.550895,2.30028,18.6647,56,2.30028
+internet-computer,Internet Computer,icp,1.5,-2.29544,1.3839,69,2.29544
+zcash,Zcash,zec,738.51,2.20755,-8.8886,11,2.20755
+aave,Aave,aave,87.58,-2.08916,15.4008,52,2.08916
+binancecoin,BNB,bnb,449.45,2.00045,3.0843,5,2.00045
+chainlink,Chainlink,link,7.21,1.97853,-2.7976,17,1.97853
+ethereum-classic,Ethereum Classic,etc,4.61,1.95197,7.675,74,1.95197
+ethena,Ethena,ena,0.09809,1.92406,12.9914,53,1.92406
+bitcoin-cash,Bitcoin Cash,bch,185.55,1.86007,14.3891,22,1.86007
+bitcoin,Bitcoin,btc,47590.0,1.82848,8.2452,1,1.82848
+hyperliquid,Hyperliquid,hype,60.08,1.80856,5.5187,10,1.80856
+arbitrum,Arbitrum,arb,0.098326,1.66892,-2.6163,78,1.66892
+gatechain-token,Gate,gt,6.23,1.61326,1.0389,75,1.61326
+polygon-ecosystem-token,POL (ex-MATIC),pol,0.061603,-1.58776,3.8176,80,1.58776
+whitebit,WhiteBIT Coin,wbt,49.07,1.43149,6.5597,16,1.43149
+algorand,Algorand,algo,0.099084,1.39214,-2.5321,67,1.39214
+pancakeswap-token,PancakeSwap,cake,1.36,1.3149,7.5361,98,1.3149
+ondo-finance,Ondo,ondo,0.215539,-1.2574,-1.9716,62,1.2574
+xdce-crowd-sale,XDC Network,xdc,0.02390226,-1.24074,4.888,97,1.24074
+pump-fun,Pump.fun,pump,0.00232165,-1.20203,4.679,70,1.20203
+sui,Sui,sui,0.582092,1.14292,4.7513,33,1.14292
+lighter,Lighter,lit,1.92,-1.08455,-8.3789,96,1.08455
+monero,Monero,xmr,333.38,1.02355,27.5144,15,1.02355
+venice-token,Venice Token,vvv,22.22,1.00462,-0.2736,61,1.00462
+dogecoin,Dogecoin,doge,0.04758719,0.98413,5.845,13,0.98413
+solana,Solana,sol,57.79,0.97691,2.4651,7,0.97691
+beldex,Beldex,bdx,0.068663,-0.90761,0.9921,89,0.90761
+jupiter-exchange-solana,Jupiter,jup,0.192815,0.86687,5.5944,83,0.86687
+bittensor,Bittensor,tao,146.24,0.85034,0.7662,44,0.85034
+cosmos,Cosmos Hub,atom,0.99891,-0.81529,2.4986,88,0.81529
+render-token,Render,render,1.056,-0.81454,2.5358,87,0.81454
+ethereum,Ethereum,eth,1461.48,0.80116,4.6848,2,0.80116
+tron,TRON,trx,0.271462,0.7409,5.0357,9,0.7409
+htx-dao,HTX DAO,htx,1.3e-06,0.71679,3.2781,59,0.71679
+canton-network,Canton,cc,0.069946,-0.61178,7.8557,28,0.61178
+pepe,Pepe,pepe,3.61e-06,0.59906,29.7586,49,0.59906
+ripple,XRP,xrp,0.780505,0.55179,4.49,6,0.55179
+aster-2,Aster,aster,0.388176,-0.43846,5.2443,63,0.43846
+euro-coin,EURC,eurc,1.077,-0.41845,-0.1853,92,0.41845
+uniswap,Uniswap,uni,3.78,0.40253,-0.1907,35,0.40253
+eutbl,Spiko EU T-Bills Money Market Fund,eutbl,1.15,-0.34223,-0.3724,95,0.34223
+spiko-amundi-overnight-swap-fund-eur,Spiko Amundi Overnight Swap Fund (EUR),eursafo,1.1,-0.34069,-0.3668,37,0.34069
+hedera-hashgraph,Hedera,hbar,0.04709343,0.3394,6.1693,38,0.3394
+layerzero,LayerZero,zro,0.638534,0.32522,-10.3267,100,0.32522
+injective-protocol,Injective,inj,4.89,-0.27263,2.5096,94,0.27263
+bitget-token,Bitget Token,bgb,1.29,0.25254,-0.4936,66,0.25254
+sky,Sky,sky,0.0402092,-0.24302,-4.7107,64,0.24302
+ondo-us-dollar-yield,Ondo US Dollar Yield,usdy,1.15,-0.20006,0.0191,34,0.20006
+leo-token,LEO Token,leo,9.3,-0.19359,5.4604,12,0.19359
+usdd,USDD,usdd,0.997093,-0.16744,-0.102,51,0.16744
+shiba-inu,Shiba Inu,shib,3.23e-06,0.15863,8.7422,41,0.15863
+worldcoin-wld,Worldcoin,wld,0.200899,-0.1454,5.2637,72,0.1454
+nexo,NEXO,nexo,0.535794,0.14509,10.9319,90,0.14509
+true-usd,TrueUSD,tusd,0.998828,0.07321,0.0163,93,0.07321
+crypto-com-chain,Cronos,cro,0.03387827,-0.05772,6.9859,43,0.05772
+open-usd,Open USD,ousd,0.999686,0.0557,0.1177,50,0.0557
+morpho,Morpho,morpho,1.27,-0.05423,-4.4074,68,0.05423
+ethena-usde,Ethena USDe,usde,0.999888,0.04835,0.0969,19,0.04835
 hashnote-usyc,Circle USYC,usyc,1.15,0.04062,0.0686,31,0.04062
-binancecoin,BNB,bnb,443.91,0.0348,-7.3221,5,0.0348
-gho,GHO,gho,0.999203,-0.03071,0.0769,73,0.03071
-usdd,USDD,usdd,0.998849,0.02073,0.1015,51,0.02073
-united-stables,United Stables,u,0.9999,-0.0178,0.1726,45,0.0178
-ethena-usde,Ethena USDe,usde,0.999682,0.01749,0.1001,19,0.01749
-usd1-wlfi,USD1,usd1,0.998899,0.01075,0.0406,39,0.01075
-superstate-short-duration-us-government-securities-fund-ustb,Invesco Short Duration US Government Securities Fund,ustb,11.31,0.01056,0.0717,74,0.01056
-ondo-us-dollar-yield,Ondo US Dollar Yield,usdy,1.16,-0.00961,0.0718,34,0.00961
-usdgo,USDGO,usdgo,0.999976,0.00698,-0.0063,60,0.00698
-paypal-usd,PayPal USD,pyusd,1.0,0.00633,-0.0107,32,0.00633
-falcon-finance,Falcon USD,usdf,0.995824,0.00602,0.0665,48,0.00602
-tether,Tether,usdt,0.99937,-0.00576,0.0799,3,0.00576
-usd-coin,USDC,usdc,0.999773,0.00566,0.0641,4,0.00566
-dai,Dai,dai,0.999997,0.00407,0.0118,21,0.00407
-ripple-usd,Ripple USD,rlusd,0.999846,-0.00381,0.005,27,0.00381
-bfusd,BFUSD,bfusd,0.998832,0.00263,0.0419,53,0.00263
-global-dollar,Global Dollar,usdg,1.0,0.00259,0.0108,30,0.00259
-sofiusd,SoFiUSD,sofid,0.999355,-0.00162,0.0193,77,0.00162
-open-usd,Open USD,ousd,0.999729,0.00143,0.0493,50,0.00143
-usds,USDS,usds,0.999933,0.00032,-0.0155,14,0.00032
+tether-gold,Tether Gold,xaut,3705.42,0.03677,-1.237,26,0.03677
+usual-usd,Usual USD,usd0,0.998627,-0.03536,-0.0349,91,0.03536
+pax-gold,PAX Gold,paxg,3701.29,0.02974,-1.4263,47,0.02974
+usd1-wlfi,USD1,usd1,0.998984,-0.02304,0.0473,40,0.02304
+dai,Dai,dai,0.999883,-0.0179,0.0156,21,0.0179
+sofiusd,SoFiUSD,sofid,0.999467,-0.0149,0.0814,76,0.0149
+bfusd,BFUSD,bfusd,0.999081,0.0137,0.0309,54,0.0137
+superstate-short-duration-us-government-securities-fund-ustb,Invesco Short Duration US Government Securities Fund,ustb,11.31,0.01056,0.0717,73,0.01056
+global-dollar,Global Dollar,usdg,1.0,-0.00959,0.002,30,0.00959
+usd-coin,USDC,usdc,0.999872,0.00949,0.0553,4,0.00949
+usds,USDS,usds,1.0,-0.00872,-0.0042,14,0.00872
+paypal-usd,PayPal USD,pyusd,1.0,-0.00597,0.0077,32,0.00597
+cardano,Cardano,ada,0.125044,0.00565,3.6796,18,0.00565
+falcon-finance,Falcon USD,usdf,0.996129,0.00431,0.0745,48,0.00431
+gho,GHO,gho,0.999568,0.00239,0.1424,77,0.00239
+united-stables,United Stables,u,1.0,0.0021,0.136,45,0.0021
+tether,Tether,usdt,0.999589,-0.00187,0.0743,3,0.00187
+usdgo,USDGO,usdgo,1.0,0.00112,0.0036,60,0.00112
+ripple-usd,Ripple USD,rlusd,0.99987,-0.0009,0.0015,27,0.0009
 janus-henderson-anemoy-aaa-clo-fund,Janus Henderson Anemoy AAA CLO Fund,jaaa,1.06,0.00028,0.0875,84,0.00028
-blackrock-usd-institutional-digital-liquidity-fund,BlackRock USD Institutional Digital Liquidity Fund,buidl,1.0,0.0,0.0,38,0.0
+blackrock-usd-institutional-digital-liquidity-fund,BlackRock USD Institutional Digital Liquidity Fund,buidl,1.0,0.0,0.0,39,0.0
+figure-heloc,Figure Heloc,figr_heloc,1.048,,0.5314,8,

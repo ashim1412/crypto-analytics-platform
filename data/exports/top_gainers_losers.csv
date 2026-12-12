@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-bitway,Bitway,btw,4.53,70.98774,gainer,1,2026-12-11
-pearl-2,Pearl,pearl,1.62,11.45191,gainer,2,2026-12-11
-pi-network,Pi Network,pi,0.053085,9.39096,gainer,3,2026-12-11
-litecoin,Litecoin,ltc,38.78,6.39048,gainer,4,2026-12-11
-pieverse,Pieverse,pieverse,4.61,4.71792,gainer,5,2026-12-11
-okb,OKB,okb,84.52,4.22148,gainer,6,2026-12-11
-bitcoin-cash,Bitcoin Cash,bch,190.83,4.14899,gainer,7,2026-12-11
-stellar,Stellar,xlm,0.122552,4.11824,gainer,8,2026-12-11
-the-open-network,Gram (prev. Toncoin),gram,0.77982,3.82615,gainer,9,2026-12-11
-just,JUST,jst,0.148013,3.25239,gainer,10,2026-12-11
-venice-token,Venice Token,vvv,21.81,-8.88172,loser,1,2026-12-11
-rain,Rain,rain,0.00180246,-8.36405,loser,2,2026-12-11
-zcash,Zcash,zec,718.88,-5.22818,loser,3,2026-12-11
-lighter,Lighter,lit,1.87,-4.70804,loser,4,2026-12-11
-kucoin-shares,KuCoin,kcs,4.3,-4.68207,loser,5,2026-12-11
-monero,Monero,xmr,326.8,-4.36988,loser,6,2026-12-11
-midnight-3,Midnight,night,0.03984072,-3.7992,loser,7,2026-12-11
-pump-fun,Pump.fun,pump,0.00234347,-3.29858,loser,8,2026-12-11
-mantle,Mantle,mnt,0.235829,-3.20543,loser,9,2026-12-11
-crypto-com-chain,Cronos,cro,0.03394424,-3.13412,loser,10,2026-12-11
+pearl-2,Pearl,pearl,1.63,10.14508,gainer,1,2026-12-12
+bitway,Bitway,btw,4.37,7.56503,gainer,2,2026-12-12
+litecoin,Litecoin,ltc,38.94,5.62763,gainer,3,2026-12-12
+pi-network,Pi Network,pi,0.053536,4.50612,gainer,4,2026-12-12
+okb,OKB,okb,85.82,4.42015,gainer,5,2026-12-12
+stellar,Stellar,xlm,0.124127,3.2422,gainer,6,2026-12-12
+avalanche-2,Avalanche,avax,5.8,3.00219,gainer,7,2026-12-12
+just,JUST,jst,0.150791,2.68256,gainer,8,2026-12-12
+the-open-network,Gram (prev. Toncoin),gram,0.775147,2.40441,gainer,9,2026-12-12
+memecore,MemeCore,m,0.550895,2.30028,gainer,10,2026-12-12
+kucoin-shares,KuCoin,kcs,4.23,-5.65008,loser,1,2026-12-12
+kaspa,Kaspa,kas,0.02329403,-5.52863,loser,2,2026-12-12
+midnight-3,Midnight,night,0.03896407,-4.98765,loser,3,2026-12-12
+mantle,Mantle,mnt,0.232195,-4.75203,loser,4,2026-12-12
+rain,Rain,rain,0.00180321,-4.48116,loser,5,2026-12-12
+pieverse,Pieverse,pieverse,4.47,-4.32835,loser,6,2026-12-12
+near,NEAR Protocol,near,2.54,-3.85143,loser,7,2026-12-12
+bianrensheng,币安人生 (BinanceLife),币安人生,0.473244,-3.36744,loser,8,2026-12-12
+polkadot,Polkadot,dot,0.535389,-2.6556,loser,9,2026-12-12
+quant-network,Quant,qnt,113.04,-2.51493,loser,10,2026-12-12
