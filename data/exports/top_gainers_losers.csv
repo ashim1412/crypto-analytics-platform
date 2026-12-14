@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-bitway,Bitway,btw,4.43,24.12677,gainer,1,2026-12-13
-lighter,Lighter,lit,2.1,10.45577,gainer,2,2026-12-13
-ethereum-classic,Ethereum Classic,etc,4.98,8.58238,gainer,3,2026-12-13
-memecore,MemeCore,m,0.565765,6.99206,gainer,4,2026-12-13
-pump-fun,Pump.fun,pump,0.00250114,6.71237,gainer,5,2026-12-13
-jupiter-exchange-solana,Jupiter,jup,0.209092,6.41882,gainer,6,2026-12-13
-aave,Aave,aave,91.92,5.73523,gainer,7,2026-12-13
-uniswap,Uniswap,uni,4.02,5.50414,gainer,8,2026-12-13
-venice-token,Venice Token,vvv,23.54,5.1316,gainer,9,2026-12-13
-quant-network,Quant,qnt,118.65,5.00673,gainer,10,2026-12-13
-algorand,Algorand,algo,0.092248,-7.22925,loser,1,2026-12-13
-rain,Rain,rain,0.0017285,-5.48512,loser,2,2026-12-13
-pieverse,Pieverse,pieverse,4.57,-4.04756,loser,3,2026-12-13
-midnight-3,Midnight,night,0.03853352,-3.35015,loser,4,2026-12-13
-nexo,NEXO,nexo,0.529603,-3.05773,loser,5,2026-12-13
-zcash,Zcash,zec,729.59,-2.22763,loser,6,2026-12-13
-near,NEAR Protocol,near,2.53,-1.5843,loser,7,2026-12-13
-bitget-token,Bitget Token,bgb,1.27,-1.31547,loser,8,2026-12-13
-avalanche-2,Avalanche,avax,5.83,-1.2398,loser,9,2026-12-13
-crypto-com-chain,Cronos,cro,0.0337665,-0.98468,loser,10,2026-12-13
+pi-network,Pi Network,pi,0.062115,15.14245,gainer,1,2026-12-14
+pieverse,Pieverse,pieverse,5.0,9.34925,gainer,2,2026-12-14
+kaspa,Kaspa,kas,0.0242046,7.03948,gainer,3,2026-12-14
+ethena,Ethena,ena,0.104737,6.14551,gainer,4,2026-12-14
+ethereum-classic,Ethereum Classic,etc,4.97,6.13938,gainer,5,2026-12-14
+sky,Sky,sky,0.04416999,5.80609,gainer,6,2026-12-14
+venice-token,Venice Token,vvv,23.62,5.43832,gainer,7,2026-12-14
+polkadot,Polkadot,dot,0.569652,3.82773,gainer,8,2026-12-14
+lighter,Lighter,lit,2.12,3.41746,gainer,9,2026-12-14
+pump-fun,Pump.fun,pump,0.00247737,3.35756,gainer,10,2026-12-14
+mantle,Mantle,mnt,0.230629,-11.47203,loser,1,2026-12-14
+bitget-token,Bitget Token,bgb,1.23,-3.65556,loser,2,2026-12-14
+okb,OKB,okb,84.69,-3.41584,loser,3,2026-12-14
+pearl-2,Pearl,pearl,1.57,-3.40498,loser,4,2026-12-14
+bianrensheng,币安人生 (BinanceLife),币安人生,0.471095,-3.38009,loser,5,2026-12-14
+rain,Rain,rain,0.00169532,-3.09437,loser,6,2026-12-14
+crypto-com-chain,Cronos,cro,0.03294341,-2.66697,loser,7,2026-12-14
+cosmos,Cosmos Hub,atom,0.987373,-1.85376,loser,8,2026-12-14
+layerzero,LayerZero,zro,0.657369,-1.58366,loser,9,2026-12-14
+quant-network,Quant,qnt,119.21,-1.47736,loser,10,2026-12-14
