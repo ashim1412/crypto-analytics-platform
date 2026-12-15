@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-crypto-com-chain,Cronos,cro,0.03614827,10.07679,gainer,1,2026-12-14
-xdce-crowd-sale,XDC Network,xdc,0.0245101,2.49058,gainer,2,2026-12-14
-bianrensheng,币安人生 (BinanceLife),币安人生,0.482588,2.17078,gainer,3,2026-12-14
-memecore,MemeCore,m,0.573284,2.01506,gainer,4,2026-12-14
-beldex,Beldex,bdx,0.069539,0.92227,gainer,5,2026-12-14
-tron,TRON,trx,0.278059,0.63868,gainer,6,2026-12-14
-pieverse,Pieverse,pieverse,4.92,0.45471,gainer,7,2026-12-14
-htx-dao,HTX DAO,htx,1.32e-06,0.27412,gainer,8,2026-12-14
-litecoin,Litecoin,ltc,39.95,0.12381,gainer,9,2026-12-14
-true-usd,TrueUSD,tusd,0.999564,0.11298,gainer,10,2026-12-14
-kucoin-shares,KuCoin,kcs,3.69,-14.08061,loser,1,2026-12-14
-zcash,Zcash,zec,629.49,-12.73035,loser,2,2026-12-14
-bitway,Bitway,btw,4.02,-9.4655,loser,3,2026-12-14
-midnight-3,Midnight,night,0.0345267,-9.15325,loser,4,2026-12-14
-near,NEAR Protocol,near,2.28,-8.67659,loser,5,2026-12-14
-venice-token,Venice Token,vvv,21.48,-8.3235,loser,6,2026-12-14
-pi-network,Pi Network,pi,0.055746,-8.16047,loser,7,2026-12-14
-pearl-2,Pearl,pearl,1.47,-7.79041,loser,8,2026-12-14
-ethereum-classic,Ethereum Classic,etc,4.58,-7.38084,loser,9,2026-12-14
-quant-network,Quant,qnt,110.6,-7.33886,loser,10,2026-12-14
+algorand,Algorand,algo,0.099118,6.91738,gainer,1,2026-12-15
+pearl-2,Pearl,pearl,1.6,5.34377,gainer,2,2026-12-15
+bianrensheng,币安人生 (BinanceLife),币安人生,0.483906,3.01782,gainer,3,2026-12-15
+canton-network,Canton,cc,0.072017,2.58261,gainer,4,2026-12-15
+monero,Monero,xmr,349.02,2.55657,gainer,5,2026-12-15
+just,JUST,jst,0.154802,1.72324,gainer,6,2026-12-15
+pax-gold,PAX Gold,paxg,3687.9,1.31634,gainer,7,2026-12-15
+tether-gold,Tether Gold,xaut,3688.86,1.30514,gainer,8,2026-12-15
+tron,TRON,trx,0.278706,0.29213,gainer,9,2026-12-15
+euro-coin,EURC,eurc,1.076,0.25856,gainer,10,2026-12-15
+bitway,Bitway,btw,3.6,-14.77349,loser,1,2026-12-15
+zcash,Zcash,zec,603.39,-12.49232,loser,2,2026-12-15
+pieverse,Pieverse,pieverse,4.47,-8.63441,loser,3,2026-12-15
+kaspa,Kaspa,kas,0.02150173,-8.33419,loser,4,2026-12-15
+crypto-com-chain,Cronos,cro,0.03339977,-7.78962,loser,5,2026-12-15
+pi-network,Pi Network,pi,0.051698,-7.55134,loser,6,2026-12-15
+mantle,Mantle,mnt,0.204626,-6.65369,loser,7,2026-12-15
+jupiter-exchange-solana,Jupiter,jup,0.182932,-6.38824,loser,8,2026-12-15
+cosmos,Cosmos Hub,atom,0.922285,-6.27522,loser,9,2026-12-15
+rain,Rain,rain,0.00165966,-6.11093,loser,10,2026-12-15
