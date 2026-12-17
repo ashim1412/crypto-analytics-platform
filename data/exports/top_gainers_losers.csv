@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-lighter,Lighter,lit,2.5,14.88828,gainer,1,2026-12-17
-bitway,Bitway,btw,3.77,13.98779,gainer,2,2026-12-17
-layerzero,LayerZero,zro,0.667423,9.96817,gainer,3,2026-12-17
-ethena,Ethena,ena,0.104913,8.17553,gainer,4,2026-12-17
-pepe,Pepe,pepe,3.79e-06,7.58587,gainer,5,2026-12-17
-pump-fun,Pump.fun,pump,0.00252474,7.45701,gainer,6,2026-12-17
-hyperliquid,Hyperliquid,hype,66.44,5.17141,gainer,7,2026-12-17
-the-open-network,Gram (prev. Toncoin),gram,0.743992,4.76615,gainer,8,2026-12-17
-zcash,Zcash,zec,654.94,4.47152,gainer,9,2026-12-17
-avalanche-2,Avalanche,avax,5.83,4.39937,gainer,10,2026-12-17
-memecore,MemeCore,m,0.517389,-5.32642,loser,1,2026-12-17
-mantle,Mantle,mnt,0.19289,-4.90059,loser,2,2026-12-17
-algorand,Algorand,algo,0.095709,-4.42849,loser,3,2026-12-17
-litecoin,Litecoin,ltc,40.32,-4.22761,loser,4,2026-12-17
-leo-token,LEO Token,leo,9.15,-3.92088,loser,5,2026-12-17
-figure-heloc,Figure Heloc,figr_heloc,1.004,-3.72514,loser,6,2026-12-17
-internet-computer,Internet Computer,icp,1.39,-3.65036,loser,7,2026-12-17
-midnight-3,Midnight,night,0.0336877,-3.04202,loser,8,2026-12-17
-hedera-hashgraph,Hedera,hbar,0.04448877,-2.92752,loser,9,2026-12-17
-near,NEAR Protocol,near,2.29,-2.82004,loser,10,2026-12-17
+ethena,Ethena,ena,0.112301,13.54826,gainer,1,2026-12-17
+lighter,Lighter,lit,2.47,13.5013,gainer,2,2026-12-17
+pump-fun,Pump.fun,pump,0.00254487,9.84541,gainer,3,2026-12-17
+worldcoin-wld,Worldcoin,wld,0.204376,9.63339,gainer,4,2026-12-17
+the-open-network,Gram (prev. Toncoin),gram,0.767,9.15839,gainer,5,2026-12-17
+pepe,Pepe,pepe,3.89e-06,9.11921,gainer,6,2026-12-17
+morpho,Morpho,morpho,1.43,8.41648,gainer,7,2026-12-17
+zcash,Zcash,zec,664.81,7.96505,gainer,8,2026-12-17
+sui,Sui,sui,0.563633,7.9173,gainer,9,2026-12-17
+cardano,Cardano,ada,0.128803,7.55588,gainer,10,2026-12-17
+pieverse,Pieverse,pieverse,4.17,-10.88168,loser,1,2026-12-17
+bitway,Bitway,btw,3.64,-7.68755,loser,2,2026-12-17
+memecore,MemeCore,m,0.504043,-6.14065,loser,3,2026-12-17
+leo-token,LEO Token,leo,8.98,-4.98226,loser,4,2026-12-17
+tron,TRON,trx,0.278356,-1.35156,loser,5,2026-12-17
+pearl-2,Pearl,pearl,1.61,-0.89811,loser,6,2026-12-17
+mantle,Mantle,mnt,0.20435,-0.75244,loser,7,2026-12-17
+midnight-3,Midnight,night,0.03390829,-0.66363,loser,8,2026-12-17
+beldex,Beldex,bdx,0.068405,-0.61231,loser,9,2026-12-17
+htx-dao,HTX DAO,htx,1.3e-06,-0.59533,loser,10,2026-12-17
