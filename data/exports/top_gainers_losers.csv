@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-ethena,Ethena,ena,0.112301,13.54826,gainer,1,2026-12-17
-lighter,Lighter,lit,2.47,13.5013,gainer,2,2026-12-17
-pump-fun,Pump.fun,pump,0.00254487,9.84541,gainer,3,2026-12-17
-worldcoin-wld,Worldcoin,wld,0.204376,9.63339,gainer,4,2026-12-17
-the-open-network,Gram (prev. Toncoin),gram,0.767,9.15839,gainer,5,2026-12-17
-pepe,Pepe,pepe,3.89e-06,9.11921,gainer,6,2026-12-17
-morpho,Morpho,morpho,1.43,8.41648,gainer,7,2026-12-17
-zcash,Zcash,zec,664.81,7.96505,gainer,8,2026-12-17
-sui,Sui,sui,0.563633,7.9173,gainer,9,2026-12-17
-cardano,Cardano,ada,0.128803,7.55588,gainer,10,2026-12-17
-pieverse,Pieverse,pieverse,4.17,-10.88168,loser,1,2026-12-17
-bitway,Bitway,btw,3.64,-7.68755,loser,2,2026-12-17
-memecore,MemeCore,m,0.504043,-6.14065,loser,3,2026-12-17
-leo-token,LEO Token,leo,8.98,-4.98226,loser,4,2026-12-17
-tron,TRON,trx,0.278356,-1.35156,loser,5,2026-12-17
-pearl-2,Pearl,pearl,1.61,-0.89811,loser,6,2026-12-17
-mantle,Mantle,mnt,0.20435,-0.75244,loser,7,2026-12-17
-midnight-3,Midnight,night,0.03390829,-0.66363,loser,8,2026-12-17
-beldex,Beldex,bdx,0.068405,-0.61231,loser,9,2026-12-17
-htx-dao,HTX DAO,htx,1.3e-06,-0.59533,loser,10,2026-12-17
+ethena,Ethena,ena,0.118884,23.94145,gainer,1,2026-12-17
+lighter,Lighter,lit,2.52,17.67122,gainer,2,2026-12-17
+worldcoin-wld,Worldcoin,wld,0.226926,15.8985,gainer,3,2026-12-17
+pump-fun,Pump.fun,pump,0.00261019,14.96589,gainer,4,2026-12-17
+layerzero,LayerZero,zro,0.692356,14.20735,gainer,5,2026-12-17
+morpho,Morpho,morpho,1.46,13.7807,gainer,6,2026-12-17
+ethereum,Ethereum,eth,1493.47,13.76925,gainer,7,2026-12-17
+chainlink,Chainlink,link,7.63,13.46111,gainer,8,2026-12-17
+crypto-com-chain,Cronos,cro,0.03660869,13.30943,gainer,9,2026-12-17
+jupiter-exchange-solana,Jupiter,jup,0.201019,13.15949,gainer,10,2026-12-17
+pieverse,Pieverse,pieverse,4.04,-12.6801,loser,1,2026-12-17
+leo-token,LEO Token,leo,9.03,-4.76521,loser,2,2026-12-17
+paypal-usd,PayPal USD,pyusd,0.999998,-0.00695,loser,3,2026-12-17
+usd1-wlfi,USD1,usd1,0.998857,-0.00022,loser,4,2026-12-17
+janus-henderson-anemoy-aaa-clo-fund,Janus Henderson Anemoy AAA CLO Fund,jaaa,1.061,0.0,loser,5,2026-12-17
+blackrock-usd-institutional-digital-liquidity-fund,BlackRock USD Institutional Digital Liquidity Fund,buidl,1.0,0.0,loser,6,2026-12-17
+hashnote-usyc,Circle USYC,usyc,1.15,0.00547,loser,7,2026-12-17
+usd-coin,USDC,usdc,0.99961,0.00639,loser,8,2026-12-17
+usds,USDS,usds,1.0,0.00839,loser,9,2026-12-17
+usdgo,USDGO,usdgo,0.999911,0.00907,loser,10,2026-12-17
