@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-worldcoin-wld,Worldcoin,wld,0.226822,17.15127,gainer,1,2026-12-18
-ethena,Ethena,ena,0.116798,11.39331,gainer,2,2026-12-18
-sky,Sky,sky,0.04623525,9.1993,gainer,3,2026-12-18
-memecore,MemeCore,m,0.55885,7.2558,gainer,4,2026-12-18
-algorand,Algorand,algo,0.10153,6.56535,gainer,5,2026-12-18
-morpho,Morpho,morpho,1.44,6.38546,gainer,6,2026-12-18
-hedera-hashgraph,Hedera,hbar,0.04693053,5.90725,gainer,7,2026-12-18
-polkadot,Polkadot,dot,0.577464,5.8746,gainer,8,2026-12-18
-internet-computer,Internet Computer,icp,1.46,5.83824,gainer,9,2026-12-18
-venice-token,Venice Token,vvv,26.44,5.49343,gainer,10,2026-12-18
-pieverse,Pieverse,pieverse,4.01,-10.25329,loser,1,2026-12-18
-hyperliquid,Hyperliquid,hype,62.34,-6.37834,loser,2,2026-12-18
-bitway,Bitway,btw,3.61,-5.41365,loser,3,2026-12-18
-pi-network,Pi Network,pi,0.050508,-2.51174,loser,4,2026-12-18
-injective-protocol,Injective,inj,4.76,-2.28011,loser,5,2026-12-18
-mantle,Mantle,mnt,0.19212,-2.00514,loser,6,2026-12-18
-leo-token,LEO Token,leo,8.97,-1.96342,loser,7,2026-12-18
-zcash,Zcash,zec,645.81,-1.85807,loser,8,2026-12-18
-lighter,Lighter,lit,2.41,-1.46077,loser,9,2026-12-18
-near,NEAR Protocol,near,2.24,-1.38492,loser,10,2026-12-18
+memecore,MemeCore,m,0.556926,10.74287,gainer,1,2026-12-18
+worldcoin-wld,Worldcoin,wld,0.221431,8.26482,gainer,2,2026-12-18
+sky,Sky,sky,0.04600544,6.25738,gainer,3,2026-12-18
+algorand,Algorand,algo,0.104441,5.95651,gainer,4,2026-12-18
+pump-fun,Pump.fun,pump,0.00260817,2.76823,gainer,5,2026-12-18
+crypto-com-chain,Cronos,cro,0.03468153,2.45382,gainer,6,2026-12-18
+morpho,Morpho,morpho,1.46,1.83802,gainer,7,2026-12-18
+quant-network,Quant,qnt,116.93,1.72511,gainer,8,2026-12-18
+chainlink,Chainlink,link,7.58,1.70189,gainer,9,2026-12-18
+pieverse,Pieverse,pieverse,4.2,1.44951,gainer,10,2026-12-18
+mantle,Mantle,mnt,0.189843,-6.44678,loser,1,2026-12-18
+bitcoin-cash,Bitcoin Cash,bch,174.46,-5.37603,loser,2,2026-12-18
+injective-protocol,Injective,inj,4.7,-5.11596,loser,3,2026-12-18
+hyperliquid,Hyperliquid,hype,63.61,-4.00046,loser,4,2026-12-18
+the-open-network,Gram (prev. Toncoin),gram,0.73738,-3.96541,loser,5,2026-12-18
+near,NEAR Protocol,near,2.24,-3.91427,loser,6,2026-12-18
+zcash,Zcash,zec,640.76,-3.23385,loser,7,2026-12-18
+okb,OKB,okb,77.72,-3.15702,loser,8,2026-12-18
+figure-heloc,Figure Heloc,figr_heloc,1.014,-3.14605,loser,9,2026-12-18
+bianrensheng,币安人生 (BinanceLife),币安人生,0.475,-2.85361,loser,10,2026-12-18
