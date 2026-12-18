@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-venice-token,Venice Token,vvv,28.18,8.26285,gainer,1,2026-12-18
-sky,Sky,sky,0.04687131,7.69572,gainer,2,2026-12-18
-algorand,Algorand,algo,0.103585,4.19227,gainer,3,2026-12-18
-pump-fun,Pump.fun,pump,0.00265509,4.18115,gainer,4,2026-12-18
-memecore,MemeCore,m,0.544576,3.99783,gainer,5,2026-12-18
-monero,Monero,xmr,364.92,3.78957,gainer,6,2026-12-18
-chainlink,Chainlink,link,7.8,3.10733,gainer,7,2026-12-18
-quant-network,Quant,qnt,119.81,2.53205,gainer,8,2026-12-18
-canton-network,Canton,cc,0.076733,2.40017,gainer,9,2026-12-18
-aave,Aave,aave,95.25,2.09442,gainer,10,2026-12-18
-bitcoin-cash,Bitcoin Cash,bch,177.72,-3.44846,loser,1,2026-12-18
-figure-heloc,Figure Heloc,figr_heloc,1.011,-3.39681,loser,2,2026-12-18
-mantle,Mantle,mnt,0.195475,-3.3386,loser,3,2026-12-18
-xdce-crowd-sale,XDC Network,xdc,0.02493638,-3.18154,loser,4,2026-12-18
-beldex,Beldex,bdx,0.067673,-2.63387,loser,5,2026-12-18
-bianrensheng,币安人生 (BinanceLife),币安人生,0.478536,-2.63103,loser,6,2026-12-18
-injective-protocol,Injective,inj,4.89,-2.40716,loser,7,2026-12-18
-midnight-3,Midnight,night,0.03363394,-2.3991,loser,8,2026-12-18
-stellar,Stellar,xlm,0.116964,-2.3398,loser,9,2026-12-18
-pearl-2,Pearl,pearl,1.61,-1.94638,loser,10,2026-12-18
+pump-fun,Pump.fun,pump,0.00272734,6.30869,gainer,1,2026-12-18
+venice-token,Venice Token,vvv,28.08,6.14058,gainer,2,2026-12-18
+memecore,MemeCore,m,0.573999,5.68612,gainer,3,2026-12-18
+uniswap,Uniswap,uni,4.27,3.69979,gainer,4,2026-12-18
+worldcoin-wld,Worldcoin,wld,0.234646,2.99811,gainer,5,2026-12-18
+pieverse,Pieverse,pieverse,4.12,2.90473,gainer,6,2026-12-18
+hyperliquid,Hyperliquid,hype,65.43,1.98257,gainer,7,2026-12-18
+figure-heloc,Figure Heloc,figr_heloc,1.026,1.86761,gainer,8,2026-12-18
+arbitrum,Arbitrum,arb,0.10834,1.77035,gainer,9,2026-12-18
+morpho,Morpho,morpho,1.5,1.6058,gainer,10,2026-12-18
+mantle,Mantle,mnt,0.193952,-6.26462,loser,1,2026-12-18
+sky,Sky,sky,0.04569062,-5.05286,loser,2,2026-12-18
+pearl-2,Pearl,pearl,1.61,-4.72664,loser,3,2026-12-18
+kaspa,Kaspa,kas,0.02189651,-4.30221,loser,4,2026-12-18
+bitcoin-cash,Bitcoin Cash,bch,177.96,-3.85755,loser,5,2026-12-18
+stellar,Stellar,xlm,0.116467,-3.57435,loser,6,2026-12-18
+the-open-network,Gram (prev. Toncoin),gram,0.750071,-2.47243,loser,7,2026-12-18
+monero,Monero,xmr,361.89,-2.36164,loser,8,2026-12-18
+zcash,Zcash,zec,660.91,-2.35821,loser,9,2026-12-18
+crypto-com-chain,Cronos,cro,0.03475076,-2.19514,loser,10,2026-12-18
