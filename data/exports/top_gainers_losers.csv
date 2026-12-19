@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-pump-fun,Pump.fun,pump,0.00272734,6.30869,gainer,1,2026-12-18
-venice-token,Venice Token,vvv,28.08,6.14058,gainer,2,2026-12-18
-memecore,MemeCore,m,0.573999,5.68612,gainer,3,2026-12-18
-uniswap,Uniswap,uni,4.27,3.69979,gainer,4,2026-12-18
-worldcoin-wld,Worldcoin,wld,0.234646,2.99811,gainer,5,2026-12-18
-pieverse,Pieverse,pieverse,4.12,2.90473,gainer,6,2026-12-18
-hyperliquid,Hyperliquid,hype,65.43,1.98257,gainer,7,2026-12-18
-figure-heloc,Figure Heloc,figr_heloc,1.026,1.86761,gainer,8,2026-12-18
-arbitrum,Arbitrum,arb,0.10834,1.77035,gainer,9,2026-12-18
-morpho,Morpho,morpho,1.5,1.6058,gainer,10,2026-12-18
-mantle,Mantle,mnt,0.193952,-6.26462,loser,1,2026-12-18
-sky,Sky,sky,0.04569062,-5.05286,loser,2,2026-12-18
-pearl-2,Pearl,pearl,1.61,-4.72664,loser,3,2026-12-18
-kaspa,Kaspa,kas,0.02189651,-4.30221,loser,4,2026-12-18
-bitcoin-cash,Bitcoin Cash,bch,177.96,-3.85755,loser,5,2026-12-18
-stellar,Stellar,xlm,0.116467,-3.57435,loser,6,2026-12-18
-the-open-network,Gram (prev. Toncoin),gram,0.750071,-2.47243,loser,7,2026-12-18
-monero,Monero,xmr,361.89,-2.36164,loser,8,2026-12-18
-zcash,Zcash,zec,660.91,-2.35821,loser,9,2026-12-18
-crypto-com-chain,Cronos,cro,0.03475076,-2.19514,loser,10,2026-12-18
+pump-fun,Pump.fun,pump,0.00284634,11.51025,gainer,1,2026-12-19
+pepe,Pepe,pepe,4.18e-06,11.32957,gainer,2,2026-12-19
+uniswap,Uniswap,uni,4.4,10.81028,gainer,3,2026-12-19
+ethereum,Ethereum,eth,1555.31,9.55476,gainer,4,2026-12-19
+morpho,Morpho,morpho,1.58,9.54523,gainer,5,2026-12-19
+near,NEAR Protocol,near,2.43,8.77179,gainer,6,2026-12-19
+dogecoin,Dogecoin,doge,0.04952714,8.56193,gainer,7,2026-12-19
+worldcoin-wld,Worldcoin,wld,0.245469,8.14936,gainer,8,2026-12-19
+sui,Sui,sui,0.605701,7.99116,gainer,9,2026-12-19
+midnight-3,Midnight,night,0.03792912,7.65021,gainer,10,2026-12-19
+pearl-2,Pearl,pearl,1.58,-3.36121,loser,1,2026-12-19
+sky,Sky,sky,0.04551222,-1.823,loser,2,2026-12-19
+beldex,Beldex,bdx,0.067457,-0.96712,loser,3,2026-12-19
+pax-gold,PAX Gold,paxg,3633.13,-0.82798,loser,4,2026-12-19
+tether-gold,Tether Gold,xaut,3639.96,-0.73875,loser,5,2026-12-19
+euro-coin,EURC,eurc,1.067,-0.56546,loser,6,2026-12-19
+societe-generale-forge-eurcv,EUR CoinVertible,eurcv,1.066,-0.55728,loser,7,2026-12-19
+eutbl,Spiko EU T-Bills Money Market Fund,eutbl,1.14,-0.54964,loser,8,2026-12-19
+spiko-amundi-overnight-swap-fund-eur,Spiko Amundi Overnight Swap Fund (EUR),eursafo,1.089,-0.52295,loser,9,2026-12-19
+just,JUST,jst,0.160506,-0.44365,loser,10,2026-12-19
