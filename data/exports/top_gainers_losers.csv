@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-venice-token,Venice Token,vvv,29.91,5.93009,gainer,1,2026-12-20
-algorand,Algorand,algo,0.11125,5.85516,gainer,2,2026-12-20
-figure-heloc,Figure Heloc,figr_heloc,1.065,4.0052,gainer,3,2026-12-20
-morpho,Morpho,morpho,1.78,3.32631,gainer,4,2026-12-20
-pieverse,Pieverse,pieverse,3.8,3.16163,gainer,5,2026-12-20
-monero,Monero,xmr,373.23,2.64498,gainer,6,2026-12-20
-lighter,Lighter,lit,2.62,2.07366,gainer,7,2026-12-20
-ethena,Ethena,ena,0.125496,1.99231,gainer,8,2026-12-20
-arbitrum,Arbitrum,arb,0.1132,1.87635,gainer,9,2026-12-20
-injective-protocol,Injective,inj,5.08,0.68991,gainer,10,2026-12-20
-bitway,Bitway,btw,2.4,-33.26797,loser,1,2026-12-20
-pearl-2,Pearl,pearl,1.48,-6.2941,loser,2,2026-12-20
-crypto-com-chain,Cronos,cro,0.03317493,-4.98747,loser,3,2026-12-20
-layerzero,LayerZero,zro,0.707764,-3.90238,loser,4,2026-12-20
-kaspa,Kaspa,kas,0.02190078,-3.78283,loser,5,2026-12-20
-sui,Sui,sui,0.593511,-3.77726,loser,6,2026-12-20
-bittensor,Bittensor,tao,172.75,-3.73811,loser,7,2026-12-20
-sky,Sky,sky,0.04530649,-3.32595,loser,8,2026-12-20
-pi-network,Pi Network,pi,0.051811,-3.30553,loser,9,2026-12-20
-just,JUST,jst,0.156618,-3.08066,loser,10,2026-12-20
+venice-token,Venice Token,vvv,32.29,14.80388,gainer,1,2026-12-20
+pieverse,Pieverse,pieverse,3.89,6.72915,gainer,2,2026-12-20
+midnight-3,Midnight,night,0.04094186,5.77515,gainer,3,2026-12-20
+figure-heloc,Figure Heloc,figr_heloc,1.075,4.86798,gainer,4,2026-12-20
+algorand,Algorand,algo,0.108515,3.97762,gainer,5,2026-12-20
+arbitrum,Arbitrum,arb,0.112835,3.0204,gainer,6,2026-12-20
+litecoin,Litecoin,ltc,43.76,1.4837,gainer,7,2026-12-20
+quant-network,Quant,qnt,123.51,1.11995,gainer,8,2026-12-20
+beldex,Beldex,bdx,0.068505,0.85234,gainer,9,2026-12-20
+lighter,Lighter,lit,2.59,0.74766,gainer,10,2026-12-20
+bitway,Bitway,btw,1.48,-58.18398,loser,1,2026-12-20
+ondo-finance,Ondo,ondo,0.200436,-9.57526,loser,2,2026-12-20
+sky,Sky,sky,0.045205,-7.90405,loser,3,2026-12-20
+worldcoin-wld,Worldcoin,wld,0.247235,-5.31549,loser,4,2026-12-20
+bittensor,Bittensor,tao,171.42,-5.26695,loser,5,2026-12-20
+crypto-com-chain,Cronos,cro,0.03299654,-5.06777,loser,6,2026-12-20
+kaspa,Kaspa,kas,0.0215559,-4.96895,loser,7,2026-12-20
+layerzero,LayerZero,zro,0.702919,-3.80515,loser,8,2026-12-20
+shiba-inu,Shiba Inu,shib,3.18e-06,-3.61317,loser,9,2026-12-20
+aster-2,Aster,aster,0.395406,-3.34834,loser,10,2026-12-20
