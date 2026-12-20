@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-morpho,Morpho,morpho,1.72,8.47661,gainer,1,2026-12-20
-ethena,Ethena,ena,0.130898,5.92674,gainer,2,2026-12-20
-worldcoin-wld,Worldcoin,wld,0.258181,5.39347,gainer,3,2026-12-20
-venice-token,Venice Token,vvv,29.63,4.18552,gainer,4,2026-12-20
-bittensor,Bittensor,tao,175.53,3.74984,gainer,5,2026-12-20
-figure-heloc,Figure Heloc,figr_heloc,1.065,3.12966,gainer,6,2026-12-20
-bianrensheng,币安人生 (BinanceLife),币安人生,0.489199,1.94528,gainer,7,2026-12-20
-monero,Monero,xmr,374.83,1.91585,gainer,8,2026-12-20
-beldex,Beldex,bdx,0.068535,1.78173,gainer,9,2026-12-20
-sky,Sky,sky,0.04652853,1.64878,gainer,10,2026-12-20
-pieverse,Pieverse,pieverse,3.6,-10.49062,loser,1,2026-12-20
-bitway,Bitway,btw,3.35,-8.74265,loser,2,2026-12-20
-pearl-2,Pearl,pearl,1.45,-8.7323,loser,3,2026-12-20
-pi-network,Pi Network,pi,0.050882,-6.21235,loser,4,2026-12-20
-nexo,NEXO,nexo,0.511117,-5.11217,loser,5,2026-12-20
-crypto-com-chain,Cronos,cro,0.03368418,-4.60247,loser,6,2026-12-20
-aave,Aave,aave,95.45,-3.60071,loser,7,2026-12-20
-rain,Rain,rain,0.00168975,-3.31267,loser,8,2026-12-20
-kaspa,Kaspa,kas,0.02208655,-3.06297,loser,9,2026-12-20
-pepe,Pepe,pepe,4.06e-06,-2.70796,loser,10,2026-12-20
+venice-token,Venice Token,vvv,29.91,5.93009,gainer,1,2026-12-20
+algorand,Algorand,algo,0.11125,5.85516,gainer,2,2026-12-20
+figure-heloc,Figure Heloc,figr_heloc,1.065,4.0052,gainer,3,2026-12-20
+morpho,Morpho,morpho,1.78,3.32631,gainer,4,2026-12-20
+pieverse,Pieverse,pieverse,3.8,3.16163,gainer,5,2026-12-20
+monero,Monero,xmr,373.23,2.64498,gainer,6,2026-12-20
+lighter,Lighter,lit,2.62,2.07366,gainer,7,2026-12-20
+ethena,Ethena,ena,0.125496,1.99231,gainer,8,2026-12-20
+arbitrum,Arbitrum,arb,0.1132,1.87635,gainer,9,2026-12-20
+injective-protocol,Injective,inj,5.08,0.68991,gainer,10,2026-12-20
+bitway,Bitway,btw,2.4,-33.26797,loser,1,2026-12-20
+pearl-2,Pearl,pearl,1.48,-6.2941,loser,2,2026-12-20
+crypto-com-chain,Cronos,cro,0.03317493,-4.98747,loser,3,2026-12-20
+layerzero,LayerZero,zro,0.707764,-3.90238,loser,4,2026-12-20
+kaspa,Kaspa,kas,0.02190078,-3.78283,loser,5,2026-12-20
+sui,Sui,sui,0.593511,-3.77726,loser,6,2026-12-20
+bittensor,Bittensor,tao,172.75,-3.73811,loser,7,2026-12-20
+sky,Sky,sky,0.04530649,-3.32595,loser,8,2026-12-20
+pi-network,Pi Network,pi,0.051811,-3.30553,loser,9,2026-12-20
+just,JUST,jst,0.156618,-3.08066,loser,10,2026-12-20
