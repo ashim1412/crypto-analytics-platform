@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-canton-network,Canton,cc,0.079855,4.96799,gainer,1,2026-12-21
-bianrensheng,币安人生 (BinanceLife),币安人生,0.51202,4.60361,gainer,2,2026-12-21
-pieverse,Pieverse,pieverse,3.87,2.18711,gainer,3,2026-12-21
-just,JUST,jst,0.161268,1.26343,gainer,4,2026-12-21
-spiko-amundi-overnight-swap-fund-eur,Spiko Amundi Overnight Swap Fund (EUR),eursafo,1.092,0.24847,gainer,5,2026-12-21
-eutbl,Spiko EU T-Bills Money Market Fund,eutbl,1.14,0.24719,gainer,6,2026-12-21
-injective-protocol,Injective,inj,4.9,0.22153,gainer,7,2026-12-21
-societe-generale-forge-eurcv,EUR CoinVertible,eurcv,1.069,0.2119,gainer,8,2026-12-21
-euro-coin,EURC,eurc,1.07,0.19525,gainer,9,2026-12-21
-ondo-us-dollar-yield,Ondo US Dollar Yield,usdy,1.16,0.08274,gainer,10,2026-12-21
-ondo-finance,Ondo,ondo,0.147892,-21.35337,loser,1,2026-12-21
-bitway,Bitway,btw,1.6,-12.2507,loser,2,2026-12-21
-algorand,Algorand,algo,0.097229,-8.34688,loser,3,2026-12-21
-zcash,Zcash,zec,612.39,-8.06158,loser,4,2026-12-21
-pump-fun,Pump.fun,pump,0.00259839,-7.1579,loser,5,2026-12-21
-venice-token,Venice Token,vvv,29.13,-6.68625,loser,6,2026-12-21
-morpho,Morpho,morpho,1.6,-6.5742,loser,7,2026-12-21
-layerzero,LayerZero,zro,0.645573,-5.97298,loser,8,2026-12-21
-near,NEAR Protocol,near,2.17,-5.96219,loser,9,2026-12-21
-arbitrum,Arbitrum,arb,0.103659,-5.79428,loser,10,2026-12-21
+bianrensheng,币安人生 (BinanceLife),币安人生,0.531891,8.98339,gainer,1,2026-12-22
+canton-network,Canton,cc,0.081707,7.17131,gainer,2,2026-12-22
+pieverse,Pieverse,pieverse,3.96,6.53674,gainer,3,2026-12-22
+nexo,NEXO,nexo,0.507502,1.44006,gainer,4,2026-12-22
+just,JUST,jst,0.161603,1.30479,gainer,5,2026-12-22
+leo-token,LEO Token,leo,9.04,1.2314,gainer,6,2026-12-22
+aster-2,Aster,aster,0.393667,1.14713,gainer,7,2026-12-22
+injective-protocol,Injective,inj,5.01,0.79518,gainer,8,2026-12-22
+pancakeswap-token,PancakeSwap,cake,1.42,0.77691,gainer,9,2026-12-22
+usual-usd,Usual USD,usd0,0.997833,0.52578,gainer,10,2026-12-22
+bitway,Bitway,btw,1.46,-23.17446,loser,1,2026-12-22
+ondo-finance,Ondo,ondo,0.155316,-18.18246,loser,2,2026-12-22
+algorand,Algorand,algo,0.096903,-8.9282,loser,3,2026-12-22
+near,NEAR Protocol,near,2.14,-7.93039,loser,4,2026-12-22
+zcash,Zcash,zec,612.4,-7.31101,loser,5,2026-12-22
+morpho,Morpho,morpho,1.56,-5.87654,loser,6,2026-12-22
+layerzero,LayerZero,zro,0.648509,-5.67864,loser,7,2026-12-22
+arbitrum,Arbitrum,arb,0.103504,-5.56525,loser,8,2026-12-22
+pump-fun,Pump.fun,pump,0.00261432,-5.49057,loser,9,2026-12-22
+polkadot,Polkadot,dot,0.549696,-5.24239,loser,10,2026-12-22
