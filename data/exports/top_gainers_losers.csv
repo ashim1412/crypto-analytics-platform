@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-canton-network,Canton,cc,0.081744,8.65795,gainer,1,2026-12-22
-worldcoin-wld,Worldcoin,wld,0.245646,5.099,gainer,2,2026-12-22
-monero,Monero,xmr,374.81,2.92928,gainer,3,2026-12-22
-algorand,Algorand,algo,0.102836,2.7587,gainer,4,2026-12-22
-bitcoin-cash,Bitcoin Cash,bch,176.95,2.02061,gainer,5,2026-12-22
-leo-token,LEO Token,leo,9.05,1.63384,gainer,6,2026-12-22
-aster-2,Aster,aster,0.394204,1.36225,gainer,7,2026-12-22
-litecoin,Litecoin,ltc,41.94,1.20536,gainer,8,2026-12-22
-ethereum-classic,Ethereum Classic,etc,4.84,0.82163,gainer,9,2026-12-22
-just,JUST,jst,0.161533,0.6033,gainer,10,2026-12-22
-ondo-finance,Ondo,ondo,0.151118,-14.38549,loser,1,2026-12-22
-bitway,Bitway,btw,1.34,-13.80256,loser,2,2026-12-22
-morpho,Morpho,morpho,1.51,-7.93294,loser,3,2026-12-22
-lighter,Lighter,lit,2.26,-7.5371,loser,4,2026-12-22
-near,NEAR Protocol,near,2.11,-6.27293,loser,5,2026-12-22
-sky,Sky,sky,0.0431019,-6.0618,loser,6,2026-12-22
-polygon-ecosystem-token,POL (ex-MATIC),pol,0.054128,-5.92688,loser,7,2026-12-22
-memecore,MemeCore,m,0.510755,-5.66597,loser,8,2026-12-22
-polkadot,Polkadot,dot,0.526091,-5.52674,loser,9,2026-12-22
-pump-fun,Pump.fun,pump,0.00256653,-5.29741,loser,10,2026-12-22
+zcash,Zcash,zec,798.38,29.48111,gainer,1,2026-12-22
+algorand,Algorand,algo,0.106813,8.71277,gainer,2,2026-12-22
+bitcoin,Bitcoin,btc,48333.0,7.45965,gainer,3,2026-12-22
+dogecoin,Dogecoin,doge,0.051116,7.08642,gainer,4,2026-12-22
+kaspa,Kaspa,kas,0.02228905,6.8697,gainer,5,2026-12-22
+jupiter-exchange-solana,Jupiter,jup,0.199127,6.36059,gainer,6,2026-12-22
+nexo,NEXO,nexo,0.527085,6.30305,gainer,7,2026-12-22
+bitcoin-cash,Bitcoin Cash,bch,186.43,6.25461,gainer,8,2026-12-22
+quant-network,Quant,qnt,123.17,6.24993,gainer,9,2026-12-22
+cosmos,Cosmos Hub,atom,0.957101,6.11005,gainer,10,2026-12-22
+bitway,Bitway,btw,1.19,-26.91644,loser,1,2026-12-22
+memecore,MemeCore,m,0.525112,-3.11968,loser,2,2026-12-22
+morpho,Morpho,morpho,1.58,-1.05254,loser,3,2026-12-22
+tether-gold,Tether Gold,xaut,3586.09,-0.54765,loser,4,2026-12-22
+pax-gold,PAX Gold,paxg,3583.38,-0.431,loser,5,2026-12-22
+open-usd,Open USD,ousd,0.998503,-0.10496,loser,6,2026-12-22
+usual-usd,Usual USD,usd0,0.997909,-0.08411,loser,7,2026-12-22
+lighter,Lighter,lit,2.4,-0.04365,loser,8,2026-12-22
+euro-coin,EURC,eurc,1.069,-0.03753,loser,9,2026-12-22
+united-stables,United Stables,u,0.999243,-0.03208,loser,10,2026-12-22
