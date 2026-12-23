@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-zcash,Zcash,zec,719.55,16.49699,gainer,1,2026-12-23
-algorand,Algorand,algo,0.109655,12.73738,gainer,2,2026-12-23
-starknet,Starknet,strk,0.054532,12.06735,gainer,3,2026-12-23
-cosmos,Cosmos Hub,atom,0.96321,6.42021,gainer,4,2026-12-23
-xdce-crowd-sale,XDC Network,xdc,0.02455635,3.66543,gainer,5,2026-12-23
-figure-heloc,Figure Heloc,figr_heloc,1.037,3.57282,gainer,6,2026-12-23
-just,JUST,jst,0.167019,3.30282,gainer,7,2026-12-23
-pearl-2,Pearl,pearl,1.45,2.91688,gainer,8,2026-12-23
-bitcoin,Bitcoin,btc,47043.0,2.82724,gainer,9,2026-12-23
-dogecoin,Dogecoin,doge,0.04940749,2.76701,gainer,10,2026-12-23
-bitway,Bitway,btw,1.13,-24.60749,loser,1,2026-12-23
-bianrensheng,币安人生 (BinanceLife),币安人生,0.502241,-8.18631,loser,2,2026-12-23
-lighter,Lighter,lit,2.18,-6.75131,loser,3,2026-12-23
-memecore,MemeCore,m,0.511392,-6.27127,loser,4,2026-12-23
-midnight-3,Midnight,night,0.03746902,-5.63491,loser,5,2026-12-23
-bittensor,Bittensor,tao,159.04,-5.47688,loser,6,2026-12-23
-morpho,Morpho,morpho,1.52,-4.35591,loser,7,2026-12-23
-pump-fun,Pump.fun,pump,0.0025283,-4.01269,loser,8,2026-12-23
-injective-protocol,Injective,inj,4.86,-3.52988,loser,9,2026-12-23
-aave,Aave,aave,89.9,-3.47207,loser,10,2026-12-23
+zcash,Zcash,zec,729.65,18.77978,gainer,1,2026-12-23
+starknet,Starknet,strk,0.053733,16.99721,gainer,2,2026-12-23
+cosmos,Cosmos Hub,atom,0.959158,7.78487,gainer,3,2026-12-23
+bianrensheng,币安人生 (BinanceLife),币安人生,0.53325,7.77308,gainer,4,2026-12-23
+xdce-crowd-sale,XDC Network,xdc,0.02561155,7.43278,gainer,5,2026-12-23
+kaspa,Kaspa,kas,0.02260904,7.0132,gainer,6,2026-12-23
+polygon-ecosystem-token,POL (ex-MATIC),pol,0.057238,5.65005,gainer,7,2026-12-23
+polkadot,Polkadot,dot,0.552509,4.79054,gainer,8,2026-12-23
+arbitrum,Arbitrum,arb,0.105645,4.69125,gainer,9,2026-12-23
+bitcoin,Bitcoin,btc,47348.0,4.58842,gainer,10,2026-12-23
+bitway,Bitway,btw,0.993643,-27.04261,loser,1,2026-12-23
+monero,Monero,xmr,355.29,-5.34582,loser,2,2026-12-23
+memecore,MemeCore,m,0.488888,-4.97751,loser,3,2026-12-23
+midnight-3,Midnight,night,0.0375339,-2.64749,loser,4,2026-12-23
+canton-network,Canton,cc,0.08045,-2.24901,loser,5,2026-12-23
+leo-token,LEO Token,leo,8.89,-1.77448,loser,6,2026-12-23
+mantle,Mantle,mnt,0.189626,-0.99753,loser,7,2026-12-23
+bittensor,Bittensor,tao,163.89,-0.46044,loser,8,2026-12-23
+sky,Sky,sky,0.04288998,-0.34871,loser,9,2026-12-23
+aave,Aave,aave,91.01,-0.22477,loser,10,2026-12-23
