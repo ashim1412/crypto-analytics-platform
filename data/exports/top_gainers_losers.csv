@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-zcash,Zcash,zec,729.65,18.77978,gainer,1,2026-12-23
-starknet,Starknet,strk,0.053733,16.99721,gainer,2,2026-12-23
-cosmos,Cosmos Hub,atom,0.959158,7.78487,gainer,3,2026-12-23
-bianrensheng,币安人生 (BinanceLife),币安人生,0.53325,7.77308,gainer,4,2026-12-23
-xdce-crowd-sale,XDC Network,xdc,0.02561155,7.43278,gainer,5,2026-12-23
-kaspa,Kaspa,kas,0.02260904,7.0132,gainer,6,2026-12-23
-polygon-ecosystem-token,POL (ex-MATIC),pol,0.057238,5.65005,gainer,7,2026-12-23
-polkadot,Polkadot,dot,0.552509,4.79054,gainer,8,2026-12-23
-arbitrum,Arbitrum,arb,0.105645,4.69125,gainer,9,2026-12-23
-bitcoin,Bitcoin,btc,47348.0,4.58842,gainer,10,2026-12-23
-bitway,Bitway,btw,0.993643,-27.04261,loser,1,2026-12-23
-monero,Monero,xmr,355.29,-5.34582,loser,2,2026-12-23
-memecore,MemeCore,m,0.488888,-4.97751,loser,3,2026-12-23
-midnight-3,Midnight,night,0.0375339,-2.64749,loser,4,2026-12-23
-canton-network,Canton,cc,0.08045,-2.24901,loser,5,2026-12-23
-leo-token,LEO Token,leo,8.89,-1.77448,loser,6,2026-12-23
-mantle,Mantle,mnt,0.189626,-0.99753,loser,7,2026-12-23
-bittensor,Bittensor,tao,163.89,-0.46044,loser,8,2026-12-23
-sky,Sky,sky,0.04288998,-0.34871,loser,9,2026-12-23
-aave,Aave,aave,91.01,-0.22477,loser,10,2026-12-23
+venice-token,Venice Token,vvv,32.54,8.1614,gainer,1,2026-12-23
+bitway,Bitway,btw,1.23,4.75368,gainer,2,2026-12-23
+pieverse,Pieverse,pieverse,4.08,3.53437,gainer,3,2026-12-23
+worldcoin-wld,Worldcoin,wld,0.258063,3.23333,gainer,4,2026-12-23
+figure-heloc,Figure Heloc,figr_heloc,1.043,3.22877,gainer,5,2026-12-23
+pump-fun,Pump.fun,pump,0.0027729,2.51468,gainer,6,2026-12-23
+bianrensheng,币安人生 (BinanceLife),币安人生,0.534886,2.17913,gainer,7,2026-12-23
+just,JUST,jst,0.168854,2.07075,gainer,8,2026-12-23
+ondo-finance,Ondo,ondo,0.161392,1.47346,gainer,9,2026-12-23
+ethena,Ethena,ena,0.127816,1.36225,gainer,10,2026-12-23
+zcash,Zcash,zec,727.09,-11.68289,loser,1,2026-12-23
+midnight-3,Midnight,night,0.03692148,-7.08034,loser,2,2026-12-23
+rain,Rain,rain,0.00156354,-6.9973,loser,3,2026-12-23
+memecore,MemeCore,m,0.495295,-6.03748,loser,4,2026-12-23
+internet-computer,Internet Computer,icp,1.43,-5.32292,loser,5,2026-12-23
+pearl-2,Pearl,pearl,1.43,-5.29199,loser,6,2026-12-23
+canton-network,Canton,cc,0.078795,-4.96853,loser,7,2026-12-23
+quant-network,Quant,qnt,118.67,-4.68815,loser,8,2026-12-23
+jupiter-exchange-solana,Jupiter,jup,0.19331,-4.42944,loser,9,2026-12-23
+pepe,Pepe,pepe,3.91e-06,-4.32871,loser,10,2026-12-23
