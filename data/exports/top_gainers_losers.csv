@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-venice-token,Venice Token,vvv,32.52,12.17359,gainer,1,2026-12-24
-pump-fun,Pump.fun,pump,0.00275387,9.02755,gainer,2,2026-12-24
-worldcoin-wld,Worldcoin,wld,0.258193,7.63503,gainer,3,2026-12-24
-bittensor,Bittensor,tao,170.72,7.27328,gainer,4,2026-12-24
-ondo-finance,Ondo,ondo,0.164717,6.67514,gainer,5,2026-12-24
-ethena,Ethena,ena,0.125841,6.5199,gainer,6,2026-12-24
-kaspa,Kaspa,kas,0.02284087,5.49075,gainer,7,2026-12-24
-lighter,Lighter,lit,2.29,5.33213,gainer,8,2026-12-24
-pieverse,Pieverse,pieverse,4.08,4.6675,gainer,9,2026-12-24
-bianrensheng,币安人生 (BinanceLife),币安人生,0.528789,4.15059,gainer,10,2026-12-24
-rain,Rain,rain,0.00158993,-5.52671,loser,1,2026-12-24
-canton-network,Canton,cc,0.079589,-4.50405,loser,2,2026-12-24
-memecore,MemeCore,m,0.48875,-4.38661,loser,3,2026-12-24
-bitway,Bitway,btw,1.08,-3.46403,loser,4,2026-12-24
-cosmos,Cosmos Hub,atom,0.937855,-2.44879,loser,5,2026-12-24
-pearl-2,Pearl,pearl,1.42,-2.27697,loser,6,2026-12-24
-midnight-3,Midnight,night,0.03657278,-2.22975,loser,7,2026-12-24
-zcash,Zcash,zec,704.06,-1.94802,loser,8,2026-12-24
-algorand,Algorand,algo,0.107033,-1.94269,loser,9,2026-12-24
-starknet,Starknet,strk,0.053836,-1.48695,loser,10,2026-12-24
+pump-fun,Pump.fun,pump,0.00298761,14.81321,gainer,1,2026-12-24
+starknet,Starknet,strk,0.059741,11.85045,gainer,2,2026-12-24
+venice-token,Venice Token,vvv,33.79,11.77934,gainer,3,2026-12-24
+lighter,Lighter,lit,2.49,9.6579,gainer,4,2026-12-24
+ethena,Ethena,ena,0.132896,9.63634,gainer,5,2026-12-24
+worldcoin-wld,Worldcoin,wld,0.268347,7.74078,gainer,6,2026-12-24
+arbitrum,Arbitrum,arb,0.111041,5.37903,gainer,7,2026-12-24
+uniswap,Uniswap,uni,4.47,5.29731,gainer,8,2026-12-24
+injective-protocol,Injective,inj,5.28,5.20895,gainer,9,2026-12-24
+monero,Monero,xmr,372.61,5.03115,gainer,10,2026-12-24
+bitway,Bitway,btw,0.98429,-3.9338,loser,1,2026-12-24
+morpho,Morpho,morpho,1.5,-3.92549,loser,2,2026-12-24
+xdce-crowd-sale,XDC Network,xdc,0.02462047,-3.8415,loser,3,2026-12-24
+rain,Rain,rain,0.00159805,-3.05184,loser,4,2026-12-24
+midnight-3,Midnight,night,0.03657557,-2.32165,loser,5,2026-12-24
+pearl-2,Pearl,pearl,1.41,-2.15993,loser,6,2026-12-24
+nexo,NEXO,nexo,0.51016,-1.3233,loser,7,2026-12-24
+figure-heloc,Figure Heloc,figr_heloc,1.026,-1.07463,loser,8,2026-12-24
+cosmos,Cosmos Hub,atom,0.953485,-0.60366,loser,9,2026-12-24
+memecore,MemeCore,m,0.486322,-0.58791,loser,10,2026-12-24
