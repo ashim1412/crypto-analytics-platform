@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-pump-fun,Pump.fun,pump,0.00298761,14.81321,gainer,1,2026-12-24
-starknet,Starknet,strk,0.059741,11.85045,gainer,2,2026-12-24
-venice-token,Venice Token,vvv,33.79,11.77934,gainer,3,2026-12-24
-lighter,Lighter,lit,2.49,9.6579,gainer,4,2026-12-24
-ethena,Ethena,ena,0.132896,9.63634,gainer,5,2026-12-24
-worldcoin-wld,Worldcoin,wld,0.268347,7.74078,gainer,6,2026-12-24
-arbitrum,Arbitrum,arb,0.111041,5.37903,gainer,7,2026-12-24
-uniswap,Uniswap,uni,4.47,5.29731,gainer,8,2026-12-24
-injective-protocol,Injective,inj,5.28,5.20895,gainer,9,2026-12-24
-monero,Monero,xmr,372.61,5.03115,gainer,10,2026-12-24
-bitway,Bitway,btw,0.98429,-3.9338,loser,1,2026-12-24
-morpho,Morpho,morpho,1.5,-3.92549,loser,2,2026-12-24
-xdce-crowd-sale,XDC Network,xdc,0.02462047,-3.8415,loser,3,2026-12-24
-rain,Rain,rain,0.00159805,-3.05184,loser,4,2026-12-24
-midnight-3,Midnight,night,0.03657557,-2.32165,loser,5,2026-12-24
-pearl-2,Pearl,pearl,1.41,-2.15993,loser,6,2026-12-24
-nexo,NEXO,nexo,0.51016,-1.3233,loser,7,2026-12-24
-figure-heloc,Figure Heloc,figr_heloc,1.026,-1.07463,loser,8,2026-12-24
-cosmos,Cosmos Hub,atom,0.953485,-0.60366,loser,9,2026-12-24
-memecore,MemeCore,m,0.486322,-0.58791,loser,10,2026-12-24
+starknet,Starknet,strk,0.065401,18.05794,gainer,1,2026-12-24
+pump-fun,Pump.fun,pump,0.00306121,10.5174,gainer,2,2026-12-24
+lighter,Lighter,lit,2.47,8.00838,gainer,3,2026-12-24
+zcash,Zcash,zec,777.12,7.03879,gainer,4,2026-12-24
+kaspa,Kaspa,kas,0.02393954,5.03694,gainer,5,2026-12-24
+hedera-hashgraph,Hedera,hbar,0.0472419,4.17311,gainer,6,2026-12-24
+pi-network,Pi Network,pi,0.055478,4.06535,gainer,7,2026-12-24
+rain,Rain,rain,0.00161124,3.45126,gainer,8,2026-12-24
+injective-protocol,Injective,inj,5.15,3.43586,gainer,9,2026-12-24
+bitcoin,Bitcoin,btc,48755.0,3.36154,gainer,10,2026-12-24
+bitway,Bitway,btw,0.999013,-17.51511,loser,1,2026-12-24
+pieverse,Pieverse,pieverse,3.83,-5.32716,loser,2,2026-12-24
+sky,Sky,sky,0.04286724,-4.69888,loser,3,2026-12-24
+morpho,Morpho,morpho,1.53,-3.35579,loser,4,2026-12-24
+figure-heloc,Figure Heloc,figr_heloc,1.023,-1.93303,loser,5,2026-12-24
+midnight-3,Midnight,night,0.03626892,-1.79861,loser,6,2026-12-24
+pepe,Pepe,pepe,3.88e-06,-1.17775,loser,7,2026-12-24
+xdce-crowd-sale,XDC Network,xdc,0.02477806,-1.12497,loser,8,2026-12-24
+memecore,MemeCore,m,0.491686,-0.82098,loser,9,2026-12-24
+quant-network,Quant,qnt,117.61,-0.79085,loser,10,2026-12-24
