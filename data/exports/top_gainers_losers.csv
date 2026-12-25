@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-zcash,Zcash,zec,822.03,9.46252,gainer,1,2026-12-25
-mantle,Mantle,mnt,0.204839,7.13941,gainer,2,2026-12-25
-kaspa,Kaspa,kas,0.02516195,7.08439,gainer,3,2026-12-25
-morpho,Morpho,morpho,1.6,6.98745,gainer,4,2026-12-25
-midnight-3,Midnight,night,0.03903307,6.39645,gainer,5,2026-12-25
-starknet,Starknet,strk,0.063798,6.29859,gainer,6,2026-12-25
-ripple,XRP,xrp,0.830338,5.48284,gainer,7,2026-12-25
-nexo,NEXO,nexo,0.540151,5.45942,gainer,8,2026-12-25
-monero,Monero,xmr,393.15,5.35787,gainer,9,2026-12-25
-memecore,MemeCore,m,0.510793,4.9086,gainer,10,2026-12-25
-bitway,Bitway,btw,0.934254,-4.92346,loser,1,2026-12-25
-venice-token,Venice Token,vvv,32.54,-3.97199,loser,2,2026-12-25
-worldcoin-wld,Worldcoin,wld,0.262748,-2.08572,loser,3,2026-12-25
-arbitrum,Arbitrum,arb,0.110153,-1.45308,loser,4,2026-12-25
-ondo-finance,Ondo,ondo,0.162454,-1.35221,loser,5,2026-12-25
-algorand,Algorand,algo,0.107948,-1.31261,loser,6,2026-12-25
-lighter,Lighter,lit,2.48,-1.16961,loser,7,2026-12-25
-sky,Sky,sky,0.04444842,-1.05998,loser,8,2026-12-25
-pieverse,Pieverse,pieverse,4.03,-1.0098,loser,9,2026-12-25
-okb,OKB,okb,83.45,-0.69794,loser,10,2026-12-25
+lighter,Lighter,lit,2.68,8.39899,gainer,1,2026-12-25
+monero,Monero,xmr,416.71,7.63673,gainer,2,2026-12-25
+zcash,Zcash,zec,826.21,6.51947,gainer,3,2026-12-25
+canton-network,Canton,cc,0.086449,6.51032,gainer,4,2026-12-25
+nexo,NEXO,nexo,0.544018,5.76742,gainer,5,2026-12-25
+pieverse,Pieverse,pieverse,4.03,5.29376,gainer,6,2026-12-25
+midnight-3,Midnight,night,0.03776325,4.22759,gainer,7,2026-12-25
+pump-fun,Pump.fun,pump,0.00317214,4.19294,gainer,8,2026-12-25
+figure-heloc,Figure Heloc,figr_heloc,1.063,3.92869,gainer,9,2026-12-25
+morpho,Morpho,morpho,1.58,3.91845,gainer,10,2026-12-25
+bitway,Bitway,btw,0.894938,-10.21472,loser,1,2026-12-25
+starknet,Starknet,strk,0.062496,-4.41422,loser,2,2026-12-25
+algorand,Algorand,algo,0.108279,-3.67987,loser,3,2026-12-25
+ondo-finance,Ondo,ondo,0.159318,-2.15845,loser,4,2026-12-25
+okb,OKB,okb,82.11,-1.77438,loser,5,2026-12-25
+mantle,Mantle,mnt,0.196899,-1.48239,loser,6,2026-12-25
+venice-token,Venice Token,vvv,32.81,-1.06639,loser,7,2026-12-25
+rain,Rain,rain,0.00161314,-0.69612,loser,8,2026-12-25
+xdce-crowd-sale,XDC Network,xdc,0.0246417,-0.53325,loser,9,2026-12-25
+just,JUST,jst,0.169226,-0.49375,loser,10,2026-12-25
