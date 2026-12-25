@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-starknet,Starknet,strk,0.065167,21.29127,gainer,1,2026-12-25
-zcash,Zcash,zec,812.94,15.7873,gainer,2,2026-12-25
-pump-fun,Pump.fun,pump,0.0031125,12.96245,gainer,3,2026-12-25
-lighter,Lighter,lit,2.53,10.25794,gainer,4,2026-12-25
-kaspa,Kaspa,kas,0.0249626,9.30253,gainer,5,2026-12-25
-pi-network,Pi Network,pi,0.056897,6.15553,gainer,6,2026-12-25
-mantle,Mantle,mnt,0.203772,6.09225,gainer,7,2026-12-25
-canton-network,Canton,cc,0.084242,5.89097,gainer,8,2026-12-25
-hedera-hashgraph,Hedera,hbar,0.04794059,5.80616,gainer,9,2026-12-25
-ethena,Ethena,ena,0.133094,5.41671,gainer,10,2026-12-25
-bitway,Bitway,btw,0.959073,-10.9766,loser,1,2026-12-25
-pieverse,Pieverse,pieverse,3.91,-4.30957,loser,2,2026-12-25
-just,JUST,jst,0.168204,-1.34668,loser,3,2026-12-25
-bittensor,Bittensor,tao,168.34,-1.30412,loser,4,2026-12-25
-sky,Sky,sky,0.04379009,-1.02537,loser,5,2026-12-25
-xdce-crowd-sale,XDC Network,xdc,0.02485362,-0.96247,loser,6,2026-12-25
-pepe,Pepe,pepe,3.87e-06,-0.65104,loser,7,2026-12-25
-leo-token,LEO Token,leo,8.91,-0.23678,loser,8,2026-12-25
-ondo-finance,Ondo,ondo,0.163308,-0.23486,loser,9,2026-12-25
-pearl-2,Pearl,pearl,1.42,-0.22973,loser,10,2026-12-25
+zcash,Zcash,zec,822.03,9.46252,gainer,1,2026-12-25
+mantle,Mantle,mnt,0.204839,7.13941,gainer,2,2026-12-25
+kaspa,Kaspa,kas,0.02516195,7.08439,gainer,3,2026-12-25
+morpho,Morpho,morpho,1.6,6.98745,gainer,4,2026-12-25
+midnight-3,Midnight,night,0.03903307,6.39645,gainer,5,2026-12-25
+starknet,Starknet,strk,0.063798,6.29859,gainer,6,2026-12-25
+ripple,XRP,xrp,0.830338,5.48284,gainer,7,2026-12-25
+nexo,NEXO,nexo,0.540151,5.45942,gainer,8,2026-12-25
+monero,Monero,xmr,393.15,5.35787,gainer,9,2026-12-25
+memecore,MemeCore,m,0.510793,4.9086,gainer,10,2026-12-25
+bitway,Bitway,btw,0.934254,-4.92346,loser,1,2026-12-25
+venice-token,Venice Token,vvv,32.54,-3.97199,loser,2,2026-12-25
+worldcoin-wld,Worldcoin,wld,0.262748,-2.08572,loser,3,2026-12-25
+arbitrum,Arbitrum,arb,0.110153,-1.45308,loser,4,2026-12-25
+ondo-finance,Ondo,ondo,0.162454,-1.35221,loser,5,2026-12-25
+algorand,Algorand,algo,0.107948,-1.31261,loser,6,2026-12-25
+lighter,Lighter,lit,2.48,-1.16961,loser,7,2026-12-25
+sky,Sky,sky,0.04444842,-1.05998,loser,8,2026-12-25
+pieverse,Pieverse,pieverse,4.03,-1.0098,loser,9,2026-12-25
+okb,OKB,okb,83.45,-0.69794,loser,10,2026-12-25
