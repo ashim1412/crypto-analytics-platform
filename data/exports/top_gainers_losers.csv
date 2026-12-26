@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-canton-network,Canton,cc,0.089677,6.4585,gainer,1,2026-12-26
-monero,Monero,xmr,411.26,5.3723,gainer,2,2026-12-26
-bittensor,Bittensor,tao,175.15,4.01394,gainer,3,2026-12-26
-lighter,Lighter,lit,2.61,2.79611,gainer,4,2026-12-26
-pieverse,Pieverse,pieverse,4.01,2.74986,gainer,5,2026-12-26
-pearl-2,Pearl,pearl,1.45,2.65822,gainer,6,2026-12-26
-morpho,Morpho,morpho,1.57,2.16814,gainer,7,2026-12-26
-injective-protocol,Injective,inj,5.25,2.10927,gainer,8,2026-12-26
-figure-heloc,Figure Heloc,figr_heloc,1.063,2.00941,gainer,9,2026-12-26
-bianrensheng,币安人生 (BinanceLife),币安人生,0.545773,1.46116,gainer,10,2026-12-26
-bitway,Bitway,btw,0.894539,-6.81218,loser,1,2026-12-26
-memecore,MemeCore,m,0.490121,-4.37111,loser,2,2026-12-26
-starknet,Starknet,strk,0.06231,-4.35702,loser,3,2026-12-26
-kaspa,Kaspa,kas,0.02417265,-3.18241,loser,4,2026-12-26
-ondo-finance,Ondo,ondo,0.158117,-3.0725,loser,5,2026-12-26
-ethena,Ethena,ena,0.129099,-3.04906,loser,6,2026-12-26
-mantle,Mantle,mnt,0.198673,-2.52385,loser,7,2026-12-26
-beldex,Beldex,bdx,0.068792,-2.49623,loser,8,2026-12-26
-algorand,Algorand,algo,0.108485,-2.45933,loser,9,2026-12-26
-venice-token,Venice Token,vvv,32.66,-2.30851,loser,10,2026-12-26
+canton-network,Canton,cc,0.091821,10.43896,gainer,1,2026-12-26
+lighter,Lighter,lit,2.59,4.43503,gainer,2,2026-12-26
+pearl-2,Pearl,pearl,1.47,3.2212,gainer,3,2026-12-26
+bittensor,Bittensor,tao,175.4,2.60037,gainer,4,2026-12-26
+pieverse,Pieverse,pieverse,4.14,2.56564,gainer,5,2026-12-26
+pancakeswap-token,PancakeSwap,cake,1.54,1.74767,gainer,6,2026-12-26
+monero,Monero,xmr,399.06,1.59728,gainer,7,2026-12-26
+beldex,Beldex,bdx,0.069704,0.50149,gainer,8,2026-12-26
+bianrensheng,币安人生 (BinanceLife),币安人生,0.54586,0.224,gainer,9,2026-12-26
+ondo-us-dollar-yield,Ondo US Dollar Yield,usdy,1.16,0.11816,gainer,10,2026-12-26
+bitway,Bitway,btw,0.848542,-10.04151,loser,1,2026-12-26
+polkadot,Polkadot,dot,0.539203,-6.36569,loser,2,2026-12-26
+nexo,NEXO,nexo,0.512716,-5.10608,loser,3,2026-12-26
+ondo-finance,Ondo,ondo,0.154364,-5.08993,loser,4,2026-12-26
+aave,Aave,aave,93.96,-5.0759,loser,5,2026-12-26
+avalanche-2,Avalanche,avax,5.72,-4.91432,loser,6,2026-12-26
+mantle,Mantle,mnt,0.193685,-4.86585,loser,7,2026-12-26
+starknet,Starknet,strk,0.060071,-4.73313,loser,8,2026-12-26
+sui,Sui,sui,0.571604,-4.46219,loser,9,2026-12-26
+ethena,Ethena,ena,0.127849,-4.44349,loser,10,2026-12-26
