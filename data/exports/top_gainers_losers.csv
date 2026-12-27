@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-pieverse,Pieverse,pieverse,4.43,9.89625,gainer,1,2026-12-27
-bittensor,Bittensor,tao,182.12,4.16882,gainer,2,2026-12-27
-midnight-3,Midnight,night,0.03859354,2.96789,gainer,3,2026-12-27
-sky,Sky,sky,0.04384407,1.49571,gainer,4,2026-12-27
-uniswap,Uniswap,uni,4.49,1.3536,gainer,5,2026-12-27
-figure-heloc,Figure Heloc,figr_heloc,1.076,1.22301,gainer,6,2026-12-27
-pancakeswap-token,PancakeSwap,cake,1.51,0.78731,gainer,7,2026-12-27
-bianrensheng,币安人生 (BinanceLife),币安人生,0.548283,0.70522,gainer,8,2026-12-27
-okb,OKB,okb,82.64,0.58284,gainer,9,2026-12-27
-beldex,Beldex,bdx,0.067761,0.45498,gainer,10,2026-12-27
-bitway,Bitway,btw,0.72157,-19.71086,loser,1,2026-12-27
-monero,Monero,xmr,386.5,-5.92734,loser,2,2026-12-27
-pepe,Pepe,pepe,3.76e-06,-4.15505,loser,3,2026-12-27
-internet-computer,Internet Computer,icp,1.4,-4.1545,loser,4,2026-12-27
-worldcoin-wld,Worldcoin,wld,0.25166,-3.76239,loser,5,2026-12-27
-arbitrum,Arbitrum,arb,0.103756,-3.70156,loser,6,2026-12-27
-polkadot,Polkadot,dot,0.534998,-3.68135,loser,7,2026-12-27
-ondo-finance,Ondo,ondo,0.152189,-3.66845,loser,8,2026-12-27
-sui,Sui,sui,0.563073,-3.45938,loser,9,2026-12-27
-render-token,Render,render,1.007,-3.36215,loser,10,2026-12-27
+pieverse,Pieverse,pieverse,4.51,8.88186,gainer,1,2026-12-27
+bittensor,Bittensor,tao,186.41,6.17027,gainer,2,2026-12-27
+uniswap,Uniswap,uni,4.67,5.94155,gainer,3,2026-12-27
+starknet,Starknet,strk,0.063109,4.89128,gainer,4,2026-12-27
+midnight-3,Midnight,night,0.03895815,4.46515,gainer,5,2026-12-27
+nexo,NEXO,nexo,0.531946,3.27222,gainer,6,2026-12-27
+okb,OKB,okb,84.23,3.26981,gainer,7,2026-12-27
+algorand,Algorand,algo,0.109212,2.93452,gainer,8,2026-12-27
+sky,Sky,sky,0.04450576,2.58318,gainer,9,2026-12-27
+lighter,Lighter,lit,2.64,2.40846,gainer,10,2026-12-27
+bitway,Bitway,btw,0.70443,-16.66762,loser,1,2026-12-27
+pearl-2,Pearl,pearl,1.42,-3.5567,loser,2,2026-12-27
+beldex,Beldex,bdx,0.067342,-3.06232,loser,3,2026-12-27
+memecore,MemeCore,m,0.486726,-2.98316,loser,4,2026-12-27
+monero,Monero,xmr,389.96,-2.54185,loser,5,2026-12-27
+worldcoin-wld,Worldcoin,wld,0.255088,-1.59656,loser,6,2026-12-27
+pepe,Pepe,pepe,3.82e-06,-1.56992,loser,7,2026-12-27
+xdce-crowd-sale,XDC Network,xdc,0.02415218,-1.24984,loser,8,2026-12-27
+arbitrum,Arbitrum,arb,0.105154,-0.84276,loser,9,2026-12-27
+pancakeswap-token,PancakeSwap,cake,1.53,-0.57476,loser,10,2026-12-27
