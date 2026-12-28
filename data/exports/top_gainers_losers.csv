@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-pump-fun,Pump.fun,pump,0.0032492,3.82759,gainer,1,2026-12-28
-pieverse,Pieverse,pieverse,4.56,1.46551,gainer,2,2026-12-28
-sky,Sky,sky,0.04446962,1.29596,gainer,3,2026-12-28
-monero,Monero,xmr,392.59,1.23443,gainer,4,2026-12-28
-bianrensheng,币安人生 (BinanceLife),币安人生,0.554496,1.17626,gainer,5,2026-12-28
-leo-token,LEO Token,leo,8.99,1.01172,gainer,6,2026-12-28
-okb,OKB,okb,83.35,0.45296,gainer,7,2026-12-28
-htx-dao,HTX DAO,htx,1.31e-06,0.23508,gainer,8,2026-12-28
-usdd,USDD,usdd,0.997795,0.20419,gainer,9,2026-12-28
-gatechain-token,Gate,gt,6.24,0.1936,gainer,10,2026-12-28
-bitway,Bitway,btw,0.571863,-19.09994,loser,1,2026-12-28
-pearl-2,Pearl,pearl,1.32,-7.72523,loser,2,2026-12-28
-starknet,Starknet,strk,0.056915,-7.47873,loser,3,2026-12-28
-beldex,Beldex,bdx,0.064048,-5.66502,loser,4,2026-12-28
-kaspa,Kaspa,kas,0.02293631,-5.22978,loser,5,2026-12-28
-arbitrum,Arbitrum,arb,0.098827,-5.00983,loser,6,2026-12-28
-memecore,MemeCore,m,0.468754,-4.48762,loser,7,2026-12-28
-algorand,Algorand,algo,0.102312,-4.33847,loser,8,2026-12-28
-mantle,Mantle,mnt,0.186578,-4.03932,loser,9,2026-12-28
-morpho,Morpho,morpho,1.51,-3.64012,loser,10,2026-12-28
+venice-token,Venice Token,vvv,32.97,1.84616,gainer,1,2026-12-28
+okb,OKB,okb,85.39,1.69094,gainer,2,2026-12-28
+hash-2,Provenance Blockchain,hash,0.00625088,1.13748,gainer,3,2026-12-28
+sky,Sky,sky,0.04480212,0.95447,gainer,4,2026-12-28
+leo-token,LEO Token,leo,8.99,0.89192,gainer,5,2026-12-28
+usd1-wlfi,USD1,usd1,0.999302,0.0317,gainer,6,2026-12-28
+superstate-short-duration-us-government-securities-fund-ustb,Invesco Short Duration US Government Securities Fund,ustb,11.33,0.01033,gainer,7,2026-12-28
+hashnote-usyc,Circle USYC,usyc,1.15,0.00876,gainer,8,2026-12-28
+ondo-us-dollar-yield,Ondo US Dollar Yield,usdy,1.16,0.00624,gainer,9,2026-12-28
+blackrock-usd-institutional-digital-liquidity-fund,BlackRock USD Institutional Digital Liquidity Fund,buidl,1.0,0.0,gainer,10,2026-12-28
+starknet,Starknet,strk,0.054975,-10.17549,loser,1,2026-12-28
+kaspa,Kaspa,kas,0.02261351,-7.91696,loser,2,2026-12-28
+arbitrum,Arbitrum,arb,0.095992,-7.47367,loser,3,2026-12-28
+ethena,Ethena,ena,0.121507,-6.17924,loser,4,2026-12-28
+morpho,Morpho,morpho,1.47,-6.17367,loser,5,2026-12-28
+ondo-finance,Ondo,ondo,0.144773,-6.06097,loser,6,2026-12-28
+crypto-com-chain,Cronos,cro,0.03119035,-5.72634,loser,7,2026-12-28
+mantle,Mantle,mnt,0.180828,-5.63827,loser,8,2026-12-28
+litecoin,Litecoin,ltc,40.28,-5.6233,loser,9,2026-12-28
+chainlink,Chainlink,link,7.45,-5.30291,loser,10,2026-12-28
