@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-pump-fun,Pump.fun,pump,0.00340795,9.9646,gainer,1,2026-12-27
-midnight-3,Midnight,night,0.03941675,4.52608,gainer,2,2026-12-27
-pieverse,Pieverse,pieverse,4.6,4.02911,gainer,3,2026-12-27
-rain,Rain,rain,0.0016076,2.47839,gainer,4,2026-12-27
-bianrensheng,币安人生 (BinanceLife),币安人生,0.557589,2.24817,gainer,5,2026-12-27
-monero,Monero,xmr,401.49,2.0549,gainer,6,2026-12-27
-uniswap,Uniswap,uni,4.57,2.03413,gainer,7,2026-12-27
-aave,Aave,aave,95.15,1.4251,gainer,8,2026-12-27
-hedera-hashgraph,Hedera,hbar,0.04695468,1.40004,gainer,9,2026-12-27
-bitcoin-cash,Bitcoin Cash,bch,187.05,1.35087,gainer,10,2026-12-27
-bitway,Bitway,btw,0.568687,-27.79273,loser,1,2026-12-27
-beldex,Beldex,bdx,0.063249,-6.65169,loser,2,2026-12-27
-pearl-2,Pearl,pearl,1.37,-5.34537,loser,3,2026-12-27
-algorand,Algorand,algo,0.104276,-2.24053,loser,4,2026-12-27
-arbitrum,Arbitrum,arb,0.102079,-2.21021,loser,5,2026-12-27
-venice-token,Venice Token,vvv,32.39,-2.09855,loser,6,2026-12-27
-xdce-crowd-sale,XDC Network,xdc,0.02394696,-1.89785,loser,7,2026-12-27
-pepe,Pepe,pepe,3.78e-06,-1.80882,loser,8,2026-12-27
-memecore,MemeCore,m,0.485167,-1.70858,loser,9,2026-12-27
-mantle,Mantle,mnt,0.19066,-1.55936,loser,10,2026-12-27
+pump-fun,Pump.fun,pump,0.0032492,3.82759,gainer,1,2026-12-28
+pieverse,Pieverse,pieverse,4.56,1.46551,gainer,2,2026-12-28
+sky,Sky,sky,0.04446962,1.29596,gainer,3,2026-12-28
+monero,Monero,xmr,392.59,1.23443,gainer,4,2026-12-28
+bianrensheng,币安人生 (BinanceLife),币安人生,0.554496,1.17626,gainer,5,2026-12-28
+leo-token,LEO Token,leo,8.99,1.01172,gainer,6,2026-12-28
+okb,OKB,okb,83.35,0.45296,gainer,7,2026-12-28
+htx-dao,HTX DAO,htx,1.31e-06,0.23508,gainer,8,2026-12-28
+usdd,USDD,usdd,0.997795,0.20419,gainer,9,2026-12-28
+gatechain-token,Gate,gt,6.24,0.1936,gainer,10,2026-12-28
+bitway,Bitway,btw,0.571863,-19.09994,loser,1,2026-12-28
+pearl-2,Pearl,pearl,1.32,-7.72523,loser,2,2026-12-28
+starknet,Starknet,strk,0.056915,-7.47873,loser,3,2026-12-28
+beldex,Beldex,bdx,0.064048,-5.66502,loser,4,2026-12-28
+kaspa,Kaspa,kas,0.02293631,-5.22978,loser,5,2026-12-28
+arbitrum,Arbitrum,arb,0.098827,-5.00983,loser,6,2026-12-28
+memecore,MemeCore,m,0.468754,-4.48762,loser,7,2026-12-28
+algorand,Algorand,algo,0.102312,-4.33847,loser,8,2026-12-28
+mantle,Mantle,mnt,0.186578,-4.03932,loser,9,2026-12-28
+morpho,Morpho,morpho,1.51,-3.64012,loser,10,2026-12-28
