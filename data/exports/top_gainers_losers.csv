@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-magma-finance,Magma Finance,magma,2.53,288.73186,gainer,1,2026-12-29
-venice-token,Venice Token,vvv,38.25,15.10739,gainer,2,2026-12-29
-pump-fun,Pump.fun,pump,0.00343182,9.2785,gainer,3,2026-12-29
-canton-network,Canton,cc,0.093248,7.3213,gainer,4,2026-12-29
-just,JUST,jst,0.179079,5.41641,gainer,5,2026-12-29
-midnight-3,Midnight,night,0.0399797,4.82157,gainer,6,2026-12-29
-near,NEAR Protocol,near,2.22,4.63239,gainer,7,2026-12-29
-zcash,Zcash,zec,819.83,4.07623,gainer,8,2026-12-29
-uniswap,Uniswap,uni,4.62,3.5692,gainer,9,2026-12-29
-starknet,Starknet,strk,0.057401,3.53445,gainer,10,2026-12-29
-figure-heloc,Figure Heloc,figr_heloc,1.011,-6.05741,loser,1,2026-12-29
-rain,Rain,rain,0.00155409,-4.01823,loser,2,2026-12-29
-sky,Sky,sky,0.04355117,-3.5232,loser,3,2026-12-29
-lighter,Lighter,lit,2.47,-2.84446,loser,4,2026-12-29
-dogecoin,Dogecoin,doge,0.04603991,-2.34931,loser,5,2026-12-29
-ripple,XRP,xrp,0.750922,-1.85342,loser,6,2026-12-29
-hyperliquid,Hyperliquid,hype,67.46,-1.84966,loser,7,2026-12-29
-polygon-ecosystem-token,POL (ex-MATIC),pol,0.054894,-1.81176,loser,8,2026-12-29
-litecoin,Litecoin,ltc,39.81,-1.65427,loser,9,2026-12-29
-the-open-network,Gram (prev. Toncoin),gram,0.697769,-1.60903,loser,10,2026-12-29
+magma-finance,Magma Finance,magma,3.51,219.82373,gainer,1,2026-12-29
+starknet,Starknet,strk,0.058463,9.83894,gainer,2,2026-12-29
+zcash,Zcash,zec,869.16,7.84779,gainer,3,2026-12-29
+bianrensheng,币安人生 (BinanceLife),币安人生,0.581639,7.76891,gainer,4,2026-12-29
+just,JUST,jst,0.181913,6.48458,gainer,5,2026-12-29
+near,NEAR Protocol,near,2.29,6.4592,gainer,6,2026-12-29
+algorand,Algorand,algo,0.112416,5.61871,gainer,7,2026-12-29
+figure-heloc,Figure Heloc,figr_heloc,1.041,2.95813,gainer,8,2026-12-29
+pearl-2,Pearl,pearl,1.39,2.79886,gainer,9,2026-12-29
+beldex,Beldex,bdx,0.06626,2.72332,gainer,10,2026-12-29
+lighter,Lighter,lit,2.2,-12.74115,loser,1,2026-12-29
+rain,Rain,rain,0.00148908,-5.22412,loser,2,2026-12-29
+sky,Sky,sky,0.04235597,-5.15391,loser,3,2026-12-29
+hyperliquid,Hyperliquid,hype,64.79,-4.98435,loser,4,2026-12-29
+kaspa,Kaspa,kas,0.0215565,-4.36988,loser,5,2026-12-29
+ethena,Ethena,ena,0.117153,-3.80356,loser,6,2026-12-29
+morpho,Morpho,morpho,1.46,-3.55316,loser,7,2026-12-29
+the-open-network,Gram (prev. Toncoin),gram,0.684177,-3.06466,loser,8,2026-12-29
+arbitrum,Arbitrum,arb,0.094885,-2.45931,loser,9,2026-12-29
+aave,Aave,aave,90.72,-2.40472,loser,10,2026-12-29
