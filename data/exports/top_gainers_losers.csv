@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-venice-token,Venice Token,vvv,32.97,1.84616,gainer,1,2026-12-28
-okb,OKB,okb,85.39,1.69094,gainer,2,2026-12-28
-hash-2,Provenance Blockchain,hash,0.00625088,1.13748,gainer,3,2026-12-28
-sky,Sky,sky,0.04480212,0.95447,gainer,4,2026-12-28
-leo-token,LEO Token,leo,8.99,0.89192,gainer,5,2026-12-28
-usd1-wlfi,USD1,usd1,0.999302,0.0317,gainer,6,2026-12-28
-superstate-short-duration-us-government-securities-fund-ustb,Invesco Short Duration US Government Securities Fund,ustb,11.33,0.01033,gainer,7,2026-12-28
-hashnote-usyc,Circle USYC,usyc,1.15,0.00876,gainer,8,2026-12-28
-ondo-us-dollar-yield,Ondo US Dollar Yield,usdy,1.16,0.00624,gainer,9,2026-12-28
-blackrock-usd-institutional-digital-liquidity-fund,BlackRock USD Institutional Digital Liquidity Fund,buidl,1.0,0.0,gainer,10,2026-12-28
-starknet,Starknet,strk,0.054975,-10.17549,loser,1,2026-12-28
-kaspa,Kaspa,kas,0.02261351,-7.91696,loser,2,2026-12-28
-arbitrum,Arbitrum,arb,0.095992,-7.47367,loser,3,2026-12-28
-ethena,Ethena,ena,0.121507,-6.17924,loser,4,2026-12-28
-morpho,Morpho,morpho,1.47,-6.17367,loser,5,2026-12-28
-ondo-finance,Ondo,ondo,0.144773,-6.06097,loser,6,2026-12-28
-crypto-com-chain,Cronos,cro,0.03119035,-5.72634,loser,7,2026-12-28
-mantle,Mantle,mnt,0.180828,-5.63827,loser,8,2026-12-28
-litecoin,Litecoin,ltc,40.28,-5.6233,loser,9,2026-12-28
-chainlink,Chainlink,link,7.45,-5.30291,loser,10,2026-12-28
+venice-token,Venice Token,vvv,37.29,16.40888,gainer,1,2026-12-29
+pump-fun,Pump.fun,pump,0.00352411,6.5744,gainer,2,2026-12-29
+bitway,Bitway,btw,0.616359,6.54291,gainer,3,2026-12-29
+algorand,Algorand,algo,0.108752,6.21609,gainer,4,2026-12-29
+okb,OKB,okb,87.1,3.97381,gainer,5,2026-12-29
+beldex,Beldex,bdx,0.06525,3.96898,gainer,6,2026-12-29
+midnight-3,Midnight,night,0.0406286,3.46889,gainer,7,2026-12-29
+aave,Aave,aave,97.18,3.06318,gainer,8,2026-12-29
+zcash,Zcash,zec,816.43,2.81328,gainer,9,2026-12-29
+pieverse,Pieverse,pieverse,4.65,2.27212,gainer,10,2026-12-29
+bianrensheng,币安人生 (BinanceLife),币安人生,0.528949,-5.43717,loser,1,2026-12-29
+litecoin,Litecoin,ltc,39.77,-4.50958,loser,2,2026-12-29
+memecore,MemeCore,m,0.455144,-4.15602,loser,3,2026-12-29
+starknet,Starknet,strk,0.055337,-3.59482,loser,4,2026-12-29
+lighter,Lighter,lit,2.51,-2.65887,loser,5,2026-12-29
+polkadot,Polkadot,dot,0.51625,-2.58163,loser,6,2026-12-29
+crypto-com-chain,Cronos,cro,0.0316159,-2.42618,loser,7,2026-12-29
+ripple,XRP,xrp,0.770444,-2.37649,loser,8,2026-12-29
+pancakeswap-token,PancakeSwap,cake,1.49,-2.31745,loser,9,2026-12-29
+ethereum-classic,Ethereum Classic,etc,4.71,-2.30277,loser,10,2026-12-29
