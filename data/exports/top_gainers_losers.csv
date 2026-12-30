@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-magma-finance,Magma Finance,magma,4.53,342.93212,gainer,1,2026-12-30
-starknet,Starknet,strk,0.062792,12.92539,gainer,2,2026-12-30
-bianrensheng,币安人生 (BinanceLife),币安人生,0.575135,9.15301,gainer,3,2026-12-30
-just,JUST,jst,0.186541,7.5221,gainer,4,2026-12-30
-zcash,Zcash,zec,871.31,5.29874,gainer,5,2026-12-30
-pieverse,Pieverse,pieverse,4.82,4.67442,gainer,6,2026-12-30
-memecore,MemeCore,m,0.477923,4.6086,gainer,7,2026-12-30
-canton-network,Canton,cc,0.093024,3.66136,gainer,8,2026-12-30
-figure-heloc,Figure Heloc,figr_heloc,1.035,2.37666,gainer,9,2026-12-30
-pearl-2,Pearl,pearl,1.38,2.36356,gainer,10,2026-12-30
-lighter,Lighter,lit,2.15,-14.58393,loser,1,2026-12-30
-aave,Aave,aave,89.65,-9.12455,loser,2,2026-12-30
-rain,Rain,rain,0.00143841,-8.37218,loser,3,2026-12-30
-ethena,Ethena,ena,0.116572,-7.34727,loser,4,2026-12-30
-uniswap,Uniswap,uni,4.51,-6.83323,loser,5,2026-12-30
-worldcoin-wld,Worldcoin,wld,0.237452,-6.73265,loser,6,2026-12-30
-arbitrum,Arbitrum,arb,0.094089,-6.48845,loser,7,2026-12-30
-kaspa,Kaspa,kas,0.02112789,-6.17891,loser,8,2026-12-30
-hyperliquid,Hyperliquid,hype,65.15,-5.61756,loser,9,2026-12-30
-morpho,Morpho,morpho,1.45,-5.58693,loser,10,2026-12-30
+magma-finance,Magma Finance,magma,3.82,149.64907,gainer,1,2026-12-30
+starknet,Starknet,strk,0.067282,18.83913,gainer,2,2026-12-30
+zcash,Zcash,zec,954.61,16.38761,gainer,3,2026-12-30
+near,NEAR Protocol,near,2.47,10.06364,gainer,4,2026-12-30
+algorand,Algorand,algo,0.117103,8.35836,gainer,5,2026-12-30
+midnight-3,Midnight,night,0.04285471,6.85841,gainer,6,2026-12-30
+memecore,MemeCore,m,0.50616,5.95201,gainer,7,2026-12-30
+pearl-2,Pearl,pearl,1.41,5.89005,gainer,8,2026-12-30
+just,JUST,jst,0.189261,5.87931,gainer,9,2026-12-30
+canton-network,Canton,cc,0.099809,5.71607,gainer,10,2026-12-30
+bittensor,Bittensor,tao,152.49,-13.29358,loser,1,2026-12-30
+lighter,Lighter,lit,2.21,-10.68055,loser,2,2026-12-30
+rain,Rain,rain,0.00144867,-6.72378,loser,3,2026-12-30
+venice-token,Venice Token,vvv,36.46,-5.93572,loser,4,2026-12-30
+nexo,NEXO,nexo,0.493893,-3.73718,loser,5,2026-12-30
+xdce-crowd-sale,XDC Network,xdc,0.02290024,-3.71505,loser,6,2026-12-30
+kaspa,Kaspa,kas,0.02166264,-3.41982,loser,7,2026-12-30
+hyperliquid,Hyperliquid,hype,65.52,-2.9896,loser,8,2026-12-30
+quant-network,Quant,qnt,114.04,-2.14729,loser,9,2026-12-30
+the-open-network,Gram (prev. Toncoin),gram,0.689808,-1.85314,loser,10,2026-12-30
