@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-starknet,Starknet,strk,0.073397,23.69515,gainer,1,2026-12-31
-zcash,Zcash,zec,969.23,11.40018,gainer,2,2026-12-31
-near,NEAR Protocol,near,2.56,11.36327,gainer,3,2026-12-31
-lighter,Lighter,lit,2.45,11.23344,gainer,4,2026-12-31
-ethena,Ethena,ena,0.128618,10.16115,gainer,5,2026-12-31
-uniswap,Uniswap,uni,4.94,9.04325,gainer,6,2026-12-31
-canton-network,Canton,cc,0.097403,8.86815,gainer,7,2026-12-31
-worldcoin-wld,Worldcoin,wld,0.25846,7.4505,gainer,8,2026-12-31
-aave,Aave,aave,96.9,6.57579,gainer,9,2026-12-31
-polygon-ecosystem-token,POL (ex-MATIC),pol,0.057609,6.2715,gainer,10,2026-12-31
-bittensor,Bittensor,tao,157.25,-11.69022,loser,1,2026-12-31
-pieverse,Pieverse,pieverse,4.27,-11.24276,loser,2,2026-12-31
-xdce-crowd-sale,XDC Network,xdc,0.0226539,-3.45481,loser,3,2026-12-31
-figure-heloc,Figure Heloc,figr_heloc,1.008,-2.56646,loser,4,2026-12-31
-stellar,Stellar,xlm,0.108171,-1.70157,loser,5,2026-12-31
-shiba-inu,Shiba Inu,shib,3.03e-06,-0.96452,loser,6,2026-12-31
-magma-finance,Magma Finance,magma,3.63,-0.77758,loser,7,2026-12-31
-tether-gold,Tether Gold,xaut,3513.16,-0.57517,loser,8,2026-12-31
-pax-gold,PAX Gold,paxg,3506.62,-0.485,loser,9,2026-12-31
-hedera-hashgraph,Hedera,hbar,0.04491701,-0.46087,loser,10,2026-12-31
+starknet,Starknet,strk,0.082003,30.75356,gainer,1,2026-12-31
+dash,Dash,dash,36.14,24.55221,gainer,2,2026-12-31
+lighter,Lighter,lit,2.54,19.40249,gainer,3,2026-12-31
+near,NEAR Protocol,near,2.65,19.05337,gainer,4,2026-12-31
+zcash,Zcash,zec,999.87,14.8451,gainer,5,2026-12-31
+canton-network,Canton,cc,0.105633,13.15922,gainer,6,2026-12-31
+ethena,Ethena,ena,0.130919,12.4059,gainer,7,2026-12-31
+uniswap,Uniswap,uni,5.02,11.28364,gainer,8,2026-12-31
+worldcoin-wld,Worldcoin,wld,0.262015,10.50234,gainer,9,2026-12-31
+pump-fun,Pump.fun,pump,0.00369729,10.02089,gainer,10,2026-12-31
+bittensor,Bittensor,tao,155.71,-12.94526,loser,1,2026-12-31
+pieverse,Pieverse,pieverse,4.28,-10.95721,loser,2,2026-12-31
+magma-finance,Magma Finance,magma,4.46,-2.60842,loser,3,2026-12-31
+venice-token,Venice Token,vvv,35.84,-1.86743,loser,4,2026-12-31
+just,JUST,jst,0.185044,-0.83062,loser,5,2026-12-31
+figure-heloc,Figure Heloc,figr_heloc,1.027,-0.80823,loser,6,2026-12-31
+euro-coin,EURC,eurc,1.059,-0.30717,loser,7,2026-12-31
+spiko-amundi-overnight-swap-fund-eur,Spiko Amundi Overnight Swap Fund (EUR),eursafo,1.081,-0.26838,loser,8,2026-12-31
+societe-generale-forge-eurcv,EUR CoinVertible,eurcv,1.059,-0.26534,loser,9,2026-12-31
+xdce-crowd-sale,XDC Network,xdc,0.02334341,-0.04899,loser,10,2026-12-31
