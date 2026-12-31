@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-magma-finance,Magma Finance,magma,3.82,149.64907,gainer,1,2026-12-30
-starknet,Starknet,strk,0.067282,18.83913,gainer,2,2026-12-30
-zcash,Zcash,zec,954.61,16.38761,gainer,3,2026-12-30
-near,NEAR Protocol,near,2.47,10.06364,gainer,4,2026-12-30
-algorand,Algorand,algo,0.117103,8.35836,gainer,5,2026-12-30
-midnight-3,Midnight,night,0.04285471,6.85841,gainer,6,2026-12-30
-memecore,MemeCore,m,0.50616,5.95201,gainer,7,2026-12-30
-pearl-2,Pearl,pearl,1.41,5.89005,gainer,8,2026-12-30
-just,JUST,jst,0.189261,5.87931,gainer,9,2026-12-30
-canton-network,Canton,cc,0.099809,5.71607,gainer,10,2026-12-30
-bittensor,Bittensor,tao,152.49,-13.29358,loser,1,2026-12-30
-lighter,Lighter,lit,2.21,-10.68055,loser,2,2026-12-30
-rain,Rain,rain,0.00144867,-6.72378,loser,3,2026-12-30
-venice-token,Venice Token,vvv,36.46,-5.93572,loser,4,2026-12-30
-nexo,NEXO,nexo,0.493893,-3.73718,loser,5,2026-12-30
-xdce-crowd-sale,XDC Network,xdc,0.02290024,-3.71505,loser,6,2026-12-30
-kaspa,Kaspa,kas,0.02166264,-3.41982,loser,7,2026-12-30
-hyperliquid,Hyperliquid,hype,65.52,-2.9896,loser,8,2026-12-30
-quant-network,Quant,qnt,114.04,-2.14729,loser,9,2026-12-30
-the-open-network,Gram (prev. Toncoin),gram,0.689808,-1.85314,loser,10,2026-12-30
+starknet,Starknet,strk,0.073397,23.69515,gainer,1,2026-12-31
+zcash,Zcash,zec,969.23,11.40018,gainer,2,2026-12-31
+near,NEAR Protocol,near,2.56,11.36327,gainer,3,2026-12-31
+lighter,Lighter,lit,2.45,11.23344,gainer,4,2026-12-31
+ethena,Ethena,ena,0.128618,10.16115,gainer,5,2026-12-31
+uniswap,Uniswap,uni,4.94,9.04325,gainer,6,2026-12-31
+canton-network,Canton,cc,0.097403,8.86815,gainer,7,2026-12-31
+worldcoin-wld,Worldcoin,wld,0.25846,7.4505,gainer,8,2026-12-31
+aave,Aave,aave,96.9,6.57579,gainer,9,2026-12-31
+polygon-ecosystem-token,POL (ex-MATIC),pol,0.057609,6.2715,gainer,10,2026-12-31
+bittensor,Bittensor,tao,157.25,-11.69022,loser,1,2026-12-31
+pieverse,Pieverse,pieverse,4.27,-11.24276,loser,2,2026-12-31
+xdce-crowd-sale,XDC Network,xdc,0.0226539,-3.45481,loser,3,2026-12-31
+figure-heloc,Figure Heloc,figr_heloc,1.008,-2.56646,loser,4,2026-12-31
+stellar,Stellar,xlm,0.108171,-1.70157,loser,5,2026-12-31
+shiba-inu,Shiba Inu,shib,3.03e-06,-0.96452,loser,6,2026-12-31
+magma-finance,Magma Finance,magma,3.63,-0.77758,loser,7,2026-12-31
+tether-gold,Tether Gold,xaut,3513.16,-0.57517,loser,8,2026-12-31
+pax-gold,PAX Gold,paxg,3506.62,-0.485,loser,9,2026-12-31
+hedera-hashgraph,Hedera,hbar,0.04491701,-0.46087,loser,10,2026-12-31
