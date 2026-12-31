@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-starknet,Starknet,strk,0.082003,30.75356,gainer,1,2026-12-31
-dash,Dash,dash,36.14,24.55221,gainer,2,2026-12-31
-lighter,Lighter,lit,2.54,19.40249,gainer,3,2026-12-31
-near,NEAR Protocol,near,2.65,19.05337,gainer,4,2026-12-31
-zcash,Zcash,zec,999.87,14.8451,gainer,5,2026-12-31
-canton-network,Canton,cc,0.105633,13.15922,gainer,6,2026-12-31
-ethena,Ethena,ena,0.130919,12.4059,gainer,7,2026-12-31
-uniswap,Uniswap,uni,5.02,11.28364,gainer,8,2026-12-31
-worldcoin-wld,Worldcoin,wld,0.262015,10.50234,gainer,9,2026-12-31
-pump-fun,Pump.fun,pump,0.00369729,10.02089,gainer,10,2026-12-31
-bittensor,Bittensor,tao,155.71,-12.94526,loser,1,2026-12-31
-pieverse,Pieverse,pieverse,4.28,-10.95721,loser,2,2026-12-31
-magma-finance,Magma Finance,magma,4.46,-2.60842,loser,3,2026-12-31
-venice-token,Venice Token,vvv,35.84,-1.86743,loser,4,2026-12-31
-just,JUST,jst,0.185044,-0.83062,loser,5,2026-12-31
-figure-heloc,Figure Heloc,figr_heloc,1.027,-0.80823,loser,6,2026-12-31
-euro-coin,EURC,eurc,1.059,-0.30717,loser,7,2026-12-31
-spiko-amundi-overnight-swap-fund-eur,Spiko Amundi Overnight Swap Fund (EUR),eursafo,1.081,-0.26838,loser,8,2026-12-31
-societe-generale-forge-eurcv,EUR CoinVertible,eurcv,1.059,-0.26534,loser,9,2026-12-31
-xdce-crowd-sale,XDC Network,xdc,0.02334341,-0.04899,loser,10,2026-12-31
+starknet,Starknet,strk,0.082219,20.95589,gainer,1,2026-12-31
+lighter,Lighter,lit,2.49,12.68109,gainer,2,2026-12-31
+magma-finance,Magma Finance,magma,4.58,11.30519,gainer,3,2026-12-31
+zcash,Zcash,zec,1059.01,11.21978,gainer,4,2026-12-31
+near,NEAR Protocol,near,2.66,9.01923,gainer,5,2026-12-31
+cosmos,Cosmos Hub,atom,0.996847,8.98056,gainer,6,2026-12-31
+pump-fun,Pump.fun,pump,0.00376742,8.88481,gainer,7,2026-12-31
+hyperliquid,Hyperliquid,hype,70.82,8.29572,gainer,8,2026-12-31
+dash,Dash,dash,36.21,7.76553,gainer,9,2026-12-31
+uniswap,Uniswap,uni,4.98,6.60981,gainer,10,2026-12-31
+memecore,MemeCore,m,0.400323,-20.72589,loser,1,2026-12-31
+pieverse,Pieverse,pieverse,4.04,-12.91858,loser,2,2026-12-31
+just,JUST,jst,0.174638,-7.48373,loser,3,2026-12-31
+ondo-finance,Ondo,ondo,0.141941,-3.47223,loser,4,2026-12-31
+bianrensheng,币安人生 (BinanceLife),币安人生,0.57793,-2.80638,loser,5,2026-12-31
+venice-token,Venice Token,vvv,35.92,-1.54453,loser,6,2026-12-31
+mantle,Mantle,mnt,0.180252,-1.42667,loser,7,2026-12-31
+algorand,Algorand,algo,0.115609,-1.33452,loser,8,2026-12-31
+shiba-inu,Shiba Inu,shib,3.03e-06,-1.11818,loser,9,2026-12-31
+worldcoin-wld,Worldcoin,wld,0.250627,-0.9792,loser,10,2026-12-31
