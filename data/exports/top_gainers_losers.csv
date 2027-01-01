@@ -1,21 +1,21 @@
 coin_id,coin_name,coin_symbol,price_usd,price_change_pct_24h,category,rank_position,snapshot_date
-pi-network,Pi Network,pi,0.06027,5.48819,gainer,1,2027-01-01
-venice-token,Venice Token,vvv,37.09,2.97405,gainer,2,2027-01-01
-pump-fun,Pump.fun,pump,0.00383439,2.5921,gainer,3,2027-01-01
-hyperliquid,Hyperliquid,hype,72.59,1.82427,gainer,4,2027-01-01
-near,NEAR Protocol,near,2.7,1.72665,gainer,5,2027-01-01
-figure-heloc,Figure Heloc,figr_heloc,1.039,1.24693,gainer,6,2027-01-01
-monero,Monero,xmr,404.32,1.15613,gainer,7,2027-01-01
-midnight-3,Midnight,night,0.04358924,0.97717,gainer,8,2027-01-01
-quant-network,Quant,qnt,118.07,0.7314,gainer,9,2027-01-01
-nexo,NEXO,nexo,0.502787,0.61753,gainer,10,2027-01-01
-magma-finance,Magma Finance,magma,3.38,-27.20662,loser,1,2027-01-01
-memecore,MemeCore,m,0.306031,-22.1936,loser,2,2027-01-01
-starknet,Starknet,strk,0.079418,-5.08588,loser,3,2027-01-01
-worldcoin-wld,Worldcoin,wld,0.23635,-4.93476,loser,4,2027-01-01
-pepe,Pepe,pepe,3.74e-06,-4.25366,loser,5,2027-01-01
-pearl-2,Pearl,pearl,1.4,-3.66733,loser,6,2027-01-01
-litecoin,Litecoin,ltc,40.18,-3.55506,loser,7,2027-01-01
-zcash,Zcash,zec,1027.76,-3.54707,loser,8,2027-01-01
-morpho,Morpho,morpho,1.51,-3.02955,loser,9,2027-01-01
-ethereum-classic,Ethereum Classic,etc,4.77,-2.88138,loser,10,2027-01-01
+magma-finance,Magma Finance,magma,3.35,17.69749,gainer,1,2027-01-01
+venice-token,Venice Token,vvv,36.89,5.95269,gainer,2,2027-01-01
+quant-network,Quant,qnt,121.46,5.29001,gainer,3,2027-01-01
+figure-heloc,Figure Heloc,figr_heloc,1.068,3.87917,gainer,4,2027-01-01
+memecore,MemeCore,m,0.366346,3.86612,gainer,5,2027-01-01
+rain,Rain,rain,0.00142824,2.85571,gainer,6,2027-01-01
+pieverse,Pieverse,pieverse,4.24,2.55992,gainer,7,2027-01-01
+near,NEAR Protocol,near,2.58,2.1341,gainer,8,2027-01-01
+midnight-3,Midnight,night,0.04124699,1.41647,gainer,9,2027-01-01
+ethena,Ethena,ena,0.124569,1.35217,gainer,10,2027-01-01
+bittensor,Bittensor,tao,144.03,-8.33405,loser,1,2027-01-01
+pepe,Pepe,pepe,3.5e-06,-6.41542,loser,2,2027-01-01
+algorand,Algorand,algo,0.106129,-6.05388,loser,3,2027-01-01
+dogecoin,Dogecoin,doge,0.04387658,-5.44699,loser,4,2027-01-01
+worldcoin-wld,Worldcoin,wld,0.21569,-5.21336,loser,5,2027-01-01
+cosmos,Cosmos Hub,atom,0.909684,-5.1268,loser,6,2027-01-01
+arbitrum,Arbitrum,arb,0.09045,-5.04194,loser,7,2027-01-01
+pump-fun,Pump.fun,pump,0.00353342,-4.99639,loser,8,2027-01-01
+mantle,Mantle,mnt,0.17231,-4.57883,loser,9,2027-01-01
+bianrensheng,币安人生 (BinanceLife),币安人生,0.563005,-4.57749,loser,10,2027-01-01
